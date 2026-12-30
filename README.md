@@ -89,7 +89,8 @@ Germany).
 ## Measurement
 
 `soa measure --mode record` ran every mail through steps 1 to 4 with Claude Haiku and Claude Sonnet
-(aliases `haiku` and `sonnet` of `claude -p` on 30.12.2026, effort 'low', one run each) against a fresh
+(aliases `haiku` and `sonnet` of `claude -p` on 30.12.2026, resolved to claude-haiku-5-5 and
+claude-sonnet-5-6, effort 'low', one run each) against a fresh
 CAP server per model. VIES and GLEIF were asked live before the run (`soa prefetch`, 88 lookups in 79
 s) and their responses are stored in `data/registry/`; all model answers are in `recordings/`, the
 per-mail results in `results/`. CI replays everything and requires byte-identical results. The
