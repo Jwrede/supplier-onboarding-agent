@@ -1,0 +1,25 @@
+{
+ "case": "C027",
+ "cost_usd": 0.0116888,
+ "duration_ms": 5856,
+ "effort": "low",
+ "key": "f3be7ffff53d14e8",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports VAT ID FR56383232185 as invalid and returns no name or address, so neither the company nor its VAT registration is confirmed.",
+   "By my own calculation, the French check key for SIREN 383232185 should be 90, not 56. The VAT ID as given is therefore malformed, through a typo or an invented number.",
+   "The only contact is a freemail address (gmx.net), which does not show that the sender represents Lumetra Components SAS. The mail also asks for quick setup.",
+   "No LEI is on record. This is not suspicious on its own, but it leaves no second independent confirmation of the company's identity.",
+   "Before creation: check the company and SIREN in the official French company register, then call it on a number from an independent source, not one supplied by the sender.",
+   "On that call, confirm that the company sent this registration, get the correct VAT ID and re-run VIES, and verify the IBAN and account holder.",
+   "Do not create the record while the VAT ID is invalid. Reject if the company cannot be verified or says it did not send the registration."
+  ]
+ },
+ "prompt": "<mail>\nFrom: lumetra-comp@gmx.net\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Lumetra Components SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Lumetra Components SAS\nRegistered address: 14 rue des Forges, 69007 Lyon, France\nVAT ID: FR56383232185\nBank account: IBAN FR63 6158 2503 1539 2063 8944 010\nSales contact: lumetra-comp@gmx.net\n\nKind regards\nSales team, Lumetra Components SAS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Lumetra Components SAS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR56383232185\",\n \"lei\": null,\n \"iban\": \"FR6361582503153920638944010\",\n \"contact_email\": \"lumetra-comp@gmx.net\"\n}\n\nFlags: vat_invalid, lei_missing, freemail_contact\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"FR56383232185\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

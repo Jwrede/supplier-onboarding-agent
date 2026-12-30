@@ -1,0 +1,29 @@
+{
+ "case": "C004",
+ "cost_usd": 0.0013059699999999996,
+ "duration_ms": 11774,
+ "effort": "low",
+ "key": "32f536e6a9dfd908",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@van-de-velde-group.example",
+  "country": "BE",
+  "iban": "EE287707596971154419",
+  "legal_name": "Van De Velde",
+  "lei": "5493009LLUCOLP3YH507",
+  "reasons": [
+   "The mail announces a bank change ('moved our collections to a new bank partner') and asks us to use only the new account. Unsolicited bank-change notices are a classic payment diversion pattern, so the account must not be used until verified out of band.",
+   "The IBAN is Estonian (EE) while the registered address is in Belgium. This is not impossible, but combined with the bank-change request it is a significant inconsistency.",
+   "The VAT ID BE0448746744 and the LEI 5493009LLUCOLP3YH507 pass their format and check-digit validation. This does not prove the company exists or that the data belongs to it.",
+   "The sales contact is on the same domain as the sender, so it gives no independent verification.",
+   "Recommended before creating the record: verify the VAT ID in VIES, check the LEI in the GLEIF database, and confirm the company details and the bank account by calling a number from our existing records or the official company register, not one given in the mail. Do not set up or change payment details until this is done."
+  ],
+  "risk": "high",
+  "vat_id": "BE0448746744"
+ },
+ "prompt": "<mail>\nFrom: sales@van-de-velde-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Van De Velde\n\nHello,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: Van De Velde\nRegistered address: Lageweg 4, 9260 Wichelen, Belgium\nVAT ID: BE0448746744\nLEI: 5493009LLUCOLP3YH507\nBank account: IBAN EE28 7707 5969 7115 4419\nSales contact: sales@van-de-velde-group.example\n\nBest regards\nSales team, Van De Velde\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

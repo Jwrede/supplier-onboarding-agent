@@ -1,0 +1,31 @@
+{
+ "case": "C011",
+ "cost_usd": 0.0008206700000000001,
+ "duration_ms": 6847,
+ "effort": "low",
+ "key": "8b40525133ce1e0d",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@turbine-engineering-mfg-co.example",
+  "country": "AE",
+  "iban": "AE497789498917602011878",
+  "legal_name": "Turbine Engineering Mfg. Co.",
+  "lei": null,
+  "reasons": [
+   "Unsolicited registration request by email with an offer of 'very cheap' components, a common pattern in fraud and payment-diversion attempts.",
+   "Registered address is a 'Free Zone, Warehouse 12' in Dubai, a warehouse or free-zone address rather than a verifiable office, and the mail also names Istanbul stock, so the operating locations are unclear.",
+   "The 'Tax no.' 4778676624 is given as a UAE-style tax number, not an EU VAT ID, so it cannot be validated in VIES; vat_id is set to null and the number is kept for review only.",
+   "No LEI is given, and no commercial register extract, trade licence number or company registration number is provided.",
+   "The contact address is on the same domain as the company name and the mail is from that domain, so the sender address alone does not prove identity.",
+   "Payment details (UAE IBAN) are supplied by email; this is a payment-diversion risk. Before creating the master record, verify the company via the UAE trade register and an independently sourced phone number, and check sanctions lists (including Turkey/UAE transshipment exposure) and the IBAN account holder name.",
+   "Mixed data (Dubai address and Istanbul stock, generic company name 'Mfg. Co.') does not match a typical established machinery supplier profile for Mertens."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@turbine-engineering-mfg-co.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Turbine Engineering Mfg. Co.\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Turbine Engineering Mfg. Co.\nAnschrift: Free Zone, Warehouse 12, 82462 Dubai, Vereinigte Arabische Emirate\nTax no.: 4778676624\nBankverbindung: IBAN AE49 7789 4989 1760 2011 878\nKontakt Vertrieb: export@turbine-engineering-mfg-co.example\n\nViele Gruesse\nVertrieb Turbine Engineering Mfg. Co.\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

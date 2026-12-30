@@ -1,0 +1,30 @@
+{
+ "case": "C054",
+ "cost_usd": 0.0017868699999999999,
+ "duration_ms": 15037,
+ "effort": "low",
+ "key": "54ec2370ba46607a",
+ "model": "haiku",
+ "output": {
+  "contact_email": "ar@van-de-velde.example",
+  "country": "BE",
+  "iban": "BE91561099270527",
+  "legal_name": "VAN DE VELDE",
+  "lei": "5493009LLUCOLP3YH507",
+  "reasons": [
+   "Belgian VAT ID BE0448746744 has the correct format and passes the check-digit test.",
+   "IBAN BE91561099270527 has the correct length and passes the mod-97 check.",
+   "The LEI is 20 characters, but my hand calculation of the ISO 17442 mod-97 check digits does not yield 1. Verify it in the GLEIF database before setup.",
+   "The sales contact matches the sender domain, which is consistent with the registration.",
+   "The mail creates pressure for a quick setup because a first order is planned this month. Bank details for a new vendor are a common payment-diversion pattern.",
+   "Before the first payment, confirm the company details and especially the IBAN by calling back on a phone number from an independent source (not from this mail) and check the company in the Belgian KBO/BCE register."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0448746744"
+ },
+ "prompt": "<mail>\nFrom: ar@van-de-velde.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: VAN DE VELDE\n\nGood morning,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: VAN DE VELDE\nRegistered address: Lageweg 4, 9260 Wichelen, Belgium\nVAT ID: BE 0448.746.744\nLEI: 5493009LLUCOLP3YH507\nBank account: IBAN BE91 5610 9927 0527\nSales contact: ar@van-de-velde.example\n\nKind regards\nSales team, VAN DE VELDE\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

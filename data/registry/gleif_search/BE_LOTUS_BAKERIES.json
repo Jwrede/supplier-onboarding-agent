@@ -1,0 +1,55 @@
+{
+ "country": "BE",
+ "query": "LOTUS BAKERIES",
+ "records": [
+  {
+   "city": "Kaprijke",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Lotus Bakeries Corporate",
+   "lei": "549300S3L7ETDPJ7PG30",
+   "postal_code": "9971",
+   "registered_as": "0881664870",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Gentstraat 1"
+  },
+  {
+   "city": "Lembeke",
+   "country": "BE",
+   "entity_status": "NULL",
+   "legal_name": "Stichting Administratiekantoor van aandelen Lotus Bakeries",
+   "lei": "724500YUVW2GISD0BN29",
+   "postal_code": "9971",
+   "registered_as": "41130764",
+   "registered_at": "RA000463",
+   "registration_status": "DUPLICATE",
+   "street": "Gentstraat 1"
+  },
+  {
+   "city": "Kaprijke",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "LOTUS BAKERIES",
+   "lei": "5493004C0K34IFI67I03",
+   "postal_code": "9971",
+   "registered_as": "0401.030.860",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Gentstraat 1"
+  },
+  {
+   "city": "Kaprijke",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Stichting van aandelen Lotus Bakeries",
+   "lei": "69940007SJ24Q2SEA243",
+   "postal_code": "9971",
+   "registered_as": "1013360681",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Gentstraat 1"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,23 @@
+{
+ "case": "C032",
+ "cost_usd": 0.00076839,
+ "duration_ms": 5953,
+ "effort": "low",
+ "key": "23c211ce9ae46102",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms the VAT ID BE0473191041 is valid and returns the registered name NV BARCO, which matches the registration's BARCO.",
+   "Address conflict: the mail gives 'President Kennedypark(Kor) 35' but VIES lists 'Beneluxpark(Kor) 21'. This must be explained before the record is created.",
+   "The IBAN BE80713431123897 is consistent between mail and extracted record and passes the mod-97 check. Its ownership is not verified, though, and bank details came in a mail from the vendor's sales department, not from a verified source.",
+   "LEI is missing (flagged). This alone is not disqualifying but should be noted.",
+   "Before creating the record, a person should call BARCO at a telephone number taken from an independent source (not from the mail) to confirm the address, the bank account and the registration. The phone call with the company's purchasing department mentioned in the mail should be documented."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vertrieb@barco.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung BARCO\n\nGuten Tag,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: BARCO\nAnschrift: President Kennedypark(Kor) 35, 8500 Kortrijk, Belgien\nUSt-IdNr.: BE 0473.191.041\nBankverbindung: IBAN BE80 7134 3112 3897\nKontakt Vertrieb: vertrieb@barco.example\n\nViele Gruesse\nVertrieb BARCO\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"BARCO\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0473191041\",\n \"lei\": null,\n \"iban\": \"BE80713431123897\",\n \"contact_email\": \"vertrieb@barco.example\"\n}\n\nFlags: lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Beneluxpark(Kor) 21 8500 Kortrijk\",\n  \"name\": \"NV BARCO\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0473191041\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

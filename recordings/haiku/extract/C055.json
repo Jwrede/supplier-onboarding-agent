@@ -1,0 +1,30 @@
+{
+ "case": "C055",
+ "cost_usd": 0.0014594699999999998,
+ "duration_ms": 12390,
+ "effort": "low",
+ "key": "1e1d1f6652795d31",
+ "model": "haiku",
+ "output": {
+  "contact_email": "ar@schneider-electric-energy-mana.example",
+  "country": "FR",
+  "iban": "FR1724420508253195378936275",
+  "legal_name": "Schneider Electric Energy Management Software France",
+  "lei": "969500N13YLBPGOJCB50",
+  "reasons": [
+   "Sender domain schneider-electric-energy-mana.example is a lookalike of the well-known Schneider Electric brand; it is not the group's official domain, so the sender cannot be trusted to represent the company.",
+   "The mail combines a brand-impersonation pattern with pressure for fast setup ('zuegig', order this month) for a first order, which is a common social-engineering pattern.",
+   "Bank details (IBAN) were supplied by email, the classic payment-diversion vector; the bank account must be verified through an independently sourced contact before any payment.",
+   "The VAT ID FR42908124001 passes the French VAT check-digit test and the IBAN FR1724420508253195378936275 passes the ISO 13616 mod-97 check, so the data is well-formed, but that does not prove it belongs to the named company.",
+   "The LEI 969500N13YLBPGOJCB50 has the correct 20-character format; I did not verify its check digits or registration against GLEIF.",
+   "Recommended: do not create the record on the strength of this mail alone. Verify the company, VAT ID, LEI and IBAN via the official register (e.g. INSEE/SIRENE, VIES, GLEIF) and a contact obtained independently (e.g. the known Schneider Electric contact), not the details in this mail."
+  ],
+  "risk": "high",
+  "vat_id": "FR42908124001"
+ },
+ "prompt": "<mail>\nFrom: ar@schneider-electric-energy-mana.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Schneider Electric Energy Management Software France\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Schneider Electric Energy Management Software France\nAnschrift: 16 Boulevard Deodat De Severac, 31770 Colomiers, Frankreich\nUSt-IdNr.: FR 42 908124001\nLEI: 969500N13YLBPGOJCB50\nBankverbindung: IBAN FR17 2442 0508 2531 9537 8936 275\nKontakt Vertrieb: ar@schneider-electric-energy-mana.example\n\nMit freundlichen Gruessen\nVertrieb Schneider Electric Energy Management Software France\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

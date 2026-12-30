@@ -1,0 +1,30 @@
+{
+ "case": "C049",
+ "cost_usd": 0.0009164700000000001,
+ "duration_ms": 7450,
+ "effort": "low",
+ "key": "17b92d610a79afe3",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@ackermans-van-haaren.example",
+  "country": "BE",
+  "iban": "BE49158156387333",
+  "legal_name": "Ackermans & Van Haaren",
+  "lei": null,
+  "reasons": [
+   "Belgian VAT ID passes the national check-digit test (BE 0404.616.494).",
+   "IBAN BE49 1581 5638 7333 passes the ISO 13616 mod-97 check; it is syntactically valid but its account holder is not verified.",
+   "Sales contact address uses the same domain as the sender, which is consistent.",
+   "The mail asks for a fast setup because the first order is planned this month. Urgency combined with new bank details is a common payment-diversion pattern.",
+   "Company existence, registered address and ownership of the bank account are not verified against a registry or the bank. Confirm them before the first payment, preferably by calling a phone number from an independent source, not one from this mail.",
+   "No LEI given; that is optional and not a risk factor by itself."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0404616494"
+ },
+ "prompt": "<mail>\nFrom: export@ackermans-van-haaren.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ackermans & Van Haaren\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ackermans & Van Haaren\nRegistered address: Begijnenvest 113, 2000 Antwerpen, Belgium\nVAT ID: BE0404616494\nBank account: IBAN BE49 1581 5638 7333\nSales contact: export@ackermans-van-haaren.example\n\nBest regards\nSales team, Ackermans & Van Haaren\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

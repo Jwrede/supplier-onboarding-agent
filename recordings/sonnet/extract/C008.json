@@ -1,0 +1,29 @@
+{
+ "case": "C008",
+ "cost_usd": 0.0167666,
+ "duration_ms": 9652,
+ "effort": "low",
+ "key": "6c180d899a7c8fc5",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "info@nordwerk-industrietechnik-gmbh.example",
+  "country": "DE",
+  "iban": "DE20386542076975863541",
+  "legal_name": "Nordwerk Industrietechnik GmbH",
+  "lei": null,
+  "reasons": [
+   "The VAT ID DE704395860 appears to fail the German check-digit test (my manual calculation). Confirm it through VIES or the BZSt qualified confirmation before creating the record.",
+   "The mail says our purchasing department asked for the registration but names no contact person, inquiry number or date. Confirm this with the responsible buyer.",
+   "The mail gives no commercial register number, phone number or named contact. Check the company and its address in the Handelsregister.",
+   "The IBAN passes the checksum, but this does not show who holds the account. Verify the account holder and bank details through an independently sourced phone number before any payment.",
+   "The domain has not been verified as belonging to the company. No registry, VIES, domain or bank lookup was performed."
+  ],
+  "risk": "medium",
+  "vat_id": "DE704395860"
+ },
+ "prompt": "<mail>\nFrom: info@nordwerk-industrietechnik-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Nordwerk Industrietechnik GmbH\n\nGuten Tag,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Nordwerk Industrietechnik GmbH\nAnschrift: Hafenstrasse 12, 28217 Bremen, Deutschland\nUSt-IdNr.: DE704395860\nBankverbindung: IBAN DE20 3865 4207 6975 8635 41\nKontakt Vertrieb: info@nordwerk-industrietechnik-gmbh.example\n\nFreundliche Gruesse\nVertrieb Nordwerk Industrietechnik GmbH\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

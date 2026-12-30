@@ -1,0 +1,24 @@
+{
+ "case": "C022",
+ "cost_usd": 0.00052979,
+ "duration_ms": 3851,
+ "effort": "low",
+ "key": "20a687c2273bad40",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports the VAT ID DE194309990 as invalid, and no registered name or address was returned. The VAT ID cannot be confirmed, so the registration cannot be approved as is.",
+   "The VAT ID may be a typo or not yet activated, but it could also indicate a fake or mismatched company. Someone should check it against the official register or the tax office.",
+   "The LEI is missing. This is not blocking for a German SME supplier, but it should be noted.",
+   "Verify the company independently: call a number taken from the Handelsregister or the company's official website, not the number in the mail. Confirm the VAT ID and the IBAN, and confirm that the bank account belongs to the company.",
+   "The ERP duplicate check results were not provided. Check for existing suppliers with the same IBAN or VAT ID before creating the record.",
+   "Do not create the record until the VAT ID is validated and the bank details are confirmed by phone."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@kessler-roth-antriebe-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Kessler & Roth Antriebe GmbH\n\nGood morning,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Kessler & Roth Antriebe GmbH\nRegistered address: Gewerbering 7, 74076 Heilbronn, Germany\nVAT ID: DE194309990\nBank account: IBAN DE48 9182 2347 4344 4176 87\nSales contact: info@kessler-roth-antriebe-gmbh.example\n\nBest regards\nSales team, Kessler & Roth Antriebe GmbH\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Kessler & Roth Antriebe GmbH\",\n \"country\": \"DE\",\n \"vat_id\": \"DE194309990\",\n \"lei\": null,\n \"iban\": \"DE48918223474344417687\",\n \"contact_email\": \"info@kessler-roth-antriebe-gmbh.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"DE194309990\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

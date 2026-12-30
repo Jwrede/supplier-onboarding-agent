@@ -1,0 +1,22 @@
+{
+ "case": "C035",
+ "cost_usd": 0.00117189,
+ "duration_ms": 8735,
+ "effort": "low",
+ "key": "d1b98abe372599e3",
+ "model": "haiku",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES reports the VAT number BE0405548486 as valid, with registered name NV DECEUNINCK and address Bruggesteenweg 360, 8830 Hooglede. This matches the mail and the master record.",
+   "GLEIF LEI 549300R6YGQQ24P6WW72 is ACTIVE with registration ISSUED. Its address and registered VAT number (0405.548.486) match the company data. The GLEIF name 'DECEUNINCK' omits the legal form 'NV', which is a minor difference and is covered by the VIES name match.",
+   "The IBAN BE49 0012 0859 7392 passes the ISO 13616 mod-97 check. The ERP bank and duplicate checks raised no flags, so no existing supplier shares this bank account or VAT number.",
+   "All automatic checks passed and the master record is internally consistent. The one-person approval should still confirm the bank details against the company's own records. The mail's pressure to create the record quickly ('noch diesen Monat') is not a reason to skip the normal approval."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vertrieb@deceuninck.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor NV DECEUNINCK\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: NV DECEUNINCK\nAnschrift: Bruggesteenweg 360, 8830 Hooglede, Belgien\nUSt-IdNr.: BE 0405.548.486\nLEI: 549300R6YGQQ24P6WW72\nBankverbindung: IBAN BE49 0012 0859 7392\nKontakt Vertrieb: vertrieb@deceuninck.example\n\nMit freundlichen Gruessen\nVertrieb NV DECEUNINCK\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"NV DECEUNINCK\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0405548486\",\n \"lei\": \"549300R6YGQQ24P6WW72\",\n \"iban\": \"BE49001208597392\",\n \"contact_email\": \"vertrieb@deceuninck.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Hooglede\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"DECEUNINCK\",\n  \"lei\": \"549300R6YGQQ24P6WW72\",\n  \"postal_code\": \"8830\",\n  \"registered_as\": \"0405.548.486\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Bruggesteenweg 360\"\n },\n \"vies\": {\n  \"address\": \"Bruggesteenweg 360 8830 Hooglede\",\n  \"name\": \"NV DECEUNINCK\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0405548486\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

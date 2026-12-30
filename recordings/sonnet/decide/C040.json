@@ -1,0 +1,23 @@
+{
+ "case": "C040",
+ "cost_usd": 0.013832800000000001,
+ "duration_ms": 6245,
+ "effort": "low",
+ "key": "ab685a4990432c0e",
+ "model": "sonnet",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES shows the VAT number as valid, and its name and address match the mail (VIES adds only the legal form 'NV').",
+   "The GLEIF record is active and issued, and its name, address and register number match the mail and the VAT number.",
+   "No check raised a flag.",
+   "For the approver: these checks do not show that the sender represents Lotus Bakeries or that the IBAN belongs to the company, since the company data is publicly available.",
+   "For the approver: confirm that the phone call with purchasing mentioned in the mail took place. As far as I know, Lotus Bakeries uses 'lotusbakeries' without a hyphen in its domain, while the sender uses 'lotus-bakeries'. If in doubt, call back on an independently sourced number to confirm the sender and IBAN before any payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@lotus-bakeries.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Lotus Bakeries\n\nGuten Tag,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Lotus Bakeries\nAnschrift: Gentstraat 1, 9971 Kaprijke, Belgien\nUSt-IdNr.: BE 0401.030.860\nLEI: 5493004C0K34IFI67I03\nBankverbindung: IBAN BE86 2104 6638 3028\nKontakt Vertrieb: sales@lotus-bakeries.example\n\nMit freundlichen Gruessen\nVertrieb Lotus Bakeries\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Lotus Bakeries\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0401030860\",\n \"lei\": \"5493004C0K34IFI67I03\",\n \"iban\": \"BE86210466383028\",\n \"contact_email\": \"sales@lotus-bakeries.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Kaprijke\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"LOTUS BAKERIES\",\n  \"lei\": \"5493004C0K34IFI67I03\",\n  \"postal_code\": \"9971\",\n  \"registered_as\": \"0401.030.860\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Gentstraat 1\"\n },\n \"vies\": {\n  \"address\": \"Gentstraat 1 9971 Kaprijke\",\n  \"name\": \"NV LOTUS BAKERIES\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0401030860\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

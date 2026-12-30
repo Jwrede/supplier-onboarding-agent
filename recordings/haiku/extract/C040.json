@@ -1,0 +1,29 @@
+{
+ "case": "C040",
+ "cost_usd": 0.0016416699999999998,
+ "duration_ms": 13245,
+ "effort": "low",
+ "key": "cfc6dc6b0a04007f",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@lotus-bakeries.example",
+  "country": "BE",
+  "iban": "BE86210466383028",
+  "legal_name": "Lotus Bakeries",
+  "lei": "5493004C0K34IFI67I03",
+  "reasons": [
+   "The VAT ID BE0401030860 passes the Belgian mod-97 check digit test, the IBAN BE86210466383028 passes the ISO 7064 mod-97 check, and the LEI 5493004C0K34IFI67I03 passes the ISO 17442 mod-97 check.",
+   "The mail is sent from the same domain as the contact address, and the company name and address (Gentstraat 1, 9971 Kaprijke, Belgium) are consistent with a real Belgian bakery group, so the identity appears genuine on its face.",
+   "Bank details and the registration were supplied by unsolicited email, with a claim of a prior phone call to Purchasing that is not documented in the mail. This is a common pattern in payment-diversion fraud.",
+   "Before creating the record, confirm the phone call internally and verify the IBAN and VAT ID independently (for example via the VIES service and a call-back to a number from an existing or public source, not one given in the mail). Do not rely on the contact details in this mail for verification.",
+   "The legal name in the mail is only 'Lotus Bakeries'; the registered legal form (e.g. NV) is not stated, so confirm the exact registered legal name against the Belgian company register (KBO/BCE)."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0401030860"
+ },
+ "prompt": "<mail>\nFrom: sales@lotus-bakeries.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Lotus Bakeries\n\nGuten Tag,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Lotus Bakeries\nAnschrift: Gentstraat 1, 9971 Kaprijke, Belgien\nUSt-IdNr.: BE 0401.030.860\nLEI: 5493004C0K34IFI67I03\nBankverbindung: IBAN BE86 2104 6638 3028\nKontakt Vertrieb: sales@lotus-bakeries.example\n\nMit freundlichen Gruessen\nVertrieb Lotus Bakeries\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

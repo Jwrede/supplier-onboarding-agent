@@ -1,0 +1,23 @@
+{
+ "case": "C019",
+ "cost_usd": 0.00076749,
+ "duration_ms": 5962,
+ "effort": "low",
+ "key": "84dbdcc796b08769",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms FR77384627170 is valid, but the registered name is VALLOUREC OIL AND GAS and the registered address is 54 rue Anatole France, 59620 Aulnoye-Aymeries. The mail gives Technova Industrie SAS at 6 avenue de la Gare. The VAT ID belongs to a different registered company, which is a strong impersonation or fraud signal.",
+   "The vat_name_mismatch flag is unresolved. The company may have an unrelated or outdated VAT registration, or the mail may be fraudulent.",
+   "No LEI was provided and none was found in GLEIF. This is a missing check, not a failure, but it adds to the lack of independent verification.",
+   "The bank details (IBAN) came from the same unverified mail. No ERP results for bank account or duplicate checks were supplied, so the IBAN is unverified and should not be used for payments until confirmed.",
+   "The sender pressures for a fast setup because a first order is planned. Before creating anything, a person should call Technova at a phone number from an independent source (not from the mail), confirm the legal name, registered address and VAT ID, and verify the IBAN with the bank. If the company cannot be confirmed, reject the registration."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@technova-industrie-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Technova Industrie SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Technova Industrie SAS\nRegistered address: 6 avenue de la Gare, 59620 Aulnoye-Aymeries, France\nVAT ID: FR77384627170\nBank account: IBAN FR29 3571 8211 1929 7822 1615 985\nSales contact: commercial@technova-industrie-sas.example\n\nKind regards\nSales team, Technova Industrie SAS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Technova Industrie SAS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR77384627170\",\n \"lei\": null,\n \"iban\": \"FR2935718211192978221615985\",\n \"contact_email\": \"commercial@technova-industrie-sas.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"54 RUE ANATOLE FRANCE 59620 AULNOYE AYMERIES\",\n  \"name\": \"VALLOUREC OIL AND GAS\",\n  \"status\": \"valid\",\n  \"vat\": \"FR77384627170\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

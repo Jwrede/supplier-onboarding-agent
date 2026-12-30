@@ -1,0 +1,30 @@
+{
+ "case": "C002",
+ "cost_usd": 0.0016652,
+ "duration_ms": 12882,
+ "effort": "low",
+ "key": "bd065161f812b6a4",
+ "model": "haiku",
+ "output": {
+  "contact_email": "hollandse-aa@gmx.net",
+  "country": "NL",
+  "iban": "NL8992115527375792",
+  "legal_name": "Hollandse Aandrijftechniek B.V.",
+  "lei": null,
+  "reasons": [
+   "The IBAN NL89 9211 5527 3757 92 fails the ISO 13616 mod-97 check (remainder 86 instead of 1), so it is either mistyped or invalid. Do not create a bank record from it without verifying with the supplier through a known channel.",
+   "The sales contact and sender use a free consumer mailbox (gmx.net) rather than a company domain, a common trait of impersonated suppliers.",
+   "Urgency pressure: a quick setup is requested because the first order is planned this month, combined with new bank details.",
+   "The company has no LEI given, which is not disqualifying by itself but adds to the lack of verifiable identity.",
+   "The VAT ID is in the correct Dutch format (NL + 9 digits + B + 2 digits) but could not be verified against VIES in this process; the registered address and company name should be checked against the Dutch Chamber of Commerce (KvK) register.",
+   "Recommended action: hold the registration, verify the company and bank details by calling a independently sourced phone number (not one from the mail), and escalate to Finance before any payment master data is created."
+  ],
+  "risk": "high",
+  "vat_id": "NL246522289B07"
+ },
+ "prompt": "<mail>\nFrom: hollandse-aa@gmx.net\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Hollandse Aandrijftechniek B.V.\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Hollandse Aandrijftechniek B.V.\nRegistered address: Kanaalweg 88, 3526 KM Utrecht, Netherlands\nVAT ID: NL246522289B07\nBank account: IBAN NL89 9211 5527 3757 92\nSales contact: hollandse-aa@gmx.net\n\nKind regards\nSales team, Hollandse Aandrijftechniek B.V.\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

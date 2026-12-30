@@ -1,0 +1,67 @@
+{
+ "country": "BE",
+ "query": "VAN DE VELDE",
+ "records": [
+  {
+   "city": "WICHELEN",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "VAN DE VELDE",
+   "lei": "5493009LLUCOLP3YH507",
+   "postal_code": "9260",
+   "registered_as": "0448.746.744",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "LAGEWEG 4"
+  },
+  {
+   "city": "Denderleeuw",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Van Mello - Van de Velde",
+   "lei": "6994006MKAF7DZOOC955",
+   "postal_code": "9470",
+   "registered_as": "0723507063",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "J. Verhavertstraat 49"
+  },
+  {
+   "city": "Opwijk",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "VAN DE VELDE BETON",
+   "lei": "699400SPAX24SAB1R159",
+   "postal_code": "1745",
+   "registered_as": "0476.334.039",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Schaapheuzel(MAZ) 2"
+  },
+  {
+   "city": "LENNIK",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "THEO VAN DE VELDE",
+   "lei": "875500MWW94Y7S60LC11",
+   "postal_code": "1750",
+   "registered_as": "0452.397.904",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "Gustaaf Van der Steenstraat, 92"
+  },
+  {
+   "city": "Berchem",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Ronny Van de Velde",
+   "lei": "875500KOH3R7VAUGTJ84",
+   "postal_code": "2600",
+   "registered_as": "0423716091",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "Cogels-Osylei 34"
+  }
+ ],
+ "status": "ok"
+}

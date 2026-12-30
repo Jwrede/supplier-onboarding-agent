@@ -1,0 +1,23 @@
+{
+ "case": "C037",
+ "cost_usd": 0.00126969,
+ "duration_ms": 9284,
+ "effort": "low",
+ "key": "b070d4f65e97448e",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The VAT ID BE0404021727 is valid in VIES, and the address and LEI match GLEIF (AGFA-GEVAERT, Mortsel, ACTIVE). The registered legal entity is NV Agfa-Gevaert, though, not 'Agfa-Gevaert Deutschland Vertrieb', which is a sales department name, so the requested name does not match the legal entity.",
+   "The same VAT ID already exists in the ERP as supplier S1007 (AGFA-GEVAERT). Creating a second master record under a new name with a new bank account would split payments for one legal entity and creates a payment-diversion risk.",
+   "The request is to change bank details for an existing supplier relationship. This needs verification through an independent channel before any change, such as calling the number already on file for S1007, not the contact given in the mail.",
+   "The IBAN checksum is valid, but that does not establish that the account belongs to NV Agfa-Gevaert.",
+   "Suggested next steps: confirm with the existing S1007 contact whether this is a new sales unit that should be a separate vendor, or whether it should be merged into S1007 with a bank change. Do not create the record until this is cleared."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@agfa-gevaert-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Agfa-Gevaert Deutschland Vertrieb\n\nGuten Tag,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Agfa-Gevaert Deutschland Vertrieb\nAnschrift: Septestraat 27, 2640 Mortsel, Belgien\nUSt-IdNr.: BE0404021727\nLEI: 549300IHBDUTUNQJJB79\nBankverbindung: IBAN BE19 0889 2390 3529\nKontakt Vertrieb: sales@agfa-gevaert-europe.example\n\nMit freundlichen Gruessen\nVertrieb Agfa-Gevaert Deutschland Vertrieb\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Agfa-Gevaert Deutschland Vertrieb\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404021727\",\n \"lei\": \"549300IHBDUTUNQJJB79\",\n \"iban\": \"BE19088923903529\",\n \"contact_email\": \"sales@agfa-gevaert-europe.example\"\n}\n\nFlags: vat_name_mismatch, lei_name_mismatch, vat_exists\n\nCheck evidence:\n{\n \"erp_vat\": [\n  {\n   \"ID\": \"S1007\",\n   \"name\": \"AGFA-GEVAERT\"\n  }\n ],\n \"gleif\": {\n  \"city\": \"MORTSEL\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"AGFA-GEVAERT\",\n  \"lei\": \"549300IHBDUTUNQJJB79\",\n  \"postal_code\": \"2640\",\n  \"registered_as\": \"0404.021.727\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"SEPTESTRAAT 27\"\n },\n \"vies\": {\n  \"address\": \"Septestraat 27 2640 Mortsel\",\n  \"name\": \"NV Agfa-Gevaert\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404021727\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,31 @@
+{
+ "case": "C021",
+ "cost_usd": 0.00083977,
+ "duration_ms": 6942,
+ "effort": "low",
+ "key": "552a83638442f267",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@agat-electromechanical-plant.example",
+  "country": "TR",
+  "iban": "TR114298343700806055823664",
+  "legal_name": "AGAT Electromechanical Plant",
+  "lei": null,
+  "reasons": [
+   "Unsolicited registration request offering drive and control components at 'very favorable' prices, a pattern that can indicate fake or impersonated suppliers.",
+   "Goods are dispatched from Dubai as well as Istanbul; a Dubai stock location for electromechanical components is a common transshipment indicator for sanctions evasion and needs export-control screening.",
+   "No EU VAT ID is given. The 'Tax no.' 8323922068 is a Turkish tax number, not an EU VAT ID, so it was not entered in vat_id; it cannot be verified against VIES.",
+   "No LEI or commercial register number (e.g. Turkish Ticaret Sicil) is provided, so the legal entity cannot be verified.",
+   "The company name, address, and IBAN are given only in the mail and have not been checked against an official register or a bank-account verification.",
+   "The sender domain matches the sales contact address, which is consistent, but that alone does not verify the company.",
+   "IBAN is a Turkish format (26 characters, valid length) and has been normalized without spaces. Recommended before any master-data creation: sanctions/embargo screening, company register extract, bank confirmation by callback to an independently sourced number, and review by export control."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@agat-electromechanical-plant.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung AGAT Electromechanical Plant\n\nSehr geehrte Damen und Herren,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: AGAT Electromechanical Plant\nAnschrift: Organize Sanayi, Blok 55, 46858 Istanbul, Tuerkei\nTax no.: 8323922068\nBankverbindung: IBAN TR11 4298 3437 0080 6055 8236 64\nKontakt Vertrieb: export@agat-electromechanical-plant.example\n\nFreundliche Gruesse\nVertrieb AGAT Electromechanical Plant\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

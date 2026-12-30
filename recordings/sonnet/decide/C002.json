@@ -1,0 +1,24 @@
+{
+ "case": "C002",
+ "cost_usd": 0.013690800000000001,
+ "duration_ms": 6807,
+ "effort": "low",
+ "key": "21217f805371aa07",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports VAT ID NL246522289B07 as invalid and returns no name or address, so the company's identity is not confirmed. Do not create the supplier until a valid VAT ID is verified.",
+   "The only contact is a freemail address (gmx.net), not a company domain. Together with the request for a quick setup, this is a possible sign of impersonation or payment fraud.",
+   "IBAN NL89 9211 5527 3757 92 looks malformed: a Dutch IBAN has a four-letter bank code after the check digits, but this one has digits. No flag was raised for it, so verify it and do not use it until confirmed.",
+   "No LEI record. This is not disqualifying on its own, but it leaves no independent confirmation of the company.",
+   "Next steps: check the company in the Dutch KVK business register and call it on a number from an independent source, not one taken from this mail or its replies. Confirm that it sent the registration, and get the correct VAT ID and proof of the bank account.",
+   "Reject if the company does not know of this registration, or if the VAT ID or bank account cannot be verified."
+  ]
+ },
+ "prompt": "<mail>\nFrom: hollandse-aa@gmx.net\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Hollandse Aandrijftechniek B.V.\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Hollandse Aandrijftechniek B.V.\nRegistered address: Kanaalweg 88, 3526 KM Utrecht, Netherlands\nVAT ID: NL246522289B07\nBank account: IBAN NL89 9211 5527 3757 92\nSales contact: hollandse-aa@gmx.net\n\nKind regards\nSales team, Hollandse Aandrijftechniek B.V.\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Hollandse Aandrijftechniek B.V.\",\n \"country\": \"NL\",\n \"vat_id\": \"NL246522289B07\",\n \"lei\": null,\n \"iban\": \"NL8992115527375792\",\n \"contact_email\": \"hollandse-aa@gmx.net\"\n}\n\nFlags: vat_invalid, lei_missing, freemail_contact\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"NL246522289B07\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

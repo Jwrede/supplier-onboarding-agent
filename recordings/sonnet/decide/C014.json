@@ -1,0 +1,22 @@
+{
+ "case": "C014",
+ "cost_usd": 0.011350799999999998,
+ "duration_ms": 4957,
+ "effort": "low",
+ "key": "6ea4679b62300446",
+ "model": "sonnet",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES confirms VAT ID FR16339159402 as valid, and the registered name (SA THERMADOR GROUPE) and address match the mail.",
+   "The GLEIF LEI record is active and issued, with matching name and address. Its registration number 339159402 matches the number in the VAT ID.",
+   "No check raised a flag, including the sanctions and ERP bank account and duplicate checks.",
+   "Note for the approver: the checks do not show that the IBAN belongs to Thermador Groupe or that the sender represents it, and company data like this is publicly available. Confirm with the buyer that they requested this registration, and verify the IBAN through an independently sourced contact before the first payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@thermador-groupe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: THERMADOR GROUPE\n\nDear procurement team,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: THERMADOR GROUPE\nRegistered address: 60 Rue De Luzais Parc D Activites De Chesnes, 38070 Saint-Quentin-Fallavier, France\nVAT ID: FR 16 339159402\nLEI: 969500SSIGMAGT008F11\nBank account: IBAN FR18 5261 2646 4475 5214 6320 165\nSales contact: export@thermador-groupe.example\n\nBest regards\nSales team, THERMADOR GROUPE\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"THERMADOR GROUPE\",\n \"country\": \"FR\",\n \"vat_id\": \"FR16339159402\",\n \"lei\": \"969500SSIGMAGT008F11\",\n \"iban\": \"FR1852612646447552146320165\",\n \"contact_email\": \"export@thermador-groupe.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"SAINT-QUENTIN-FALLAVIER\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"THERMADOR GROUPE\",\n  \"lei\": \"969500SSIGMAGT008F11\",\n  \"postal_code\": \"38070\",\n  \"registered_as\": \"339159402\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"60 RUE DE LUZAIS PARC D ACTIVITES DE CHESNES\"\n },\n \"vies\": {\n  \"address\": \"PARC D ACTIVITES DE CHESNES 60 RUE DE LUZAIS 38070 ST QUENTIN FALLAVIER\",\n  \"name\": \"SA THERMADOR GROUPE\",\n  \"status\": \"valid\",\n  \"vat\": \"FR16339159402\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

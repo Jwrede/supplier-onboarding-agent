@@ -1,0 +1,24 @@
+{
+ "case": "C068",
+ "cost_usd": 0.00072669,
+ "duration_ms": 5505,
+ "effort": "low",
+ "key": "9e2ea70fb87e13d4",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Automatic checks pass: VIES reports FR12300349636 as valid, and GLEIF shows an active LEI whose legal name, city, postal code and registration number match the mail.",
+   "The sender pressures us to set up the vendor today and to route all payments to the new account. That is a common business-email-compromise pattern, so the bank details need independent confirmation.",
+   "The sanctions result and the ERP checks (IBAN validation, duplicate bank account or VAT number) are not in the evidence. Flags being empty does not prove these passed.",
+   "The VIES name is 'SA SEB SA' against 'SEB SA' in the master record. The address also differs in form. Both are probably formatting differences but should be noted.",
+   "The contact for verification is the sales@ address in the registration mail, which is the same party that supplied the bank details, so it cannot serve as the check. A person should call SEB SA on a phone number taken from an independent source (e.g. the GLEIF/VIES record or the company website) to confirm the IBAN and the registered details before creating the record.",
+   "Do not create or activate the vendor, and do not make payments, until the sanctions and ERP results are in and the bank details are confirmed."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@seb-sa-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: SEB SA\n\nGood morning,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: SEB SA\nRegistered address: 112 Chemin Du Moulin Carron Campus Seb, 69130 Ecully, France\nVAT ID: FR12300349636\nLEI: 969500WP61NBK098AC47\nBank account: IBAN FR94 7202 1990 9334 2878 8886 383\nSales contact: sales@seb-sa-group.example\n\nBest regards\nSales team, SEB SA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SEB SA\",\n \"country\": \"FR\",\n \"vat_id\": \"FR12300349636\",\n \"lei\": \"969500WP61NBK098AC47\",\n \"iban\": \"FR9472021990933428788886383\",\n \"contact_email\": \"sales@seb-sa-group.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"ECULLY\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SEB SA\",\n  \"lei\": \"969500WP61NBK098AC47\",\n  \"postal_code\": \"69130\",\n  \"registered_as\": \"300349636\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"112 CHEMIN DU MOULIN CARRON CAMPUS SEB\"\n },\n \"vies\": {\n  \"address\": \"CAMPUS SEB 112 CHE DU MOULIN CARRON 69130 ECULLY\",\n  \"name\": \"SA SEB SA\",\n  \"status\": \"valid\",\n  \"vat\": \"FR12300349636\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

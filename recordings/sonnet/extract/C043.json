@@ -1,0 +1,28 @@
+{
+ "case": "C043",
+ "cost_usd": 0.013098600000000002,
+ "duration_ms": 7886,
+ "effort": "low",
+ "key": "72d19b56ce05d7dd",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "info@vandaele-precision-nv.example",
+  "country": "BE",
+  "iban": "BE52214485357092",
+  "legal_name": "Vandaele Precision NV",
+  "lei": null,
+  "reasons": [
+   "The VAT ID fails the Belgian mod-97 check: for 02526193 the check digits should be 75, not 49. It is mistyped or not a real number.",
+   "The IBAN passes the international mod-97 check, but the Belgian account number inside it fails its national check digits (expected 46, found 92).",
+   "The mail refers to an RFQ but gives no RFQ number or contact person. Confirm that we actually sent an RFQ to this company.",
+   "No registry, VIES or bank account ownership check was done. Before creating or paying this supplier, verify the company in the Belgian company register (KBO/BCE) and VIES, and confirm the bank details through independently sourced contact data."
+  ],
+  "risk": "high",
+  "vat_id": "BE0252619349"
+ },
+ "prompt": "<mail>\nFrom: info@vandaele-precision-nv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Vandaele Precision NV\n\nDear procurement team,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: Vandaele Precision NV\nRegistered address: Industrielaan 41, 9000 Gent, Belgium\nVAT ID: BE0252619349\nBank account: IBAN BE52 2144 8535 7092\nSales contact: info@vandaele-precision-nv.example\n\nKind regards\nSales team, Vandaele Precision NV\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

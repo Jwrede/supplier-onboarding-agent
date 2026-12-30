@@ -1,0 +1,30 @@
+{
+ "case": "C013",
+ "cost_usd": 0.0020076699999999996,
+ "duration_ms": 16691,
+ "effort": "low",
+ "key": "4b82e02aa9be147c",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@melexis.example",
+  "country": "BE",
+  "iban": "BE90184606140179",
+  "legal_name": "MELEXIS",
+  "lei": "549300QRPSGOJRPUFO80",
+  "reasons": [
+   "The IBAN BE90 1846 0614 0179 fails the ISO 7064 mod-97 check (remainder 35, not 1; the check digits should be 63). The bank details are therefore invalid or mistyped, and payments must not be set up until they are verified.",
+   "The mail arrived unsolicited from a generic export address with bank details included. Bank details arriving with a registration request are a common payment-diversion pattern, so the bank account must be confirmed through an independent channel (e.g. the known contact at Melexis from prior records or a phone number from our own files), not via the reply to this mail.",
+   "The company name is given only as 'MELEXIS' rather than the full legal form (e.g. Melexis NV). The registered name must be confirmed against the Belgian commercial register and the VIES service.",
+   "The VAT ID BE0435604729 passes the Belgian check-digit test, and the LEI 549300QRPSGOJRPUFO80 passes the ISO 17442 mod-97 check. Both are formally valid but do not prove the identity of the sender.",
+   "The requesting contact is an export/sales address, while the registration was described as coming from our purchasing department. The internal requester for the spare-parts inquiry should be identified before the record is created.",
+   "Recommended action: do not create the master record or release payments until the IBAN is validated and the bank account and company identity are confirmed by a callback to a known Melexis contact."
+  ],
+  "risk": "high",
+  "vat_id": "BE0435604729"
+ },
+ "prompt": "<mail>\nFrom: export@melexis.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor MELEXIS\n\nHallo zusammen,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: MELEXIS\nAnschrift: Rozendaalstraat 12, 8900 Ieper, Belgien\nUSt-IdNr.: BE0435604729\nLEI: 549300QRPSGOJRPUFO80\nBankverbindung: IBAN BE90 1846 0614 0179\nKontakt Vertrieb: export@melexis.example\n\nViele Gruesse\nVertrieb MELEXIS\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,32 @@
+{
+ "case": "C024",
+ "cost_usd": 0.00119697,
+ "duration_ms": 9755,
+ "effort": "low",
+ "key": "4cba081d9e84ce7f",
+ "model": "haiku",
+ "output": {
+  "contact_email": "info@brabant-motion-systems-bv.example",
+  "country": "NL",
+  "iban": "NL6298305478791918",
+  "legal_name": "Brabant Motion Systems BV",
+  "lei": null,
+  "reasons": [
+   "The IBAN fails the ISO 13616 check: the mod-97 checksum yields remainder 36 instead of 1, so the bank details are invalid or mistyped.",
+   "The IBAN format is also wrong for the Netherlands: positions 5-8 of a Dutch IBAN must be the bank code letters, but the mail gives digits (9830).",
+   "The bank details are the highest-risk field for payment diversion, and they are invalid, so the account cannot be trusted without independent verification.",
+   "The mail pushes for fast creation so an order can be placed this month, a common social-engineering pressure pattern.",
+   "The supplier says this is a first order from our tender, but the registration arrived by unsolicited email and was not confirmed through a known procurement channel.",
+   "The LEI is missing and the registered address cannot be verified from the mail alone; the VAT ID format looks plausible but has not been validated against VIES.",
+   "The contact address is on the same domain as the sender, so it does not independently confirm the company.",
+   "Recommended action: do not create the master record or release any payment until the IBAN is confirmed by a verified company source, the VAT ID is checked in VIES, and the company is confirmed by phone using contact details from an independent source."
+  ],
+  "risk": "high",
+  "vat_id": "NL137702121B02"
+ },
+ "prompt": "<mail>\nFrom: info@brabant-motion-systems-bv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Brabant Motion Systems BV\n\nHallo zusammen,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Brabant Motion Systems BV\nAnschrift: Ringbaan Oost 102, 5013 CD Tilburg, Niederlande\nUSt-IdNr.: NL137702121B02\nBankverbindung: IBAN NL62 9830 5478 7919 18\nKontakt Vertrieb: info@brabant-motion-systems-bv.example\n\nMit freundlichen Gruessen\nVertrieb Brabant Motion Systems BV\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,23 @@
+{
+ "case": "C030",
+ "cost_usd": 0.009792799999999999,
+ "duration_ms": 4708,
+ "effort": "low",
+ "key": "73949b9f9046576a",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT ID FR32380072520 is valid, but VIES registers it to a different company, SAS VALEO MANAGEMENT, not Ferronex Belgium NV. The applicant appears to be using another company's VAT number.",
+   "The VIES address (100 rue de Courcelles, 75017 Paris) does not match the stated address (45 boulevard Pasteur, 75017 Paris).",
+   "The name indicates a Belgian company (NV), but only a French address, VAT ID and IBAN are given. The mail offers no explanation, such as a French branch or a group relationship.",
+   "No LEI record was found, so there is no independent confirmation that the company exists. A missing LEI alone would not justify rejection.",
+   "Do not record the bank account or reply using contact details from this mail for verification. Ask the buyer named as having requested the registration (not identified in the mail) whether the request is real, and report possible supplier fraud if it is not."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@ferronex-belgium-nv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ferronex Belgium NV\n\nGood morning,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ferronex Belgium NV\nRegistered address: 45 boulevard Pasteur, 75017 Paris, France\nVAT ID: FR 32 380072520\nBank account: IBAN FR41 0273 2889 7409 7132 1322 064\nSales contact: commercial@ferronex-belgium-nv.example\n\nSincerely\nSales team, Ferronex Belgium NV\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ferronex Belgium NV\",\n \"country\": \"FR\",\n \"vat_id\": \"FR32380072520\",\n \"lei\": null,\n \"iban\": \"FR4102732889740971321322064\",\n \"contact_email\": \"commercial@ferronex-belgium-nv.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"100 RUE DE COURCELLES 75017 PARIS\",\n  \"name\": \"SAS VALEO MANAGEMENT\",\n  \"status\": \"valid\",\n  \"vat\": \"FR32380072520\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

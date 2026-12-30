@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "SAVENCIA",
+ "records": [
+  {
+   "city": "Viroflay",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SAVENCIA FROMAGE & DAIRY INTERNATIONAL",
+   "lei": "52990048H5CO4CL78I28",
+   "postal_code": "78220",
+   "registered_as": "402 927 628",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "42 Rue Rieussec"
+  },
+  {
+   "city": "Paris",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SAVENCIA HOLDING",
+   "lei": "52990098RX55U2BG0V44",
+   "postal_code": "75007",
+   "registered_as": "679 808 147",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "65 avenue de Ségur"
+  },
+  {
+   "city": "VIROFLAY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SAVENCIA FROMAGE & DAIRY EUROPE",
+   "lei": "52990097D568W8AIYZ83",
+   "postal_code": "78220",
+   "registered_as": "351 014 352",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "42 RUE DE RIEUSSEC"
+  },
+  {
+   "city": "VIROFLAY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SAVENCIA PRODUITS LAITIERS INTERNATIONAL",
+   "lei": "529900VDMBJWN1BDG878",
+   "postal_code": "78220",
+   "registered_as": "325 508 653",
+   "registered_at": "RA000192",
+   "registration_status": "LAPSED",
+   "street": "91 RUE JOSEPH BERTRAND"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "FCPE SAVENCIA S.A.",
+   "lei": "969500QKJ4AUXEHWME02",
+   "postal_code": "75013",
+   "registered_as": "8130",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "43 AVENUE PIERRE MENDES FRANCE"
+  }
+ ],
+ "status": "ok"
+}

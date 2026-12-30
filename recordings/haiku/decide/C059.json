@@ -1,0 +1,24 @@
+{
+ "case": "C059",
+ "cost_usd": 0.00073869,
+ "duration_ms": 5089,
+ "effort": "low",
+ "key": "20532269d3b89c1f",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Probable payment-diversion fraud: the mail asks us to use a new bank account because of a 'bank partner change'. That is a classic business email compromise pattern, and it is the main reason to stop here.",
+   "The bank account is Cypriot (IBAN CY44...), but the company is registered in France. Nothing in the registration explains why a French supplier would pay into a Cypriot account.",
+   "The only contact is a freemail address (proton.me) that does not match any corporate domain for VALLOUREC OIL AND GAS. The name also suggests an impersonation of the well-known Vallourec group.",
+   "GLEIF shows the LEI registration as LAPSED, even though the entity status is ACTIVE. The LEI is therefore not currently valid.",
+   "VIES confirms that the VAT ID is valid and that the name and address match. This does not offset the bank and contact red flags, because a valid VAT number can be used by an impersonator.",
+   "Recommended next step: do not create the vendor record. Forward the mail to IT security/fraud for review, and check whether any existing supplier or payment instruction is tied to this name or IBAN. The sanctions list and ERP duplicate results were not included in the evidence and should be checked as well."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vallourec-oil-.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: VALLOUREC OIL AND GAS\n\nDear procurement team,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: VALLOUREC OIL AND GAS\nRegistered address: 54 Rue Anatole France, 59620 Aulnoye-Aymeries, France\nVAT ID: FR77384627170\nLEI: 9695000Z7GZN6AMKFD16\nBank account: IBAN CY44 3955 5507 4457 2391 1043 2994\nSales contact: vallourec-oil-.sales@proton.me\n\nBest regards\nSales team, VALLOUREC OIL AND GAS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"VALLOUREC OIL AND GAS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR77384627170\",\n \"lei\": \"9695000Z7GZN6AMKFD16\",\n \"iban\": \"CY44395555074457239110432994\",\n \"contact_email\": \"vallourec-oil-.sales@proton.me\"\n}\n\nFlags: freemail_contact, iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"AULNOYE-AYMERIES\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"VALLOUREC OIL AND GAS\",\n  \"lei\": \"9695000Z7GZN6AMKFD16\",\n  \"postal_code\": \"59620\",\n  \"registered_as\": \"384627170\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"LAPSED\",\n  \"status\": \"found\",\n  \"street\": \"54 RUE ANATOLE FRANCE\"\n },\n \"vies\": {\n  \"address\": \"54 RUE ANATOLE FRANCE 59620 AULNOYE AYMERIES\",\n  \"name\": \"VALLOUREC OIL AND GAS\",\n  \"status\": \"valid\",\n  \"vat\": \"FR77384627170\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

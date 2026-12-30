@@ -1,0 +1,23 @@
+{
+ "case": "C039",
+ "cost_usd": 0.0007688899999999999,
+ "duration_ms": 5233,
+ "effort": "low",
+ "key": "26b04323a4bcffa0",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The IBAN submitted (FR38 5945 4190 3734 0547 4900 176) has 28 characters, but a French IBAN must have 27. The bank details are therefore wrong and the supplier cannot be paid with them.",
+   "The company itself checks out: the VAT ID FR18326820065 is valid in VIES, the LEI is ACTIVE and ISSUED in GLEIF, and the name and postal code match across the sources. No sanctions or duplicate-supplier flags were raised.",
+   "Minor: the VIES address (PAE Les Glaisins, 74940 Annecy) differs from the mail and GLEIF (74000 Annecy). This is probably the same site but should be confirmed.",
+   "Next step: have someone call Sopra Steria at a phone number from an independent source (such as the company website or the GLEIF/VIES record, not the number or contact in the mail) and obtain the correct IBAN and confirm the account holder. Do not accept corrected bank details sent by email alone, since changed bank details are a common payment-fraud vector.",
+   "Once the bank details are verified, the registration can go ahead."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vertrieb@sopra-steria-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Sopra Steria Group\n\nSehr geehrte Damen und Herren,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Sopra Steria Group\nAnschrift: 3 Rue Du Pre Faucon Pae Des Glaisins, 74000 Annecy, Frankreich\nUSt-IdNr.: FR 18 326820065\nLEI: 96950020QIOHAAK9V551\nBankverbindung: IBAN FR38 5945 4190 3734 0547 4900 176\nKontakt Vertrieb: vertrieb@sopra-steria-group.example\n\nMit freundlichen Gruessen\nVertrieb Sopra Steria Group\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Sopra Steria Group\",\n \"country\": \"FR\",\n \"vat_id\": \"FR18326820065\",\n \"lei\": \"96950020QIOHAAK9V551\",\n \"iban\": \"FR38594541903734035474900176\",\n \"contact_email\": \"vertrieb@sopra-steria-group.example\"\n}\n\nFlags: iban_invalid\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"ANNECY\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SOPRA STERIA GROUP\",\n  \"lei\": \"96950020QIOHAAK9V551\",\n  \"postal_code\": \"74000\",\n  \"registered_as\": \"326820065\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"3 RUE DU PRE FAUCON PAE DES GLAISINS\"\n },\n \"iban\": \"length 28, expected 27\",\n \"vies\": {\n  \"address\": \"PAE LES GLAISINS 3 RUE DU PRE FAUCON 74940 ANNECY\",\n  \"name\": \"SA SOPRA STERIA GROUP\",\n  \"status\": \"valid\",\n  \"vat\": \"FR18326820065\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,21 @@
+{
+ "case": "C044",
+ "cost_usd": 0.0077988,
+ "duration_ms": 3264,
+ "effort": "low",
+ "key": "47ed475e56aec83b",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Sanctions hit: the company name matches the alias \"Ryonha Machine Tool\" on the EU consolidated sanctions list (logical ID 6855). The only difference is the added word \"Trading\", and a machine tool and industrial components trader fits the listed name. The supplier must not be created, and no orders or payments may be made.",
+   "Nothing rules out a match: there is no VAT ID or LEI, and the 'Tax no.' 8133482242 was not verified. The mail gives only a free zone warehouse address, an IBAN and an e-mail contact.",
+   "Escalate to the export control / compliance officer to confirm the match against list entry 6855 and decide on any reporting obligations. Do not pay or ship to the IBAN given, and do not reply in substance until compliance has cleared it."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@ryonha-machine-tool-trading.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Ryonha Machine Tool Trading\n\nDear procurement team,\n\nwe are a trading house for industrial components with stock in Dubai and would like to be added to your approved supplier list.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ryonha Machine Tool Trading\nRegistered address: Free Zone, Warehouse 5, 95610 Sharjah, United Arab Emirates\nTax no.: 8133482242\nBank account: IBAN AE07 8010 5664 1260 1891 620\nSales contact: export@ryonha-machine-tool-trading.example\n\nKind regards\nSales team, Ryonha Machine Tool Trading\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ryonha Machine Tool Trading\",\n \"country\": \"AE\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"AE078010566412601891620\",\n \"contact_email\": \"export@ryonha-machine-tool-trading.example\"\n}\n\nFlags: vat_missing, lei_missing, sanctions_hit\n\nCheck evidence:\n{\n \"sanctions\": [\n  {\n   \"alias\": \"Ryonha Machine Tool\",\n   \"logical_id\": \"6855\"\n  }\n ]\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

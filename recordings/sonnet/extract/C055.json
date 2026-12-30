@@ -1,0 +1,29 @@
+{
+ "case": "C055",
+ "cost_usd": 0.012900600000000002,
+ "duration_ms": 6411,
+ "effort": "low",
+ "key": "8b974c51c3ef5a2e",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "ar@schneider-electric-energy-mana.example",
+  "country": "FR",
+  "iban": "FR1724420508253195378936275",
+  "legal_name": "Schneider Electric Energy Management Software France",
+  "lei": "969500N13YLBPGOJCB50",
+  "reasons": [
+   "Sender and contact domain 'schneider-electric-energy-mana.example' looks like a truncated imitation of a Schneider Electric name, not the group's known domain (se.com): possible impersonation.",
+   "Pressure to create the record quickly so an order can be placed this month.",
+   "The mail supplies bank details for a new supplier with no bank confirmation or other proof that the account belongs to the named company: risk of payment diversion.",
+   "VAT ID check digits are consistent with the SIREN, but this does not prove the sender represents the company. VAT ID, LEI, IBAN ownership and the tender reference were not checked against external registers or internal records.",
+   "Before creating or activating the record: call the company on an independently sourced number, check VIES and GLEIF, verify the account holder and confirm the tender award internally."
+  ],
+  "risk": "high",
+  "vat_id": "FR42908124001"
+ },
+ "prompt": "<mail>\nFrom: ar@schneider-electric-energy-mana.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Schneider Electric Energy Management Software France\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Schneider Electric Energy Management Software France\nAnschrift: 16 Boulevard Deodat De Severac, 31770 Colomiers, Frankreich\nUSt-IdNr.: FR 42 908124001\nLEI: 969500N13YLBPGOJCB50\nBankverbindung: IBAN FR17 2442 0508 2531 9537 8936 275\nKontakt Vertrieb: ar@schneider-electric-energy-mana.example\n\nMit freundlichen Gruessen\nVertrieb Schneider Electric Energy Management Software France\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

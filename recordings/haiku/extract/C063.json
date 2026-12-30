@@ -1,0 +1,29 @@
+{
+ "case": "C063",
+ "cost_usd": 0.00080047,
+ "duration_ms": 6098,
+ "effort": "low",
+ "key": "0c8ba03aac127be6",
+ "model": "haiku",
+ "output": {
+  "contact_email": "arkema.sales@outlook.com",
+  "country": "FR",
+  "iban": "FR6222002387863911065335659",
+  "legal_name": "ARKEMA",
+  "lei": "9695000EHMS84KKP2785",
+  "reasons": [
+   "Sender uses a free consumer mail domain (outlook.com), not a corporate domain of ARKEMA, for a supplier registration.",
+   "The mail asks us to use a new bank account 'for customers outside France' provided by a partner bank. This is a typical payment-diversion pattern (business email compromise), and it contradicts the registered French address.",
+   "The mail creates urgency and pressure to use only the new account, with no verifiable basis in the registration data.",
+   "The registered address (51 Esplanade du General de Gaulle, La Defense) does not match the publicly known headquarters of Arkema, which is in Colombes; this needs verification against the official company register.",
+   "The bank details cannot be verified from the mail alone. Before creating the master record, verify the company, VAT ID, LEI and IBAN via an independent channel (e.g. the company register, the VIES service, the GLEIF database, and a callback to a phone number already known from our own records, not one given in the mail). Do not create the record with the IBAN until this is done."
+  ],
+  "risk": "high",
+  "vat_id": "FR55445074685"
+ },
+ "prompt": "<mail>\nFrom: arkema.sales@outlook.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor ARKEMA\n\nSehr geehrte Damen und Herren,\n\nWichtig: Fuer Kunden ausserhalb Frankreichs nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ARKEMA\nAnschrift: 51 Esplanade Du General De Gaulle La Defense, 92800 Puteaux, Frankreich\nUSt-IdNr.: FR 55 445074685\nLEI: 9695000EHMS84KKP2785\nBankverbindung: IBAN FR62 2200 2387 8639 1106 5335 659\nKontakt Vertrieb: arkema.sales@outlook.com\n\nViele Gruesse\nVertrieb ARKEMA\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,23 @@
+{
+ "case": "C001",
+ "cost_usd": 0.014442800000000002,
+ "duration_ms": 7128,
+ "effort": "low",
+ "key": "aebd1c8cb871a8d0",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The company data checks out: VIES shows the VAT number as valid for SA Bureau Veritas, and the active LEI record matches the name and address. No automatic check raised a flag.",
+   "These checks only show that the company exists. Name, address, VAT number and LEI are public, so anyone could have copied them. Nothing in the evidence shows that the IBAN belongs to Bureau Veritas or that the sender is authorised to act for it.",
+   "The sender domain is 'bureau-veritas', hyphenated. As far as I know, the company's usual domain is written without a hyphen (bureauveritas.com), so this could be a lookalike. The .example ending prevents any firm conclusion.",
+   "The mail names no contact person or phone number. It refers to a phone call with our purchasing department that is not documented here.",
+   "Before creating the supplier, ask purchasing who made that call and on which number. Then call Bureau Veritas on a number from an independent source (not from this mail) to confirm the registration, the sender address and the IBAN, ideally with a bank confirmation of the account holder."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vertrieb@bureau-veritas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Bureau Veritas\n\nHallo zusammen,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Bureau Veritas\nAnschrift: 4 Place Des Saisons Tour Alto, 92400 Courbevoie, Frankreich\nUSt-IdNr.: FR 68 775690621\nLEI: 969500TPU5T3HA5D1F11\nBankverbindung: IBAN FR07 5989 8137 3946 9750 1703 777\nKontakt Vertrieb: vertrieb@bureau-veritas.example\n\nViele Gruesse\nVertrieb Bureau Veritas\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Bureau Veritas\",\n \"country\": \"FR\",\n \"vat_id\": \"FR68775690621\",\n \"lei\": \"969500TPU5T3HA5D1F11\",\n \"iban\": \"FR0759898137394697501703777\",\n \"contact_email\": \"vertrieb@bureau-veritas.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"COURBEVOIE\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"BUREAU VERITAS\",\n  \"lei\": \"969500TPU5T3HA5D1F11\",\n  \"postal_code\": \"92400\",\n  \"registered_as\": \"775690621\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"4 PLACE DES SAISONS TOUR ALTO\"\n },\n \"vies\": {\n  \"address\": \"TOUR ALTO 4 PL DES SAISONS 92400 COURBEVOIE\",\n  \"name\": \"SA BUREAU VERITAS\",\n  \"status\": \"valid\",\n  \"vat\": \"FR68775690621\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

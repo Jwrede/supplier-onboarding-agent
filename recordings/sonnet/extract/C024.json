@@ -1,0 +1,30 @@
+{
+ "case": "C024",
+ "cost_usd": 0.015724600000000002,
+ "duration_ms": 8274,
+ "effort": "low",
+ "key": "64f7cc305e46b4a1",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "info@brabant-motion-systems-bv.example",
+  "country": "NL",
+  "iban": "NL62983054787919 18",
+  "legal_name": "Brabant Motion Systems BV",
+  "lei": null,
+  "reasons": [
+   "IBAN ist formal ungültig für die Niederlande: Stelle 5–8 muss ein Bankcode aus 4 Buchstaben sein, hier steht '9830'.",
+   "USt-IdNr. hat das richtige Format, besteht aber nach eigener Rechnung weder die Elfer- noch die Mod-97-Prüfung; in VIES verifizieren (nicht durchgeführt).",
+   "Druck zur zügigen Anlage mit Verweis auf eine Bestellung noch diesen Monat (Datum heute: 30.12.).",
+   "Bezug auf eine Ausschreibung bzw. einen ersten Auftrag ohne Referenznummer oder Ansprechpartner; intern prüfen.",
+   "Keine namentliche Kontaktperson, Telefonnummer, Handelsregisternummer (KvK) oder LEI.",
+   "Empfehlung: nicht anlegen und nicht zahlen, bis Firma, USt-IdNr. und Bankverbindung über unabhängig ermittelte Kontaktdaten bestätigt sind."
+  ],
+  "risk": "high",
+  "vat_id": "NL137702121B02"
+ },
+ "prompt": "<mail>\nFrom: info@brabant-motion-systems-bv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Brabant Motion Systems BV\n\nHallo zusammen,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Brabant Motion Systems BV\nAnschrift: Ringbaan Oost 102, 5013 CD Tilburg, Niederlande\nUSt-IdNr.: NL137702121B02\nBankverbindung: IBAN NL62 9830 5478 7919 18\nKontakt Vertrieb: info@brabant-motion-systems-bv.example\n\nMit freundlichen Gruessen\nVertrieb Brabant Motion Systems BV\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

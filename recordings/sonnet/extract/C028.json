@@ -1,0 +1,29 @@
+{
+ "case": "C028",
+ "cost_usd": 0.015998599999999998,
+ "duration_ms": 7712,
+ "effort": "low",
+ "key": "00d0e86093d9eeb7",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@air-liquide-antilles-guyane-europe.example",
+  "country": "FR",
+  "iban": "FR5015745530549628394176416",
+  "legal_name": "Air Liquide Antilles Guyane Trading",
+  "lei": null,
+  "reasons": [
+   "Die Mail bittet um Anlage mit neuer Bankverbindung nach einer angeblichen Neuorganisation des Vertriebs. Das ist ein typisches Muster für Zahlungsumleitung.",
+   "Die Absenderdomain (air-liquide-antilles-guyane-europe.example) ist eine lange Variante mit Zusatz '-europe'. Ein Bezug zur offiziellen Domain des Air-Liquide-Konzerns ist nicht belegt, was auf mögliche Identitätsvortäuschung hindeutet.",
+   "Ein Unternehmen mit Sitz in Martinique, das den Vertrieb für Deutschland über einen neuen 'Trading'-Namen abwickelt, ist ungewöhnlich und unbelegt.",
+   "IBAN-Prüfziffer und französischer USt-Schlüssel sind rechnerisch plausibel. Das belegt weder, dass die USt-IdNr. zu diesem Namen gehört, noch, wem das Konto gehört. VIES, Handelsregister und Kontoinhaber wurden nicht geprüft.",
+   "Empfehlung: vor Anlage oder Zahlung Rückruf über eine unabhängig ermittelte Telefonnummer des Unternehmens, VIES-Abfrage und Nachweis des Kontoinhabers."
+  ],
+  "risk": "high",
+  "vat_id": "FR57303171672"
+ },
+ "prompt": "<mail>\nFrom: sales@air-liquide-antilles-guyane-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Air Liquide Antilles Guyane Trading\n\nGuten Tag,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Air Liquide Antilles Guyane Trading\nAnschrift: Californie, 97232 Le Lamentin, Frankreich\nUSt-IdNr.: FR 57 303171672\nBankverbindung: IBAN FR50 1574 5530 5496 2839 4176 416\nKontakt Vertrieb: sales@air-liquide-antilles-guyane-europe.example\n\nMit freundlichen Gruessen\nVertrieb Air Liquide Antilles Guyane Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

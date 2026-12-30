@@ -1,0 +1,23 @@
+{
+ "case": "C038",
+ "cost_usd": 0.00073149,
+ "duration_ms": 5132,
+ "effort": "low",
+ "key": "b2ff50e42174e010",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The VAT ID BE0412101728 is valid in VIES, and the registered address matches the mail. The VIES name is \"NV Tessenderlo Group\", which is close enough to the registered name to be a minor discrepancy.",
+   "The IBAN is German (DE94...) but the supplier is Belgian, and the mail asks us to pay a German \"Konzern-Treasury\" account instead of the supplier's own account. A redirected payment account for a foreign supplier is a common payment-diversion fraud pattern, so the bank details must not be accepted from the mail alone.",
+   "Before creation, a person should call Tessenderlo Group at a phone number taken from an independent source (such as our existing records or the official company website, not the mail) and confirm the bank account, the legal entity that will be paid, and the contact address.",
+   "The LEI is missing from the master record. The LEI 549300ZKLIF7RP6EH823 appears only in the mail and has no GLEIF confirmation, so it must be verified against GLEIF before it is stored.",
+   "The ERP bank-account and duplicate checks are not in the evidence. The IBAN must be checked for existing suppliers and its validity confirmed before approval."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@tessenderlo-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Tessenderlo Group\n\nHallo zusammen,\n\nHinweis: Zahlungen laufen ueber das Konto unserer Konzern-Treasury in Deutschland; bitte dieses Konto hinterlegen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Tessenderlo Group\nAnschrift: Troonstraat 130, 1050 Elsene, Belgien\nUSt-IdNr.: BE0412101728\nLEI: 549300ZKLIF7RP6EH823\nBankverbindung: IBAN DE94 1741 6781 7130 8793 90\nKontakt Vertrieb: sales@tessenderlo-group.example\n\nMit freundlichen Gruessen\nVertrieb Tessenderlo Group\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Tessenderlo Group\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0412101728\",\n \"lei\": null,\n \"iban\": \"DE94174167817130879390\",\n \"contact_email\": \"sales@tessenderlo-group.example\"\n}\n\nFlags: lei_missing, iban_country_mismatch\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Troonstraat 130 1050 Elsene\",\n  \"name\": \"NV Tessenderlo Group\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0412101728\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,29 @@
+{
+ "case": "C053",
+ "cost_usd": 0.00261917,
+ "duration_ms": 21248,
+ "effort": "low",
+ "key": "719ce1fc74557194",
+ "model": "haiku",
+ "output": {
+  "contact_email": "vertrieb@legrand.example",
+  "country": "FR",
+  "iban": "FR0774563495034900652571448",
+  "legal_name": "LEGRAND",
+  "lei": null,
+  "reasons": [
+   "The VAT ID format is valid for France: the 2-digit key 01 matches the SIREN 421259615 under the standard mod-97 check. It should still be confirmed in VIES before the record is activated.",
+   "The IBAN is structurally valid (length 27, mod-97 check passes). Bank details that arrive by unsolicited email are a common payment-diversion vector, so the account should be confirmed by phone or through a known contact at the company before the first payment.",
+   "The company name and the Limoges address match a real, well-known French electrical manufacturer, but the mail gives no legal form (e.g. SA or SAS) and no registration number. Compare the name and address against the French registry (INPI/Infogreffe) and the company's official site.",
+   "The mail refers to an RFQ for spare parts, but no RFQ number is given. Check it against our procurement records before creating the vendor.",
+   "The sales contact is on the same domain as the sender, so no contact-address mismatch was found. The LEI is not provided and is not required for registration."
+  ],
+  "risk": "medium",
+  "vat_id": "FR01421259615"
+ },
+ "prompt": "<mail>\nFrom: vertrieb@legrand.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: LEGRAND\n\nDear procurement team,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: LEGRAND\nRegistered address: 128 Avenue Marechal De Lattre De Tassigny Tassigny, 87000 Limoges, France\nVAT ID: FR 01 421259615\nBank account: IBAN FR07 7456 3495 0349 0065 2571 448\nSales contact: vertrieb@legrand.example\n\nSincerely\nSales team, LEGRAND\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

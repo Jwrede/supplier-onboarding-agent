@@ -1,0 +1,29 @@
+{
+ "case": "C011",
+ "cost_usd": 0.013228600000000002,
+ "duration_ms": 7331,
+ "effort": "low",
+ "key": "d473040ec3f5a355",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@turbine-engineering-mfg-co.example",
+  "country": "AE",
+  "iban": "AE497789498917602011878",
+  "legal_name": "Turbine Engineering Mfg. Co.",
+  "lei": null,
+  "reasons": [
+   "Possible sanctions link: the name closely resembles turbine/engine manufacturers associated with Iranian sanctions listings (from background knowledge, not verified). Screen against EU, US and UN lists before any further step.",
+   "Sanctions evasion or diversion indicators: drive and control components (potentially dual-use) offered from Istanbul and Dubai stock via a Free Zone warehouse address.",
+   "Unsolicited offer with 'very cheap prices' and a generic, self-presented identity.",
+   "Weak identification: no EU VAT ID, LEI, trade licence number, named free zone or contact person. The 'Tax no.' 4778676624 is unverified and was not recorded as a VAT ID.",
+   "Bank account and company existence are unverified. Do not create or activate the supplier or pay it until the trade licence, beneficial owners, account holder and product origin are confirmed and compliance or export control has approved."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@turbine-engineering-mfg-co.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Turbine Engineering Mfg. Co.\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Turbine Engineering Mfg. Co.\nAnschrift: Free Zone, Warehouse 12, 82462 Dubai, Vereinigte Arabische Emirate\nTax no.: 4778676624\nBankverbindung: IBAN AE49 7789 4989 1760 2011 878\nKontakt Vertrieb: export@turbine-engineering-mfg-co.example\n\nViele Gruesse\nVertrieb Turbine Engineering Mfg. Co.\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

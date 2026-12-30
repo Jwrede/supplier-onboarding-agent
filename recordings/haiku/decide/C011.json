@@ -1,0 +1,23 @@
+{
+ "case": "C011",
+ "cost_usd": 0.0008606899999999999,
+ "duration_ms": 6943,
+ "effort": "low",
+ "key": "6561aa0c0d4c14dd",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "No VAT ID in the master record. The mail lists a 'Tax no.' 4778676624, but it does not match a UAE TRN (15 digits) or any EU format, and VIES cannot validate UAE numbers.",
+   "No LEI, and no registry extract or other independent proof that the company exists. The name and address rest only on the supplier's own mail.",
+   "The check evidence is empty. Sanctions screening (EU list) and the ERP duplicate check for the IBAN and tax number have no recorded results, so the company cannot be cleared.",
+   "Risk indicators: unsolicited mail that promises 'very cheap' prices, stock held in two different locations (Istanbul and Dubai), a free-zone warehouse address, and a bank account in a non-EU country. Together these fit common payment-fraud and bank-diversion patterns.",
+   "Resubmission is possible if the company provides a trade register extract, a 15-digit UAE TRN, and a bank confirmation letter. Any resubmission must be verified by phone using a number from an independent source, not one given in the mail, and the sanctions check must be rerun."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@turbine-engineering-mfg-co.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Turbine Engineering Mfg. Co.\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Turbine Engineering Mfg. Co.\nAnschrift: Free Zone, Warehouse 12, 82462 Dubai, Vereinigte Arabische Emirate\nTax no.: 4778676624\nBankverbindung: IBAN AE49 7789 4989 1760 2011 878\nKontakt Vertrieb: export@turbine-engineering-mfg-co.example\n\nViele Gruesse\nVertrieb Turbine Engineering Mfg. Co.\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Turbine Engineering Mfg. Co.\",\n \"country\": \"AE\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"AE497789498917602011878\",\n \"contact_email\": \"export@turbine-engineering-mfg-co.example\"\n}\n\nFlags: vat_missing, lei_missing\n\nCheck evidence:\n{}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

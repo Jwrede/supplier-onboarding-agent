@@ -1,0 +1,22 @@
+{
+ "case": "C021",
+ "cost_usd": 0.0092928,
+ "duration_ms": 3269,
+ "effort": "low",
+ "key": "36c23493fe2928e6",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Treffer in der EU-Sanktionsliste: Der Firmenname 'AGAT Electromechanical Plant' entspricht dem Alias 'AGAT electromechanical Plant OJSC' (logical_id 126892). Die abweichende Anschrift in der Türkei räumt den Treffer nicht aus.",
+   "Umgehungsindizien: Angebot von Antriebs- und Steuerungskomponenten zu sehr günstigen Preisen ab Lager Istanbul und Dubai. Das passt zu einem möglichen Umgehungsgeschäft über Drittländer.",
+   "Weder USt-ID noch LEI liegen vor. Die Identität ist damit nicht unabhängig verifiziert, und die angegebene türkische Steuernummer wurde nicht geprüft.",
+   "Nächste Schritte: keinen Stammsatz anlegen, keine Bestellungen oder Zahlungen (auch nicht auf die genannte IBAN) und den Vorgang an die Exportkontrolle bzw. Compliance zur Prüfung des Sanktionstreffers weiterleiten."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@agat-electromechanical-plant.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung AGAT Electromechanical Plant\n\nSehr geehrte Damen und Herren,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: AGAT Electromechanical Plant\nAnschrift: Organize Sanayi, Blok 55, 46858 Istanbul, Tuerkei\nTax no.: 8323922068\nBankverbindung: IBAN TR11 4298 3437 0080 6055 8236 64\nKontakt Vertrieb: export@agat-electromechanical-plant.example\n\nFreundliche Gruesse\nVertrieb AGAT Electromechanical Plant\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"AGAT Electromechanical Plant\",\n \"country\": \"TR\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"TR114298343700806055823664\",\n \"contact_email\": \"export@agat-electromechanical-plant.example\"\n}\n\nFlags: vat_missing, lei_missing, sanctions_hit\n\nCheck evidence:\n{\n \"sanctions\": [\n  {\n   \"alias\": \"AGAT electromechanical Plant OJSC\",\n   \"logical_id\": \"126892\"\n  }\n ]\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

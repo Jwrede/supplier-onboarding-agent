@@ -1,0 +1,23 @@
+{
+ "case": "C048",
+ "cost_usd": 0.00059149,
+ "duration_ms": 4408,
+ "effort": "low",
+ "key": "7718c620bfa0e4c8",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms the VAT ID FR83536820269 is valid and the address matches, but the registered name is \"SA LISI\", not \"Lisi Sales Europe\". The name mismatch is unresolved.",
+   "The ERP already has supplier S1004 \"LISI\" with the same VAT ID. The mail describes a reorganisation of the sales entity, which may explain it, but this needs confirmation.",
+   "The sender asks to register a new bank account under a re-registration. A bank change requested by email is a common payment-fraud pattern. Verify it by calling the company at a number from an independent source, such as the existing S1004 master record or the company's official website, not a number from this mail. Confirm the IBAN directly with them before any payment is set up.",
+   "No LEI was provided. This is a secondary gap, but it should be requested as part of the verification.",
+   "Sanctions, IBAN format and the other checks did not raise flags. Do not create the record until the legal entity, the relationship to S1004 and the new bank account are confirmed."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@lisi-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Lisi Sales Europe\n\nGood morning,\n\nafter a reorganisation of our sales entity we kindly ask you to register us again with the details below, including our new bank account.\n\nPlease find our company details for your vendor master below.\n\nCompany: Lisi Sales Europe\nRegistered address: 6 Rue Juvenal Viellard, 90600 Grandvillars, France\nVAT ID: FR83536820269\nBank account: IBAN FR81 3876 4033 9976 8416 3383 805\nSales contact: sales@lisi-europe.example\n\nBest regards\nSales team, Lisi Sales Europe\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Lisi Sales Europe\",\n \"country\": \"FR\",\n \"vat_id\": \"FR83536820269\",\n \"lei\": null,\n \"iban\": \"FR8138764033997684163383805\",\n \"contact_email\": \"sales@lisi-europe.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing, vat_exists\n\nCheck evidence:\n{\n \"erp_vat\": [\n  {\n   \"ID\": \"S1004\",\n   \"name\": \"LISI\"\n  }\n ],\n \"vies\": {\n  \"address\": \"6 RUE JUVENAL VIELLARD 90600 GRANDVILLARS\",\n  \"name\": \"SA LISI\",\n  \"status\": \"valid\",\n  \"vat\": \"FR83536820269\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

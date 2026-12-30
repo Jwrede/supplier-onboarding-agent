@@ -1,0 +1,23 @@
+{
+ "case": "C023",
+ "cost_usd": 0.00082409,
+ "duration_ms": 6477,
+ "effort": "low",
+ "key": "364e7bc9d8a82b68",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The payment account is in Cyprus (IBAN CY32...) but the company is registered in Belgium. The automated check flagged this mismatch, and the mail gives no explanation for it.",
+   "The mail pressures us to set up the vendor today and to route all payments to this account. Urgency combined with a changed or unusual payment account is a typical payment-fraud pattern.",
+   "The sales contact is a freemail address (gmail.com) rather than a company domain, and the local part 'ackermans-van-.sales' has a stray dot, so it is an unverified channel that could be spoofed.",
+   "VIES (valid, name and address match) and GLEIF (active, same registration number and address) confirm that the legal entity exists. They do not confirm that this bank account or this contact belongs to it.",
+   "Do not create the record from this mail. If the company is genuine, it can resubmit from a corporate domain with a bank account confirmed through an independently sourced phone number or the company's official website, and the ERP duplicate checks should be run on that account."
+  ]
+ },
+ "prompt": "<mail>\nFrom: ackermans-van-.sales@gmail.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: NV ACKERMANS & VAN HAAREN\n\nHello,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: NV ACKERMANS & VAN HAAREN\nRegistered address: Begijnenvest 113, 2000 Antwerpen, Belgium\nVAT ID: BE0404616494\nLEI: 5493005E2GHATS0Z6J59\nBank account: IBAN CY32 3975 3285 2171 3694 3147 1101\nSales contact: ackermans-van-.sales@gmail.com\n\nBest regards\nSales team, NV ACKERMANS & VAN HAAREN\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"NV ACKERMANS & VAN HAAREN\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404616494\",\n \"lei\": \"5493005E2GHATS0Z6J59\",\n \"iban\": \"CY32397532852171369431471101\",\n \"contact_email\": \"ackermans-van-.sales@gmail.com\"\n}\n\nFlags: freemail_contact, iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Antwerpen\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"ACKERMANS & VAN HAAREN\",\n  \"lei\": \"5493005E2GHATS0Z6J59\",\n  \"postal_code\": \"2000\",\n  \"registered_as\": \"0404616494\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Begijnenvest 113\"\n },\n \"vies\": {\n  \"address\": \"Begijnenvest 113 2000 Antwerpen\",\n  \"name\": \"NV ACKERMANS & VAN HAAREN\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404616494\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

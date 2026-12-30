@@ -1,0 +1,23 @@
+{
+ "case": "C022",
+ "cost_usd": 0.0097328,
+ "duration_ms": 4236,
+ "effort": "low",
+ "key": "b435748bfaea5d94",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports VAT ID DE194309990 as invalid, so the company's tax identity is not confirmed. Don't create the supplier until this is cleared.",
+   "Ask for proof of the VAT registration (for example a tax office certificate) or a corrected number, and check the result in VIES again. A typo or a recent or lapsed registration is possible, so this alone does not justify rejection.",
+   "Verify the company in the commercial register, and confirm the registration, VAT ID and IBAN by phone using a number from an independent source, not one taken from this mail.",
+   "Ask the Mertens buyer mentioned in the mail to confirm the request and say how the contact was made. Check that the sender domain really belongs to the company.",
+   "No LEI record is on file. This is common for smaller companies and is a minor point, but it leaves no second source for the company's identity."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@kessler-roth-antriebe-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Kessler & Roth Antriebe GmbH\n\nGood morning,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Kessler & Roth Antriebe GmbH\nRegistered address: Gewerbering 7, 74076 Heilbronn, Germany\nVAT ID: DE194309990\nBank account: IBAN DE48 9182 2347 4344 4176 87\nSales contact: info@kessler-roth-antriebe-gmbh.example\n\nBest regards\nSales team, Kessler & Roth Antriebe GmbH\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Kessler & Roth Antriebe GmbH\",\n \"country\": \"DE\",\n \"vat_id\": \"DE194309990\",\n \"lei\": null,\n \"iban\": \"DE48918223474344417687\",\n \"contact_email\": \"info@kessler-roth-antriebe-gmbh.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"DE194309990\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

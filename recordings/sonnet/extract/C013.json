@@ -1,0 +1,30 @@
+{
+ "case": "C013",
+ "cost_usd": 0.014478600000000001,
+ "duration_ms": 7692,
+ "effort": "low",
+ "key": "e487038e9f66babd",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@melexis.example",
+  "country": "BE",
+  "iban": "BE90184606140179",
+  "legal_name": "MELEXIS",
+  "lei": "549300QRPSGOJRPUFO80",
+  "reasons": [
+   "Bank details arrive by e-mail and are not verified. Confirm the IBAN and account holder by phone using a number from an independent source, not from this mail.",
+   "Possible impersonation: the name and address appear to match the known Belgian semiconductor company Melexis (from background knowledge, not checked in a register). Confirm that the sender domain melexis.example really belongs to it.",
+   "The mail says our purchasing department asked for the registration, but names no contact person or enquiry number. Check this internally.",
+   "A semiconductor maker registering for a spare-parts enquiry is somewhat unusual.",
+   "The IBAN checksum is formally valid, which does not show who owns the account. VAT ID and LEI were not checked against VIES or GLEIF.",
+   "The legal form is missing from the company name."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0435604729"
+ },
+ "prompt": "<mail>\nFrom: export@melexis.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor MELEXIS\n\nHallo zusammen,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: MELEXIS\nAnschrift: Rozendaalstraat 12, 8900 Ieper, Belgien\nUSt-IdNr.: BE0435604729\nLEI: 549300QRPSGOJRPUFO80\nBankverbindung: IBAN BE90 1846 0614 0179\nKontakt Vertrieb: export@melexis.example\n\nViele Gruesse\nVertrieb MELEXIS\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

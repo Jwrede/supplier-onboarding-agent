@@ -1,0 +1,19 @@
+{
+ "country": "BE",
+ "query": "EVS BROADCAST EQUIPMENT",
+ "records": [
+  {
+   "city": "SERAING",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "EVS",
+   "lei": "549300J0AJACIPKLTD62",
+   "postal_code": "4102",
+   "registered_as": "0452.080.178",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "RUE DU BOIS ST-JEAN 13"
+  }
+ ],
+ "status": "ok"
+}

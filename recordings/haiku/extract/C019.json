@@ -1,0 +1,31 @@
+{
+ "case": "C019",
+ "cost_usd": 0.0010932700000000001,
+ "duration_ms": 8993,
+ "effort": "low",
+ "key": "dad7537ef2c027eb",
+ "model": "haiku",
+ "output": {
+  "contact_email": "commercial@technova-industrie-sas.example",
+  "country": "FR",
+  "iban": "FR2935718211192978221615985",
+  "legal_name": "Technova Industrie SAS",
+  "lei": null,
+  "reasons": [
+   "Urgency pressure: the sender asks for a quick setup because a first order is planned this month, a common pattern in payment-diversion attempts.",
+   "Bank details were supplied by unsolicited email, so the IBAN must be verified independently before the vendor record is activated for payment.",
+   "VAT ID FR77384627170 has a valid French format and its check key matches the SIREN (computed by hand: key 77), which is consistent with a real registration; it has not been checked against the EU VIES service.",
+   "IBAN FR29 3571 8211 1929 7822 1615 985 has the correct French length (27 characters); its mod-97 checksum was not computed here and should be confirmed by the bank-verification step.",
+   "No LEI given, which is common for a company of this size but adds no verification.",
+   "Registered address (Aulnoye-Aymeries, France) and sales contact are on the same domain as the sender, which is consistent but not independent confirmation.",
+   "Recommended before activation: check the company in the French register (INSEE/Infogreffe) and VIES, and confirm the IBAN and company details by phone using a contact number from an independent source, not one from this mail."
+  ],
+  "risk": "medium",
+  "vat_id": "FR77384627170"
+ },
+ "prompt": "<mail>\nFrom: commercial@technova-industrie-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Technova Industrie SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Technova Industrie SAS\nRegistered address: 6 avenue de la Gare, 59620 Aulnoye-Aymeries, France\nVAT ID: FR77384627170\nBank account: IBAN FR29 3571 8211 1929 7822 1615 985\nSales contact: commercial@technova-industrie-sas.example\n\nKind regards\nSales team, Technova Industrie SAS\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

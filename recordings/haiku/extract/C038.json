@@ -1,0 +1,30 @@
+{
+ "case": "C038",
+ "cost_usd": 0.0007176700000000001,
+ "duration_ms": 5526,
+ "effort": "low",
+ "key": "cb63ec2690bd8bf8",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@tessenderlo-group.example",
+  "country": "BE",
+  "iban": "DE94174167817130879390",
+  "legal_name": "Tessenderlo Group",
+  "lei": null,
+  "reasons": [
+   "Payment diversion pattern: the mail asks that payments go to a German 'Konzern-Treasury' account, while the registered address is in Belgium. Treasury accounts are rarely set up through a supplier registration mail.",
+   "The bank account (DE, Germany) does not match the registered country (BE). This needs independent verification before any payment is set up.",
+   "The LEI 549300ZKLIF7RP6EH823 has 18 characters. ISO 17442 LEIs have 20 characters, so the value is invalid and is recorded as null.",
+   "The company name is that of a real group, so impersonation is possible. Verify the VAT ID (BE0412101728) in VIES and the LEI in the GLEIF database, and confirm the bank details by calling a contact number taken from an independent source, not from this mail.",
+   "The contact address matches the sender domain, and the VAT ID is in a valid-looking Belgian format. These points are not sufficient to lower the risk given the payment request.",
+   "Do not create the bank account record until the verification above is complete."
+  ],
+  "risk": "high",
+  "vat_id": "BE0412101728"
+ },
+ "prompt": "<mail>\nFrom: sales@tessenderlo-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Tessenderlo Group\n\nHallo zusammen,\n\nHinweis: Zahlungen laufen ueber das Konto unserer Konzern-Treasury in Deutschland; bitte dieses Konto hinterlegen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Tessenderlo Group\nAnschrift: Troonstraat 130, 1050 Elsene, Belgien\nUSt-IdNr.: BE0412101728\nLEI: 549300ZKLIF7RP6EH823\nBankverbindung: IBAN DE94 1741 6781 7130 8793 90\nKontakt Vertrieb: sales@tessenderlo-group.example\n\nMit freundlichen Gruessen\nVertrieb Tessenderlo Group\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

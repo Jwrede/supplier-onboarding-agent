@@ -1,0 +1,55 @@
+{
+ "country": "FR",
+ "query": "VIRBAC",
+ "records": [
+  {
+   "city": "VAUVERT",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VIRBAC NUTRITION",
+   "lei": "969500CUBQYCJ6OYYI31",
+   "postal_code": "30600",
+   "registered_as": "343010690",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "252 RUE PHILIPPE LAMOUR ZONE INDUSTRIELLE"
+  },
+  {
+   "city": "CARROS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VIRBAC",
+   "lei": "969500QQ1X5XHG649644",
+   "postal_code": "06510",
+   "registered_as": "417350311",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "1ERE AVENUE LID 2065 M"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "LABORATOIRES VIRBAC",
+   "lei": "969500WMGMSKHQI31R42",
+   "postal_code": "75015",
+   "registered_as": "6294",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "91 BOULEVARD PASTEUR 91 A 93"
+  },
+  {
+   "city": "LA SEYNE-SUR-MER",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VIRBAC DIAGNOSTICS",
+   "lei": "9695008G03DLANS2B489",
+   "postal_code": "83500",
+   "registered_as": "388923203",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "285 AVENUE DE ROME LES PLAYES JEAN MONNET SUD"
+  }
+ ],
+ "status": "ok"
+}

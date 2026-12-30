@@ -1,0 +1,29 @@
+{
+ "case": "C060",
+ "cost_usd": 0.00113647,
+ "duration_ms": 9558,
+ "effort": "low",
+ "key": "14acc2ef5cd179e7",
+ "model": "haiku",
+ "output": {
+  "contact_email": "vertrieb@trigano-vdl.example",
+  "country": "FR",
+  "iban": "FR0930805861834241520357203",
+  "legal_name": "Trigano Vdl",
+  "lei": "969500LXSFIHCM5SCE88",
+  "reasons": [
+   "Unsolicited registration mail with a bank account and an urgency request (order to be triggered 'this month'), a common pattern in payment-diversion fraud.",
+   "The mail claims a first order from our tender, but no tender reference or purchasing contact is given to confirm this.",
+   "The VAT ID is format-valid: the SIREN 458502838 passes the Luhn check and the VAT key 26 matches. The IBAN has the correct French length (27 characters). I did not verify the IBAN checksum or the LEI check digits.",
+   "Contact address uses the same domain as the sender, which is consistent but not independent proof.",
+   "Before creating the master record, verify the VAT ID in VIES, the LEI in GLEIF, and the company in the Infogreffe/French register. Confirm the bank details by calling a phone number already on file, not one from this mail."
+  ],
+  "risk": "medium",
+  "vat_id": "FR26458502838"
+ },
+ "prompt": "<mail>\nFrom: vertrieb@trigano-vdl.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Trigano Vdl\n\nHallo zusammen,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Trigano Vdl\nAnschrift: 4 Rue De Ventadour, 75001 Paris, Frankreich\nUSt-IdNr.: FR26458502838\nLEI: 969500LXSFIHCM5SCE88\nBankverbindung: IBAN FR09 3080 5861 8342 4152 0357 203\nKontakt Vertrieb: vertrieb@trigano-vdl.example\n\nMit freundlichen Gruessen\nVertrieb Trigano Vdl\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

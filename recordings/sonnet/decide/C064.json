@@ -1,0 +1,25 @@
+{
+ "case": "C064",
+ "cost_usd": 0.011686799999999999,
+ "duration_ms": 4923,
+ "effort": "low",
+ "key": "55993bab4076fee5",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The mail shows a typical payment fraud pattern: it announces a new account at a 'partner bank' for customers outside Belgium and asks that only this account be used.",
+   "The VAT number, LEI, name and address match VIES and GLEIF, but this is public data. It shows the company exists, not that the sender represents it or owns the IBAN.",
+   "No flags were raised, but nothing in the evidence shows who holds IBAN BE69 0252 3260 1873.",
+   "The sender domain 'melexis-group.example' is not confirmed by any check and could be a lookalike of the company's real domain.",
+   "Before creating the supplier, call Melexis at a number from an independent source, not from this mail. Confirm that they sent the request, that the domain is theirs and that the IBAN belongs to them, ideally with a bank confirmation of the account holder.",
+   "Make no payments to this IBAN until it is confirmed. If Melexis denies the request, reject it and report it as attempted fraud.",
+   "When creating the record, consider using the registered name 'NV Melexis' as shown in VIES."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@melexis-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Melexis\n\nHallo zusammen,\n\nWichtig: Fuer Kunden ausserhalb Belgiens nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Melexis\nAnschrift: Rozendaalstraat 12, 8900 Ieper, Belgien\nUSt-IdNr.: BE 0435.604.729\nLEI: 549300QRPSGOJRPUFO80\nBankverbindung: IBAN BE69 0252 3260 1873\nKontakt Vertrieb: sales@melexis-group.example\n\nViele Gruesse\nVertrieb Melexis\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Melexis\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0435604729\",\n \"lei\": \"549300QRPSGOJRPUFO80\",\n \"iban\": \"BE69025232601873\",\n \"contact_email\": \"sales@melexis-group.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Ieper\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"MELEXIS\",\n  \"lei\": \"549300QRPSGOJRPUFO80\",\n  \"postal_code\": \"8900\",\n  \"registered_as\": \"0435604729\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Rozendaalstraat 12\"\n },\n \"vies\": {\n  \"address\": \"Rozendaalstraat 12 8900 Ieper\",\n  \"name\": \"NV MELEXIS\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0435604729\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

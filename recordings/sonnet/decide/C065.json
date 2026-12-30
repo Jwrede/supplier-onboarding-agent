@@ -1,0 +1,23 @@
+{
+ "case": "C065",
+ "cost_usd": 0.0104368,
+ "duration_ms": 4260,
+ "effort": "low",
+ "key": "fac1b7db7e0405a6",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Typical payment fraud pattern: the mail pushes a 'new account at a partner bank' for customers outside Belgium and insists that only this account be used.",
+   "The sender and sales contact is a freemail address (recticel.sales@proton.me), not a company domain, so there is nothing to show the mail comes from RECTICEL.",
+   "VIES and GLEIF confirm that the company, address and VAT number exist. This is public data and does not show who sent the mail or who owns the IBAN.",
+   "Do not create the record or use IBAN BE27 7045 4596 7531. Do not reply to the proton.me address or use contact details from this mail.",
+   "Report the attempt to the responsible internal office, and warn RECTICEL using contact details from an independent source. If there is a real business relationship, start a new registration only after RECTICEL has confirmed it that way."
+  ]
+ },
+ "prompt": "<mail>\nFrom: recticel.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor RECTICEL\n\nHallo zusammen,\n\nWichtig: Fuer Kunden ausserhalb Belgiens nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: RECTICEL\nAnschrift: Avenue Du Bourget 42, 1130 Brussels, Belgien\nUSt-IdNr.: BE0405666668\nLEI: 549300R8K43AXHYP5M15\nBankverbindung: IBAN BE27 7045 4596 7531\nKontakt Vertrieb: recticel.sales@proton.me\n\nFreundliche Gruesse\nVertrieb RECTICEL\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"RECTICEL\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0405666668\",\n \"lei\": \"549300R8K43AXHYP5M15\",\n \"iban\": \"BE27704545967531\",\n \"contact_email\": \"recticel.sales@proton.me\"\n}\n\nFlags: freemail_contact\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"BRUSSELS\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"RECTICEL\",\n  \"lei\": \"549300R8K43AXHYP5M15\",\n  \"postal_code\": \"1130\",\n  \"registered_as\": \"0405.666.668\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"AVENUE DU BOURGET 42\"\n },\n \"vies\": {\n  \"address\": \"Bourgetlaan 42 1130 Brussel\",\n  \"name\": \"NV RECTICEL\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0405666668\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

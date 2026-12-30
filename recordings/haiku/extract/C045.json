@@ -1,0 +1,31 @@
+{
+ "case": "C045",
+ "cost_usd": 0.0014716699999999998,
+ "duration_ms": 12074,
+ "effort": "low",
+ "key": "c03ed91fa7fe3956",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@recticel.example",
+  "country": "BE",
+  "iban": "LU709258843952933992",
+  "legal_name": "RECTICEL",
+  "lei": "549300R8K43AXHYP5M15",
+  "reasons": [
+   "Registered address is in Belgium, but the bank account is an IBAN in Luxembourg. The mail says receivables are collected by a group treasury there, which is a possible payment-diversion pattern that should be verified before any payment.",
+   "The mail pre-emptively explains the foreign bank account, which is a common social-engineering tactic.",
+   "The Belgian VAT ID BE0405666668 is structurally valid: its check digits pass the modulo-97 test.",
+   "The IBAN LU709258843952933992 is structurally valid: its check digits pass the mod-97 test.",
+   "The LEI is 20 characters in the expected format, but its check digits were not verified.",
+   "The contact address matches the sender domain and the company name, which is consistent. Still, the registration should be confirmed by calling back on an independently sourced phone number (for example from the official register or a previously known contact), not using details from this mail.",
+   "Recommended action: verify the VAT ID in the VIES system, the LEI in the GLEIF database, and the company's existence in the Belgian KBO/BCE register. Obtain a bank confirmation letter for the Luxembourg account in the company's name before the first payment."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0405666668"
+ },
+ "prompt": "<mail>\nFrom: sales@recticel.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: RECTICEL\n\nHello,\n\nPlease note that all receivables are collected by our group treasury in Luxembourg, so the bank account is held there.\n\nPlease find our company details for your vendor master below.\n\nCompany: RECTICEL\nRegistered address: Avenue Du Bourget 42, 1130 Brussels, Belgium\nVAT ID: BE0405666668\nLEI: 549300R8K43AXHYP5M15\nBank account: IBAN LU70 9258 8439 5293 3992\nSales contact: sales@recticel.example\n\nBest regards\nSales team, RECTICEL\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

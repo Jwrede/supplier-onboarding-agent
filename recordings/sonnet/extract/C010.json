@@ -1,0 +1,29 @@
+{
+ "case": "C010",
+ "cost_usd": 0.0118926,
+ "duration_ms": 5949,
+ "effort": "low",
+ "key": "9c371bfcd460400d",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@arkema.example",
+  "country": "FR",
+  "iban": "LU164819742444812351",
+  "legal_name": "ARKEMA",
+  "lei": null,
+  "reasons": [
+   "Zahlungen sollen auf ein Konto in Luxemburg gehen, obwohl der Firmensitz in Frankreich ist. Das ist ein typisches Muster für Zahlungsumleitung.",
+   "Das Konto wird einer 'Konzern-Treasury' zugeordnet. Es gibt keinen Kontoinhaber, keine rechtliche Einheit und keinen Nachweis dafür.",
+   "Die Mail nutzt den Namen eines bekannten Konzerns ohne Rechtsform, ohne Ansprechperson, Telefonnummer oder LEI. Eine Identitätsanmaßung ist möglich.",
+   "USt-IdNr., Kontoinhaber und Absenderdomain wurden nicht extern geprüft.",
+   "Vor der Anlage der Bankverbindung: Rückruf über eine unabhängig ermittelte Nummer des Unternehmens, VIES-Prüfung und schriftliche Bestätigung des Kontoinhabers. Bis dahin das Konto nicht für Zahlungen freigeben."
+  ],
+  "risk": "high",
+  "vat_id": "FR55445074685"
+ },
+ "prompt": "<mail>\nFrom: sales@arkema.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor ARKEMA\n\nGuten Tag,\n\nHinweis: Zahlungen laufen ueber das Konto unserer Konzern-Treasury in Luxemburg; bitte dieses Konto hinterlegen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ARKEMA\nAnschrift: 51 Esplanade Du General De Gaulle La Defense, 92800 Puteaux, Frankreich\nUSt-IdNr.: FR55445074685\nBankverbindung: IBAN LU16 4819 7424 4481 2351\nKontakt Vertrieb: sales@arkema.example\n\nViele Gruesse\nVertrieb ARKEMA\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,30 @@
+{
+ "case": "C049",
+ "cost_usd": 0.0156086,
+ "duration_ms": 8545,
+ "effort": "low",
+ "key": "b3ea450f469f7983",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@ackermans-van-haaren.example",
+  "country": "BE",
+  "iban": "BE49158156387333",
+  "legal_name": "Ackermans & Van Haaren",
+  "lei": null,
+  "reasons": [
+   "Possible impersonation: from background knowledge (not checked in a register), Ackermans & Van Haaren is a listed Belgian investment holding at this address. A new-vendor request from it to supply a machine builder is unusual.",
+   "The sender and contact domain ackermans-van-haaren.example does not match the company's known domain (avh.be, from background knowledge).",
+   "The IBAN passes the international mod-97 check but fails the Belgian national account check digits (expected 19, found 33), so it is unlikely to be a real account.",
+   "The mail asks for a quick setup, citing a first order this month. It names no product, order reference, or contact person.",
+   "The VAT number has a valid format and checksum, but that does not show the sender is this company. VIES and register lookups were not performed.",
+   "Before creating or paying this vendor: hold the registration, confirm by phone using a number from an independent source (not from this mail), and verify the bank account holder."
+  ],
+  "risk": "high",
+  "vat_id": "BE0404616494"
+ },
+ "prompt": "<mail>\nFrom: export@ackermans-van-haaren.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ackermans & Van Haaren\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ackermans & Van Haaren\nRegistered address: Begijnenvest 113, 2000 Antwerpen, Belgium\nVAT ID: BE0404616494\nBank account: IBAN BE49 1581 5638 7333\nSales contact: export@ackermans-van-haaren.example\n\nBest regards\nSales team, Ackermans & Van Haaren\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

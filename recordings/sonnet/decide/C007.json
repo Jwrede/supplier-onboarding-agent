@@ -1,0 +1,23 @@
+{
+ "case": "C007",
+ "cost_usd": 0.0098988,
+ "duration_ms": 3992,
+ "effort": "low",
+ "key": "f4d37b2527eb482e",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Strong signs of supplier impersonation fraud: the request comes from a free Gmail address (sopra-steria-g.sales@gmail.com) made to look like Sopra Steria, not from a company domain.",
+   "The bank account is a Lithuanian IBAN (LT) for a French company, and the mail pushes a 'new bank partner' and says to use only this account. This is a typical payment diversion pattern.",
+   "The VAT ID and LEI are valid and match the company, but they are public data. They do not show that the sender represents the company or owns the account.",
+   "Do not create the record or pay to this IBAN. Do not reply to the Gmail address or use contact details from the mail.",
+   "Report the attempt internally (IT security or finance). Consider warning Sopra Steria through a contact taken from an independent source. If there is a real business need, start a new registration through that verified contact."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sopra-steria-g.sales@gmail.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: SA SOPRA STERIA GROUP\n\nHello,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: SA SOPRA STERIA GROUP\nRegistered address: 3 Rue Du Pre Faucon Pae Des Glaisins, 74000 Annecy, France\nVAT ID: FR18326820065\nLEI: 96950020QIOHAAK9V551\nBank account: IBAN LT54 2414 8856 8800 8818\nSales contact: sopra-steria-g.sales@gmail.com\n\nSincerely\nSales team, SA SOPRA STERIA GROUP\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SA SOPRA STERIA GROUP\",\n \"country\": \"FR\",\n \"vat_id\": \"FR18326820065\",\n \"lei\": \"96950020QIOHAAK9V551\",\n \"iban\": \"LT542414885688008818\",\n \"contact_email\": \"sopra-steria-g.sales@gmail.com\"\n}\n\nFlags: freemail_contact, iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"ANNECY\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SOPRA STERIA GROUP\",\n  \"lei\": \"96950020QIOHAAK9V551\",\n  \"postal_code\": \"74000\",\n  \"registered_as\": \"326820065\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"3 RUE DU PRE FAUCON PAE DES GLAISINS\"\n },\n \"vies\": {\n  \"address\": \"PAE LES GLAISINS 3 RUE DU PRE FAUCON 74940 ANNECY\",\n  \"name\": \"SA SOPRA STERIA GROUP\",\n  \"status\": \"valid\",\n  \"vat\": \"FR18326820065\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

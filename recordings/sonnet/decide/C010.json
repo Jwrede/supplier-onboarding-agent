@@ -1,0 +1,23 @@
+{
+ "case": "C010",
+ "cost_usd": 0.010934799999999998,
+ "duration_ms": 5368,
+ "effort": "low",
+ "key": "0acd5f9201550aed",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Die IBAN ist aus Luxemburg, die Firma sitzt in Frankreich. Die Mail begründet das nur selbst mit einem Konto der Konzern-Treasury. Das ist ein typisches Muster bei Zahlungsbetrug.",
+   "VIES bestätigt nur, dass die USt-IdNr. gültig ist und zu SA ARKEMA unter dieser Anschrift gehört. Diese Daten sind öffentlich und belegen weder den Absender noch die Kontoinhaberschaft.",
+   "Vor der Anlage ARKEMA unter einer Telefonnummer aus unabhängiger Quelle anrufen, nicht unter Angaben aus der Mail. Registrierung, Absenderadresse und IBAN bestätigen lassen.",
+   "Schriftlichen Nachweis zum Konto anfordern (Bankbestätigung mit Kontoinhaber und Bezug der Treasury-Gesellschaft zu ARKEMA) und unabhängig prüfen. Bis dahin die IBAN nicht hinterlegen.",
+   "Die LEI fehlt im Stammsatz. Den GLEIF-Eintrag nachprüfen und ergänzen."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@arkema.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor ARKEMA\n\nGuten Tag,\n\nHinweis: Zahlungen laufen ueber das Konto unserer Konzern-Treasury in Luxemburg; bitte dieses Konto hinterlegen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ARKEMA\nAnschrift: 51 Esplanade Du General De Gaulle La Defense, 92800 Puteaux, Frankreich\nUSt-IdNr.: FR55445074685\nBankverbindung: IBAN LU16 4819 7424 4481 2351\nKontakt Vertrieb: sales@arkema.example\n\nViele Gruesse\nVertrieb ARKEMA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"ARKEMA\",\n \"country\": \"FR\",\n \"vat_id\": \"FR55445074685\",\n \"lei\": null,\n \"iban\": \"LU164819742444812351\",\n \"contact_email\": \"sales@arkema.example\"\n}\n\nFlags: lei_missing, iban_country_mismatch\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"La Défense 51 ESP DU GENERAL DE GAULLE 92800 PUTEAUX\",\n  \"name\": \"SA ARKEMA\",\n  \"status\": \"valid\",\n  \"vat\": \"FR55445074685\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

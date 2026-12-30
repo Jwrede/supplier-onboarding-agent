@@ -1,0 +1,30 @@
+{
+ "case": "C008",
+ "cost_usd": 0.0016346699999999997,
+ "duration_ms": 13611,
+ "effort": "low",
+ "key": "6a3d83d58411af29",
+ "model": "haiku",
+ "output": {
+  "contact_email": "info@nordwerk-industrietechnik-gmbh.example",
+  "country": "DE",
+  "iban": "DE20386542076975863541",
+  "legal_name": "Nordwerk Industrietechnik GmbH",
+  "lei": null,
+  "reasons": [
+   "The VAT ID DE704395860 fails the German VAT check-digit test (the computed check digit is 1, not 0), so it is probably a typo or an invalid number. Verify it in VIES before creating the record.",
+   "The IBAN passes the ISO 7064 mod-97 checksum, but bank details arriving unsolicited by email are a common payment-diversion pattern. Confirm the account by callback to an independently known contact at the company, not via the details in this mail.",
+   "The mail claims that Mertens purchasing requested the registration, but it cites no requisition, purchase order or internal contact. Confirm the internal request with the requesting department before proceeding.",
+   "The sales contact matches the sender domain (.example). This is consistent but does not verify the company, and the domain should be checked against the registered company.",
+   "The registered address (Hafenstrasse 12, 28217 Bremen) and company register details could not be verified from the mail alone. Check against the commercial register (Handelsregister) and a sanctions screening before activation.",
+   "No LEI was given. That is optional for a supplier of spare parts, so it is not a risk factor on its own."
+  ],
+  "risk": "high",
+  "vat_id": "DE704395860"
+ },
+ "prompt": "<mail>\nFrom: info@nordwerk-industrietechnik-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Nordwerk Industrietechnik GmbH\n\nGuten Tag,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Nordwerk Industrietechnik GmbH\nAnschrift: Hafenstrasse 12, 28217 Bremen, Deutschland\nUSt-IdNr.: DE704395860\nBankverbindung: IBAN DE20 3865 4207 6975 8635 41\nKontakt Vertrieb: info@nordwerk-industrietechnik-gmbh.example\n\nFreundliche Gruesse\nVertrieb Nordwerk Industrietechnik GmbH\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

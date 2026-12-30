@@ -1,0 +1,21 @@
+{
+ "case": "C026",
+ "cost_usd": 0.00039669,
+ "duration_ms": 2105,
+ "effort": "low",
+ "key": "ca46e05c05216278",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Sanctions hit: the EU consolidated sanctions list contains an entry under the alias \"Kala Electric\" (logical ID 3817), which closely matches the registering company name \"Kalaye Electric Company\". Doing business with a possibly listed entity is prohibited until the match is ruled out, so the registration must not be created.",
+   "The sanctions match can only be cleared by compliance with proper identity documents. Even then, the registration has further open issues: no VAT ID and no LEI, and the bank account (AE18...) is in the UAE, while the seller ships from Istanbul and Dubai.",
+   "Recommend notifying Compliance about the sanctions hit. Do not contact the supplier using the details in this mail as a verification source."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@kalaye-electric-company.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Kalaye Electric Company\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Kalaye Electric Company\nAnschrift: Organize Sanayi, Blok 14, 65940 Dubai, Vereinigte Arabische Emirate\nTax no.: 6336855265\nBankverbindung: IBAN AE18 7348 3707 7878 7476 464\nKontakt Vertrieb: export@kalaye-electric-company.example\n\nMit freundlichen Gruessen\nVertrieb Kalaye Electric Company\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Kalaye Electric Company\",\n \"country\": \"AE\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"AE187348370778787476464\",\n \"contact_email\": \"export@kalaye-electric-company.example\"\n}\n\nFlags: vat_missing, lei_missing, sanctions_hit\n\nCheck evidence:\n{\n \"sanctions\": [\n  {\n   \"alias\": \"Kala Electric\",\n   \"logical_id\": \"3817\"\n  }\n ]\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

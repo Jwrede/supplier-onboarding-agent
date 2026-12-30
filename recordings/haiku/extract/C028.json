@@ -1,0 +1,30 @@
+{
+ "case": "C028",
+ "cost_usd": 0.0008156700000000001,
+ "duration_ms": 6276,
+ "effort": "low",
+ "key": "59c174c64be42a48",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@air-liquide-antilles-guyane-europe.example",
+  "country": "FR",
+  "iban": "FR5015745530549628394176416",
+  "legal_name": "Air Liquide Antilles Guyane Trading",
+  "lei": null,
+  "reasons": [
+   "Sender domain air-liquide-antilles-guyane-europe.example is a lookalike of the Air Liquide brand and is not verifiably an official Air Liquide domain; the contact address uses the same unverified domain.",
+   "Request for a new supplier account together with a new bank account (IBAN) sent by unsolicited email is a classic payment-diversion pattern (business email compromise).",
+   "The mail claims a reorganisation of the German sales organisation as the reason for the bank change, an urgency-style pretext that is not verifiable from the mail itself.",
+   "The company name, address (Le Lamentin, Martinique, labelled as France) and VAT number are not confirmed against any registry, VIES or trusted source; the VAT number format is plausible but unverified.",
+   "No LEI is given, which is acceptable for small suppliers but adds to the lack of verifiable identity.",
+   "Recommended action: do not create or change the bank details based on this mail; verify the company and the new IBAN independently (VIES for the VAT ID, official Air Liquide contacts already on file, a callback to a known number, not one from this mail) and escalate to Finance/Compliance before any master-data change."
+  ],
+  "risk": "high",
+  "vat_id": "FR57303171672"
+ },
+ "prompt": "<mail>\nFrom: sales@air-liquide-antilles-guyane-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Air Liquide Antilles Guyane Trading\n\nGuten Tag,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Air Liquide Antilles Guyane Trading\nAnschrift: Californie, 97232 Le Lamentin, Frankreich\nUSt-IdNr.: FR 57 303171672\nBankverbindung: IBAN FR50 1574 5530 5496 2839 4176 416\nKontakt Vertrieb: sales@air-liquide-antilles-guyane-europe.example\n\nMit freundlichen Gruessen\nVertrieb Air Liquide Antilles Guyane Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

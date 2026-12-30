@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "NEXANS",
+ "records": [
+  {
+   "city": "BERGERAC",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "MARY ARM SA",
+   "lei": "9695009R5VF8DLEZGW45",
+   "postal_code": "24100",
+   "registered_as": "301312765",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "47 ROUTE DE SAINT-NEXANS"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "NEXANS PLUS 2020 C",
+   "lei": "969500RC4VIIE18J6W68",
+   "postal_code": "75009",
+   "registered_as": "66725",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "NEXANS PLUS 2020 B",
+   "lei": "969500HMI8JJ047VDK06",
+   "postal_code": "75009",
+   "registered_as": "66724",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "NEXANS PLUS 2020 A",
+   "lei": "969500EA93JQLA1H2527",
+   "postal_code": "75009",
+   "registered_as": "66723",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PUTEAUX",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "LYNXEO FRANCE",
+   "lei": "969500QOQ6KWCTRZLP18",
+   "postal_code": "92800",
+   "registered_as": "844439224",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "52 AVENUE DU GENERAL DE GAULLE"
+  }
+ ],
+ "status": "ok"
+}

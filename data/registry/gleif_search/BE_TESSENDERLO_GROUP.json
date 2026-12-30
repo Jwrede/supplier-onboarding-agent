@@ -1,0 +1,43 @@
+{
+ "country": "BE",
+ "query": "TESSENDERLO GROUP",
+ "records": [
+  {
+   "city": "TESSENDERLO",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "FLEX GROUP",
+   "lei": "549300SYN8ZZ6C271L49",
+   "postal_code": "3980",
+   "registered_as": "0893.899.441",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "ESSENSCHOTSTRAAT(H) 6210"
+  },
+  {
+   "city": "Tessenderlo-Ham",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "ESSEC GROUP",
+   "lei": "984500E809F1A9DC1C64",
+   "postal_code": "3980",
+   "registered_as": "0506.660.791",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Hyundailaan 1"
+  },
+  {
+   "city": "Elsene",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Tessenderlo Group",
+   "lei": "549300ZKLIF7RP6EH823",
+   "postal_code": "1050",
+   "registered_as": "0412.101.728",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Troonstraat 130"
+  }
+ ],
+ "status": "ok"
+}

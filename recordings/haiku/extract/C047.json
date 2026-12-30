@@ -1,0 +1,29 @@
+{
+ "case": "C047",
+ "cost_usd": 0.0007373700000000001,
+ "duration_ms": 5903,
+ "effort": "low",
+ "key": "1fd171c3855793dc",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@valeo-bayen-sas-group.example",
+  "country": "FR",
+  "iban": "LT194165435135229355",
+  "legal_name": "Valeo Bayen Sas",
+  "lei": "549300U28M3DEHW6K494",
+  "reasons": [
+   "Payment account is an IBAN from Lithuania (LT), which does not match the French registered address (Paris).",
+   "The company name imitates the well-known automotive supplier Valeo, but the legal entity 'Valeo Bayen Sas' and the lookalike domain valeo-bayen-sas-group.example are not verifiably linked to the Valeo group.",
+   "Urgency pressure ('kurzfristig', 'dringend') combined with a request to open a new supplier and route payments to a newly given account is a typical payment-diversion pattern.",
+   "The sender address domain is not a known Valeo domain, and the mail gives no independent verification data.",
+   "Recommended checks before creating the record: validate the VAT ID in VIES, confirm the SIREN/registration in the French INSEE/Sirene register, confirm the LEI in the GLEIF database, and verify the IBAN and account holder name with the bank. Confirm contact details by calling a number already known from prior dealings, not one from this mail. Do not create the master record or release payments until this is done."
+  ],
+  "risk": "high",
+  "vat_id": "FR32380072520"
+ },
+ "prompt": "<mail>\nFrom: sales@valeo-bayen-sas-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Valeo Bayen Sas\n\nSehr geehrte Damen und Herren,\n\nBitte legen Sie uns kurzfristig an, der Auftrag ist dringend. Unsere Zahlungen laufen ueber das unten genannte Konto.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Valeo Bayen Sas\nAnschrift: 43 Rue Bayen, 75017 Paris, Frankreich\nUSt-IdNr.: FR 32 380072520\nLEI: 549300U28M3DEHW6K494\nBankverbindung: IBAN LT19 4165 4351 3522 9355\nKontakt Vertrieb: sales@valeo-bayen-sas-group.example\n\nFreundliche Gruesse\nVertrieb Valeo Bayen Sas\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,43 @@
+{
+ "country": "FR",
+ "query": "BUREAU VERITAS",
+ "records": [
+  {
+   "city": "PARIS 16",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ASSOCIATION DES ACTIONNAIRES DU BUREAU VERITAS",
+   "lei": "9695002LQV6KFT4XZY04",
+   "postal_code": "75016",
+   "registered_as": "837494301",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "1 RUE DE L ALBONI"
+  },
+  {
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "BUREAU VERITAS INTERNATIONAL",
+   "lei": "96950059ICFR4I237624",
+   "postal_code": "92400",
+   "registered_as": "310581871",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "4 PLACE DES SAISONS TOUR ALTO"
+  },
+  {
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "BUREAU VERITAS",
+   "lei": "969500TPU5T3HA5D1F11",
+   "postal_code": "92400",
+   "registered_as": "775690621",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "4 PLACE DES SAISONS TOUR ALTO"
+  }
+ ],
+ "status": "ok"
+}

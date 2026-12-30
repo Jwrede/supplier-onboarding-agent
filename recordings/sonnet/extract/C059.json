@@ -1,0 +1,29 @@
+{
+ "case": "C059",
+ "cost_usd": 0.008880599999999999,
+ "duration_ms": 4080,
+ "effort": "low",
+ "key": "5cf54c970bd3bf06",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "vallourec-oil-.sales@proton.me",
+  "country": "FR",
+  "iban": "CY44395555074457239110432994",
+  "legal_name": "VALLOUREC OIL AND GAS",
+  "lei": "9695000Z7GZN6AMKFD16",
+  "reasons": [
+   "Sender and sales contact use a free Proton Mail address with an odd format (\"vallourec-oil-.sales\"), not a company domain. This points to impersonation of an established company.",
+   "The mail announces a change to a new bank partner and asks us to use only that account, a typical payment-diversion pattern.",
+   "The IBAN is Cypriot (CY) although the registered address is in France.",
+   "The company name, VAT ID and LEI were not checked against VIES or GLEIF. Even if they match, they are public data and do not prove who sent the mail.",
+   "Recommendation: do not activate the record or pay to this IBAN. Verify by phone using a number obtained independently of this mail, and confirm the bank details in writing through an official company channel."
+  ],
+  "risk": "high",
+  "vat_id": "FR77384627170"
+ },
+ "prompt": "<mail>\nFrom: vallourec-oil-.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: VALLOUREC OIL AND GAS\n\nDear procurement team,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: VALLOUREC OIL AND GAS\nRegistered address: 54 Rue Anatole France, 59620 Aulnoye-Aymeries, France\nVAT ID: FR77384627170\nLEI: 9695000Z7GZN6AMKFD16\nBank account: IBAN CY44 3955 5507 4457 2391 1043 2994\nSales contact: vallourec-oil-.sales@proton.me\n\nBest regards\nSales team, VALLOUREC OIL AND GAS\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

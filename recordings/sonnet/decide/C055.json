@@ -1,0 +1,25 @@
+{
+ "case": "C055",
+ "cost_usd": 0.014694800000000001,
+ "duration_ms": 7284,
+ "effort": "low",
+ "key": "9f681adec3bc6795",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The sender and contact domain 'schneider-electric-energy-mana.example' looks like a cut-off imitation of the company name. Nothing in the evidence shows it belongs to Schneider Electric, so this is a possible impersonation.",
+   "Name, address, VAT ID and LEI match the registers, but this is public data that anyone could copy. It does not show that the sender represents the company.",
+   "Nothing provided shows that the IBAN belongs to this company. Having no flags from the ERP or other checks does not prove account ownership.",
+   "The mail asks for quick creation so an order can be placed this month. Don't let that shorten the verification.",
+   "Before creating the supplier, call the company on a number from an independent source, not from this mail. Confirm the registration, the sender domain and the IBAN, ideally with a bank confirmation of the account holder.",
+   "Also check with the buyer responsible that the tender and first order mentioned really exist and who the known contact is. Until then, don't reply with sensitive information, order or pay.",
+   "Minor point: VIES shows the shorter name 'SAS Schneider Electric Energy Management' without 'Software France'. The address matches, and the VAT ID corresponds to the registration number 908124001 in the LEI record."
+  ]
+ },
+ "prompt": "<mail>\nFrom: ar@schneider-electric-energy-mana.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Schneider Electric Energy Management Software France\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Schneider Electric Energy Management Software France\nAnschrift: 16 Boulevard Deodat De Severac, 31770 Colomiers, Frankreich\nUSt-IdNr.: FR 42 908124001\nLEI: 969500N13YLBPGOJCB50\nBankverbindung: IBAN FR17 2442 0508 2531 9537 8936 275\nKontakt Vertrieb: ar@schneider-electric-energy-mana.example\n\nMit freundlichen Gruessen\nVertrieb Schneider Electric Energy Management Software France\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Schneider Electric Energy Management Software France\",\n \"country\": \"FR\",\n \"vat_id\": \"FR42908124001\",\n \"lei\": \"969500N13YLBPGOJCB50\",\n \"iban\": \"FR1724420508253195378936275\",\n \"contact_email\": \"ar@schneider-electric-energy-mana.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"COLOMIERS\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SCHNEIDER ELECTRIC ENERGY MANAGEMENT SOFTWARE FRANCE\",\n  \"lei\": \"969500N13YLBPGOJCB50\",\n  \"postal_code\": \"31770\",\n  \"registered_as\": \"908124001\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"16 BOULEVARD DEODAT DE SEVERAC\"\n },\n \"vies\": {\n  \"address\": \"16 BD DEODAT DE SEVERAC 31770 COLOMIERS\",\n  \"name\": \"SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\",\n  \"status\": \"valid\",\n  \"vat\": \"FR42908124001\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

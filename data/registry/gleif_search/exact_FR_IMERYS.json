@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "IMERYS",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "IMERYS",
+   "lei": "54930075MZSSIB2TGC64",
+   "postal_code": "75015",
+   "registered_as": "562 008 151",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "43 QUAI DE GRENELLE"
+  },
+  {
+   "city": "SARRANCOLIN",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "IMERYS BEYRÈDE",
+   "lei": "54930066RWYV0D706P33",
+   "postal_code": "65410",
+   "registered_as": "490 100 948",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "521-565 ROUTE D'ESPAGNE BEYREDE"
+  },
+  {
+   "city": "CLERAC",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "IMERYS CLERAC",
+   "lei": "5493008GPXNC78US9D48",
+   "postal_code": "17270",
+   "registered_as": "320 091 119",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "1 LA GARE"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "IMERYS GLOMEL",
+   "lei": "549300UWJ7AYE4R14L49",
+   "postal_code": "75015",
+   "registered_as": "414 635 367",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "43 QUAI DE GRENELLE"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "IMERYS ALUMINATES",
+   "lei": "969500MRX4QMX2UVNS89",
+   "postal_code": "75015",
+   "registered_as": "778 130 492",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "43 QUAI DE GRENELLE"
+  }
+ ],
+ "status": "ok"
+}

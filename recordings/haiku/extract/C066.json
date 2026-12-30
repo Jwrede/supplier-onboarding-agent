@@ -1,0 +1,29 @@
+{
+ "case": "C066",
+ "cost_usd": 0.0018958699999999996,
+ "duration_ms": 16081,
+ "effort": "low",
+ "key": "4ce8531932e7c056",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@rexel-group.example",
+  "country": "FR",
+  "iban": "FR1209516443173576081411335",
+  "legal_name": "Rexel",
+  "lei": "969500N6AVPA51648T62",
+  "reasons": [
+   "Unsolicited mail with urgency pressure ('kurzfristig', 'dringend') to create a new vendor record and immediately pay into a bank account supplied in the same mail: a typical payment-diversion pattern.",
+   "Sender and contact domain rexel-group.example does not match a verified corporate domain of Rexel; the registration could be an impersonation of the real Rexel company. Verify the domain independently.",
+   "Legal name is only the trade name 'Rexel' with no legal form (e.g. SA/SAS); the registered legal name must be confirmed against the French company register.",
+   "Identifiers are internally consistent: the French VAT key matches the SIREN 479973513, the LEI passes the ISO 7064 mod-97 check, and the IBAN passes the mod-97 check. This only shows the numbers are well-formed, not that they belong to the sender.",
+   "Recommended action: do not activate the record or the bank details until the company is verified via a contact taken from our own records or an official source (not from this mail), and the IBAN is confirmed with the account holder by phone. Any change to bank details should be treated as high risk."
+  ],
+  "risk": "high",
+  "vat_id": "FR74479973513"
+ },
+ "prompt": "<mail>\nFrom: sales@rexel-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Rexel\n\nSehr geehrte Damen und Herren,\n\nBitte legen Sie uns kurzfristig an, der Auftrag ist dringend. Unsere Zahlungen laufen ueber das unten genannte Konto.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Rexel\nAnschrift: 13 Boulevard Du Fort De Vaux, 75017 Paris, Frankreich\nUSt-IdNr.: FR74479973513\nLEI: 969500N6AVPA51648T62\nBankverbindung: IBAN FR12 0951 6443 1735 7608 1411 335\nKontakt Vertrieb: sales@rexel-group.example\n\nViele Gruesse\nVertrieb Rexel\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

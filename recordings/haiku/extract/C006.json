@@ -1,0 +1,30 @@
+{
+ "case": "C006",
+ "cost_usd": 0.0010739,
+ "duration_ms": 7193,
+ "effort": "low",
+ "key": "40fcf2177ddeaa07",
+ "model": "haiku",
+ "output": {
+  "contact_email": "commercial@delta-composants-sarl.example",
+  "country": "BE",
+  "iban": "BE2359431331063 5",
+  "legal_name": "Delta Composants SARL",
+  "lei": null,
+  "reasons": [
+   "Belgian VAT ID BE0473191041 passes the format and check-digit test (mod 97); it has not been confirmed against VIES.",
+   "IBAN BE2359431331063 5 (BE23 5943 1331 0635) passes the IBAN mod-97 check and has the correct Belgian length.",
+   "Sales contact is on the same domain as the sender, so no address mismatch was found.",
+   "Time pressure: the mail asks for a quick setup because the first order is planned this month. This is a common pressure tactic in supplier fraud.",
+   "Bank details were supplied by email only. Verify the IBAN and company registration with the company through an independently sourced phone number before the first payment, and check the legal name and address against the Belgian company register (KBO/BCE).",
+   "No LEI given; this is optional and not a risk factor on its own."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0473191041"
+ },
+ "prompt": "<mail>\nFrom: commercial@delta-composants-sarl.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Delta Composants SARL\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Delta Composants SARL\nRegistered address: 38 boulevard Pasteur, 8500 Kortrijk, Belgium\nVAT ID: BE0473191041\nBank account: IBAN BE23 5943 1331 0635\nSales contact: commercial@delta-composants-sarl.example\n\nKind regards\nSales team, Delta Composants SARL\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

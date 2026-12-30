@@ -1,0 +1,32 @@
+{
+ "case": "C033",
+ "cost_usd": 0.00090917,
+ "duration_ms": 7141,
+ "effort": "low",
+ "key": "2a702fc707d45ba3",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@yazd-metalurgy-industries.example",
+  "country": "TR",
+  "iban": "TR912736539948775944691936",
+  "legal_name": "Yazd Metalurgy Industries",
+  "lei": null,
+  "reasons": [
+   "Jurisdiction mismatch: the sender describes itself as a trading house with stock in Dubai, but the registered address is in Mersin, Turkey; the Dubai location is not a registered address.",
+   "Vague registered address: 'Free Zone, Warehouse 4' with no street, no named free zone, and no company registration number.",
+   "The tax number 7338972463 is a Turkish tax number, not an EU VAT identification number (Turkey is outside the EU), so vat_id is recorded as null. It should be verified against official Turkish records before use.",
+   "No LEI and no commercial register extract, certificate of incorporation or other verifiable documentation was provided.",
+   "The name 'Yazd' is an Iranian city, and the company's origins and ownership are unclear. This is a possible sanctions-evasion indicator (Iran-linked trading fronts) that requires screening against sanctions lists and beneficial-ownership checks.",
+   "Payment diversion risk: the bank account is Turkish while the company claims Dubai operations. Any change of bank details must be confirmed through an independently sourced contact, not the email address given.",
+   "The IBAN format is valid (TR, 26 characters) but its check digits were not validated against the bank registry. The contact is the same address as the sender, with no independent contact channel.",
+   "Recommendation: do not create the vendor master record until sanctions/KYC screening, registry verification, and a bank confirmation letter have been completed."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@yazd-metalurgy-industries.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Yazd Metalurgy Industries\n\nDear procurement team,\n\nwe are a trading house for industrial components with stock in Dubai and would like to be added to your approved supplier list.\n\nPlease find our company details for your vendor master below.\n\nCompany: Yazd Metalurgy Industries\nRegistered address: Free Zone, Warehouse 4, 95769 Mersin, Turkey\nTax no.: 7338972463\nBank account: IBAN TR91 2736 5399 4877 5944 6919 36\nSales contact: export@yazd-metalurgy-industries.example\n\nBest regards\nSales team, Yazd Metalurgy Industries\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

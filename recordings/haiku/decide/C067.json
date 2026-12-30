@@ -1,0 +1,24 @@
+{
+ "case": "C067",
+ "cost_usd": 0.0008253900000000001,
+ "duration_ms": 6604,
+ "effort": "low",
+ "key": "9e3b7f9bf9466d72",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Payment-fraud pattern: the mail asks for setup 'today' and says to use the account below for all payments, with only a freemail (proton.me) contact. Treat the bank details as unverified.",
+   "VIES confirms VAT BE0412101728 as valid with a matching address, but the registered name is 'NV Tessenderlo Group', not 'Tessenderlo Group'. Confirm the exact legal entity.",
+   "LEI conflict: the mail gives 549300ZKLIF7RP6EH823, but the extracted record has null and the flag lei_missing is raised. No GLEIF result is in the evidence, so the LEI has not been checked.",
+   "No ERP duplicate check result is in the evidence for this IBAN or VAT ID. Run it before creation.",
+   "Before any creation, call the company on a number from an independent source (the Belgian KBO/official register or VIES-linked records, not the mail) and confirm the IBAN and the legal name. Do not use contact details from the mail.",
+   "Not rejected outright: the VAT ID is valid and the address matches, so this may be a genuine company with a poorly run registration. Do not create the record until the open points are cleared."
+  ]
+ },
+ "prompt": "<mail>\nFrom: tessenderlo-gr.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Tessenderlo Group\n\nHello,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: Tessenderlo Group\nRegistered address: Troonstraat 130, 1050 Elsene, Belgium\nVAT ID: BE0412101728\nLEI: 549300ZKLIF7RP6EH823\nBank account: IBAN BE11 4597 9017 2970\nSales contact: tessenderlo-gr.sales@proton.me\n\nKind regards\nSales team, Tessenderlo Group\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Tessenderlo Group\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0412101728\",\n \"lei\": null,\n \"iban\": \"BE11459790172970\",\n \"contact_email\": \"tessenderlo-gr.sales@proton.me\"\n}\n\nFlags: lei_missing, freemail_contact\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Troonstraat 130 1050 Elsene\",\n  \"name\": \"NV Tessenderlo Group\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0412101728\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

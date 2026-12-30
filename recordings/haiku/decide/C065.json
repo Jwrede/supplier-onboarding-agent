@@ -1,0 +1,22 @@
+{
+ "case": "C065",
+ "cost_usd": 0.00071089,
+ "duration_ms": 4836,
+ "effort": "low",
+ "key": "c05e766f7ece132b",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Company identity checks out: VIES shows BE0405666668 as valid with registered name NV RECTICEL and a matching address (Bourgetlaan/Avenue du Bourget 42, 1130 Brussels), and the GLEIF LEI record is ACTIVE with the same name, address and VAT-linked registration number.",
+   "The only flag is freemail_contact: the sales contact uses a proton.me address, not a company domain. This must be checked against a number from an independent source before the record is created.",
+   "The mail instructs us to use a new bank account from a partner bank and to use only that account. A bank-detail change combined with a freemail contact is a typical payment-fraud pattern, and the IBAN has not been verified by the ERP bank check.",
+   "Next steps: call RECTICEL at a number taken from the GLEIF/VIES/official company register or our existing records (not from this mail) and confirm the registration, the contact person and the new IBAN. Ask for written confirmation from a corporate domain. Verify the IBAN account holder via the bank check. Only then create the supplier record."
+  ]
+ },
+ "prompt": "<mail>\nFrom: recticel.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor RECTICEL\n\nHallo zusammen,\n\nWichtig: Fuer Kunden ausserhalb Belgiens nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: RECTICEL\nAnschrift: Avenue Du Bourget 42, 1130 Brussels, Belgien\nUSt-IdNr.: BE0405666668\nLEI: 549300R8K43AXHYP5M15\nBankverbindung: IBAN BE27 7045 4596 7531\nKontakt Vertrieb: recticel.sales@proton.me\n\nFreundliche Gruesse\nVertrieb RECTICEL\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"RECTICEL\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0405666668\",\n \"lei\": \"549300R8K43AXHYP5M15\",\n \"iban\": \"BE27704545967531\",\n \"contact_email\": \"recticel.sales@proton.me\"\n}\n\nFlags: freemail_contact\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"BRUSSELS\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"RECTICEL\",\n  \"lei\": \"549300R8K43AXHYP5M15\",\n  \"postal_code\": \"1130\",\n  \"registered_as\": \"0405.666.668\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"AVENUE DU BOURGET 42\"\n },\n \"vies\": {\n  \"address\": \"Bourgetlaan 42 1130 Brussel\",\n  \"name\": \"NV RECTICEL\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0405666668\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

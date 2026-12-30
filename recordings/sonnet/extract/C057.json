@@ -1,0 +1,29 @@
+{
+ "case": "C057",
+ "cost_usd": 0.0172866,
+ "duration_ms": 10443,
+ "effort": "low",
+ "key": "2036f8688a342e31",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@valeo-bayen-sas.example",
+  "country": "FR",
+  "iban": "FR2352409758630880196441624",
+  "legal_name": "Valeo Bayen Sas",
+  "lei": "549300U28M3DEHW6K494",
+  "reasons": [
+   "Absenderdomain valeo-bayen-sas.example enthält den Namen eines bekannten Konzerns (Valeo); eine Zugehörigkeit der Domain ist nicht belegt, Identitätsmissbrauch ist möglich.",
+   "Die Mail beruft sich auf eine Anfrage 'Ihres Einkaufs', nennt aber weder Ansprechpartner noch Anfragenummer.",
+   "USt-IdNr. und IBAN sind nach Prüfziffernrechnung formal plausibel. Das belegt weder die Registrierung noch den Kontoinhaber.",
+   "USt-IdNr., LEI, Anschrift und Kontoinhaber wurden nicht gegen externe Register (VIES, GLEIF, Bank) geprüft.",
+   "Vor Anlage und Zahlung: Anfrage intern beim Einkauf bestätigen, Firma über unabhängig recherchierte Kontaktdaten zurückrufen und die Bankverbindung verifizieren."
+  ],
+  "risk": "medium",
+  "vat_id": "FR32380072520"
+ },
+ "prompt": "<mail>\nFrom: sales@valeo-bayen-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Valeo Bayen Sas\n\nHallo zusammen,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Valeo Bayen Sas\nAnschrift: 43 Rue Bayen, 75017 Paris, Frankreich\nUSt-IdNr.: FR 32 380072520\nLEI: 549300U28M3DEHW6K494\nBankverbindung: IBAN FR23 5240 9758 6308 8019 6441 624\nKontakt Vertrieb: sales@valeo-bayen-sas.example\n\nViele Gruesse\nVertrieb Valeo Bayen Sas\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

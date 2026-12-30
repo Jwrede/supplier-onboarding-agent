@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "TRIGANO",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "RESIDENCES TRIGANO",
+   "lei": "9695006PKAGGAKWPDI98",
+   "postal_code": "75019",
+   "registered_as": "378738041",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "100 RUE PETIT"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "TRIGANO VDL",
+   "lei": "969500LXSFIHCM5SCE88",
+   "postal_code": "75001",
+   "registered_as": "458502838",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "4 RUE DE VENTADOUR"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "EURO ACCESSOIRES",
+   "lei": "969500A0YPNVUNV18W04",
+   "postal_code": "75001",
+   "registered_as": "303409742",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "4 RUE DE VENTADOUR"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "TRIGANO MDC",
+   "lei": "969500WODO7KXL7W8E70",
+   "postal_code": "75019",
+   "registered_as": "775735020",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "100 RUE PETIT"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "TRIGANO REMORQUES",
+   "lei": "9695009OQ3ORYNJOGU28",
+   "postal_code": "75001",
+   "registered_as": "345039069",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "4 RUE DE VENTADOUR"
+  }
+ ],
+ "status": "ok"
+}

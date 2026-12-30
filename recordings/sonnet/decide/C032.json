@@ -1,0 +1,23 @@
+{
+ "case": "C032",
+ "cost_usd": 0.0131848,
+ "duration_ms": 6120,
+ "effort": "low",
+ "key": "dfe65d6010940dca",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Die Adresse in der Mail (President Kennedypark 35, 8500 Kortrijk) weicht von der VIES-Adresse (Beneluxpark 21, 8500 Kortrijk) ab. Das ist in den Flags nicht vermerkt. Es kann ein alter Standort oder ein zweiter Standort sein und muss geklärt werden.",
+   "Die USt-IdNr. ist gültig und der Name passt (NV BARCO). Diese Daten sind aber öffentlich und belegen nicht, dass der Absender für die Firma handelt.",
+   "Die Zuordnung der IBAN BE80 7134 3112 3897 zu BARCO ist durch keinen der vorliegenden Nachweise belegt. Bitte unter einer Telefonnummer aus unabhängiger Quelle (nicht aus der Mail) bei BARCO rückfragen und Bankverbindung, Anschrift und Kontaktadresse bestätigen lassen.",
+   "Das in der Mail erwähnte Telefonat mit unserem Einkauf sollte intern bestätigt werden: Wer hat gesprochen, mit wem und unter welcher Nummer?",
+   "Die fehlende LEI (lei_missing) allein ist kein Ablehnungsgrund. Ein Grund für eine Ablehnung liegt nicht vor."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vertrieb@barco.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung BARCO\n\nGuten Tag,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: BARCO\nAnschrift: President Kennedypark(Kor) 35, 8500 Kortrijk, Belgien\nUSt-IdNr.: BE 0473.191.041\nBankverbindung: IBAN BE80 7134 3112 3897\nKontakt Vertrieb: vertrieb@barco.example\n\nViele Gruesse\nVertrieb BARCO\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"BARCO\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0473191041\",\n \"lei\": null,\n \"iban\": \"BE80713431123897\",\n \"contact_email\": \"vertrieb@barco.example\"\n}\n\nFlags: lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Beneluxpark(Kor) 21 8500 Kortrijk\",\n  \"name\": \"NV BARCO\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0473191041\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

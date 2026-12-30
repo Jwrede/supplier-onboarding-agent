@@ -1,0 +1,24 @@
+{
+ "case": "C058",
+ "cost_usd": 0.00069269,
+ "duration_ms": 4862,
+ "effort": "low",
+ "key": "1525d7802fa8128e",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms FR68417350311 is valid, but the registered name is \"VIRBAC\" and the registered address is in Carros, France. The mail's name \"Virbac Deutschland Vertrieb\" and the German-sounding name do not match the VIES record.",
+   "The VAT ID already belongs to existing ERP supplier S1009 (\"VIRBAC\"). This looks like the same company re-registering after a reorganisation, so it should be handled as a change to an existing supplier, not a new master record.",
+   "The mail asks us to switch to a new bank account (IBAN FR85 2597 2915 0583 3524 7916 921) by email only. A bank-detail change without independent verification is a common payment-fraud pattern.",
+   "LEI is missing. This is not disqualifying for a French VAT-registered supplier, but it is an open point.",
+   "Required before any approval: call the company on a phone number taken from the existing S1009 record (not from this mail) and confirm the reorganisation and the new bank account. Also confirm the legal entity name and registered address. Do not create or change the record until this is done.",
+   "No sanctions hit or other evidence of fraud was reported, so rejection is not warranted at this stage."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@virbac-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Virbac Deutschland Vertrieb\n\nHello,\n\nafter a reorganisation of our sales entity we kindly ask you to register us again with the details below, including our new bank account.\n\nPlease find our company details for your vendor master below.\n\nCompany: Virbac Deutschland Vertrieb\nRegistered address: 1Ere Avenue Lid 2065 M, 06510 Carros, France\nVAT ID: FR68417350311\nBank account: IBAN FR85 2597 2915 0583 3524 7916 921\nSales contact: sales@virbac-europe.example\n\nBest regards\nSales team, Virbac Deutschland Vertrieb\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Virbac Deutschland Vertrieb\",\n \"country\": \"FR\",\n \"vat_id\": \"FR68417350311\",\n \"lei\": null,\n \"iban\": \"FR8525972915058335247916921\",\n \"contact_email\": \"sales@virbac-europe.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing, vat_exists\n\nCheck evidence:\n{\n \"erp_vat\": [\n  {\n   \"ID\": \"S1009\",\n   \"name\": \"VIRBAC\"\n  }\n ],\n \"vies\": {\n  \"address\": \"13EME RUE AV ZI 1ERE AVENUE 06510 CARROS\",\n  \"name\": \"VIRBAC\",\n  \"status\": \"valid\",\n  \"vat\": \"FR68417350311\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

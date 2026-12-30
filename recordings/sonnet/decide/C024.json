@@ -1,0 +1,23 @@
+{
+ "case": "C024",
+ "cost_usd": 0.010868799999999998,
+ "duration_ms": 5194,
+ "effort": "low",
+ "key": "e4d98f7d43a0d228",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports VAT number NL137702121B02 as invalid and returns no name or address, so the company's identity is not confirmed. Do not create the record until a valid VAT number is verified. Possible causes include a typo, a deregistration or a false identity.",
+   "Call the company at a number from an independent source (e.g. the Dutch KVK trade register or an official directory), not from this mail. Confirm that it exists at Ringbaan Oost 102, Tilburg, that it sent this registration, and ask for the correct VAT number and a KVK extract. Then re-run VIES.",
+   "Confirm the IBAN (NL62 9830 5478 7919 18) and the account holder through that independent contact, ideally with a bank confirmation.",
+   "Check that the sender domain brabant-motion-systems-bv.example really belongs to the company. The mail also asks for quick setup so an order can be placed this month, and refers to a first order from our tender. Confirm with the responsible buyer that this tender and award exist.",
+   "No LEI was found. This is common for smaller companies and is not a concern by itself, but it means there is no second independent confirmation of identity."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@brabant-motion-systems-bv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Brabant Motion Systems BV\n\nHallo zusammen,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Brabant Motion Systems BV\nAnschrift: Ringbaan Oost 102, 5013 CD Tilburg, Niederlande\nUSt-IdNr.: NL137702121B02\nBankverbindung: IBAN NL62 9830 5478 7919 18\nKontakt Vertrieb: info@brabant-motion-systems-bv.example\n\nMit freundlichen Gruessen\nVertrieb Brabant Motion Systems BV\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Brabant Motion Systems BV\",\n \"country\": \"NL\",\n \"vat_id\": \"NL137702121B02\",\n \"lei\": null,\n \"iban\": \"NL6298305478791918\",\n \"contact_email\": \"info@brabant-motion-systems-bv.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"NL137702121B02\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

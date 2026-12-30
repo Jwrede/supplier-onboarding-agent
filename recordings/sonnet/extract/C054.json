@@ -1,0 +1,28 @@
+{
+ "case": "C054",
+ "cost_usd": 0.0081766,
+ "duration_ms": 3440,
+ "effort": "low",
+ "key": "8fb3fde1fe82c172",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "ar@van-de-velde.example",
+  "country": "BE",
+  "iban": "BE91561099270527",
+  "legal_name": "VAN DE VELDE",
+  "lei": "5493009LLUCOLP3YH507",
+  "reasons": [
+   "Unsolicited registration that asks for a quick setup and mentions a first order this month; nothing in the mail shows who at Mertens requested this supplier.",
+   "The sender and contact address 'ar@' looks like an accounts-receivable mailbox, but it is given as the sales contact. The mail names no person, phone number or website.",
+   "VAT ID, LEI and IBAN have not been checked against VIES, GLEIF or the bank, and matching public company data would not prove the sender represents the company.",
+   "Before activating, confirm the registration and bank account by phone using a number obtained independently of this mail, and check that the sender domain belongs to the company."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0448746744"
+ },
+ "prompt": "<mail>\nFrom: ar@van-de-velde.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: VAN DE VELDE\n\nGood morning,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: VAN DE VELDE\nRegistered address: Lageweg 4, 9260 Wichelen, Belgium\nVAT ID: BE 0448.746.744\nLEI: 5493009LLUCOLP3YH507\nBank account: IBAN BE91 5610 9927 0527\nSales contact: ar@van-de-velde.example\n\nKind regards\nSales team, VAN DE VELDE\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

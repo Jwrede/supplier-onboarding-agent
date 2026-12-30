@@ -1,0 +1,55 @@
+{
+ "country": "FR",
+ "query": "BIC",
+ "records": [
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "FONDO PROTETTO - BIC GENNAIO 2012",
+   "lei": "969500LBY95H6MRKZS24",
+   "postal_code": "75009",
+   "registered_as": "45053",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  },
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "FONDO PROTETTO - BIC GIUGNO 2012",
+   "lei": "969500TOQAU3YZ1EZH43",
+   "postal_code": "75009",
+   "registered_as": "45429",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  },
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "FONDO PROTETTO - BIC OTTOBRE 2012",
+   "lei": "969500NNN7J1Z3L5W520",
+   "postal_code": "75009",
+   "registered_as": "46062",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  },
+  {
+   "city": "CLICHY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SOCIETE BIC",
+   "lei": "969500UR00DF63I0VH67",
+   "postal_code": "92110",
+   "registered_as": "552008443",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "12 BOULEVARD VICTOR HUGO 12-22"
+  }
+ ],
+ "status": "ok"
+}

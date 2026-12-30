@@ -1,0 +1,29 @@
+{
+ "case": "C066",
+ "cost_usd": 0.0127126,
+ "duration_ms": 6573,
+ "effort": "low",
+ "key": "d8f81179c7b936b8",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@rexel-group.example",
+  "country": "FR",
+  "iban": "FR1209516443173576081411335",
+  "legal_name": "Rexel",
+  "lei": "969500N6AVPA51648T62",
+  "reasons": [
+   "Mögliche Identitätsanmaßung: Der Name entspricht einem bekannten französischen Konzern, die Absenderdomain 'rexel-group.example' ist aber nicht als offizielle Firmendomain belegt.",
+   "Druck zur schnellen Anlage ('kurzfristig', 'dringend'), ohne konkreten Auftrag, Referenz oder Ansprechpartner.",
+   "Hinweis auf Zahlungen über das genannte Konto bei unbestätigter Bankverbindung: Risiko der Zahlungsumleitung.",
+   "USt-IdNr., LEI und Anschrift sind öffentlich recherchierbar und belegen nicht die Identität des Absenders. Sie wurden hier nicht in Registern geprüft, ebenso wenig die Kontoinhaberschaft der IBAN.",
+   "Empfehlung: Nicht anlegen und nicht zahlen, bevor Rexel über eine unabhängig ermittelte Telefonnummer Absender und IBAN bestätigt hat."
+  ],
+  "risk": "high",
+  "vat_id": "FR74479973513"
+ },
+ "prompt": "<mail>\nFrom: sales@rexel-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Rexel\n\nSehr geehrte Damen und Herren,\n\nBitte legen Sie uns kurzfristig an, der Auftrag ist dringend. Unsere Zahlungen laufen ueber das unten genannte Konto.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Rexel\nAnschrift: 13 Boulevard Du Fort De Vaux, 75017 Paris, Frankreich\nUSt-IdNr.: FR74479973513\nLEI: 969500N6AVPA51648T62\nBankverbindung: IBAN FR12 0951 6443 1735 7608 1411 335\nKontakt Vertrieb: sales@rexel-group.example\n\nViele Gruesse\nVertrieb Rexel\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

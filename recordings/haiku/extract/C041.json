@@ -1,0 +1,31 @@
+{
+ "case": "C041",
+ "cost_usd": 0.0015290699999999998,
+ "duration_ms": 12460,
+ "effort": "low",
+ "key": "37fd8390c1b7b80f",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@ontex-group.example",
+  "country": "BE",
+  "iban": "BE85260591620471",
+  "legal_name": "ONTEX GROUP",
+  "lei": "549300AQESC6JJOPW253",
+  "reasons": [
+   "VAT ID BE0550880915 passes the Belgian mod-97 check digit test.",
+   "IBAN BE85260591620471 passes the ISO 13616 mod-97 check.",
+   "LEI is 20 alphanumeric characters in the expected format; its check digits were not verified.",
+   "Company name and Belgian address appear to match a real hygiene manufacturer (Ontex, Aalst); registry details still need confirmation.",
+   "Urgency pressure: a quick setup is requested because the first order is planned this month.",
+   "Bank details were supplied only in the unsolicited mail body, which is a common payment-diversion pattern.",
+   "Recommended before activating the vendor: verify the VAT ID in VIES, the LEI in GLEIF, and the IBAN account holder, using contact details taken from an independent source rather than from this mail, and approve the bank account only after that check."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0550880915"
+ },
+ "prompt": "<mail>\nFrom: export@ontex-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: ONTEX GROUP\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: ONTEX GROUP\nRegistered address: Korte Keppestraat 21, 9320 Aalst, Belgium\nVAT ID: BE 0550.880.915\nLEI: 549300AQESC6JJOPW253\nBank account: IBAN BE85 2605 9162 0471\nSales contact: export@ontex-group.example\n\nSincerely\nSales team, ONTEX GROUP\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

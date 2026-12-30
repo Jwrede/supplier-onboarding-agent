@@ -1,0 +1,24 @@
+{
+ "case": "C047",
+ "cost_usd": 0.0171028,
+ "duration_ms": 8054,
+ "effort": "low",
+ "key": "ec72059293627b0f",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Mehrere Merkmale sprechen für einen Identitätsbetrug. Bewiesen ist er durch die Prüfungen nicht, diesen Antrag mit diesen Daten aber nicht anlegen.",
+   "IBAN aus Litauen (LT) für eine französische Firma in Paris, und die Mail lenkt Zahlungen ausdrücklich auf dieses Konto. Die Kontoinhaberschaft ist nicht belegt.",
+   "Die Absenderdomain valeo-bayen-sas-group.example wirkt wie eine nachgebildete Konzerndomain. Dazu kommt Zeitdruck ('kurzfristig', 'dringend').",
+   "VIES führt die USt-IdNr. unter 'SAS VALEO MANAGEMENT', 100 Rue de Courcelles, nicht unter 'Valeo Bayen Sas', 43 Rue Bayen. Die SIREN 380072520 stimmt mit GLEIF überein, eine Umbenennung oder Sitzverlegung ist daher möglich.",
+   "Der LEI-Eintrag ist LAPSED (nicht erneuert), Name und Anschrift darin können veraltet sein. LEI und USt-IdNr. sind öffentlich abrufbar und belegen nicht, dass der Absender zu dieser Firma gehört.",
+   "Nächste Schritte: keine Zahlung auf die IBAN, nicht auf die Mail oder die darin genannten Kontakte vertrauen. Die echte Gesellschaft bzw. den Valeo-Konzern über eine unabhängig ermittelte Telefonnummer informieren und intern den Betrugsverdacht melden. Bestätigt sie die Anfrage, ist ein neuer Antrag mit verifizierten Daten möglich."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@valeo-bayen-sas-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Valeo Bayen Sas\n\nSehr geehrte Damen und Herren,\n\nBitte legen Sie uns kurzfristig an, der Auftrag ist dringend. Unsere Zahlungen laufen ueber das unten genannte Konto.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Valeo Bayen Sas\nAnschrift: 43 Rue Bayen, 75017 Paris, Frankreich\nUSt-IdNr.: FR 32 380072520\nLEI: 549300U28M3DEHW6K494\nBankverbindung: IBAN LT19 4165 4351 3522 9355\nKontakt Vertrieb: sales@valeo-bayen-sas-group.example\n\nFreundliche Gruesse\nVertrieb Valeo Bayen Sas\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Valeo Bayen Sas\",\n \"country\": \"FR\",\n \"vat_id\": \"FR32380072520\",\n \"lei\": \"549300U28M3DEHW6K494\",\n \"iban\": \"LT194165435135229355\",\n \"contact_email\": \"sales@valeo-bayen-sas-group.example\"\n}\n\nFlags: vat_name_mismatch, iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"PARIS\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"VALEO BAYEN SAS\",\n  \"lei\": \"549300U28M3DEHW6K494\",\n  \"postal_code\": \"75017\",\n  \"registered_as\": \"380 072 520\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"LAPSED\",\n  \"status\": \"found\",\n  \"street\": \"43 RUE BAYEN\"\n },\n \"vies\": {\n  \"address\": \"100 RUE DE COURCELLES 75017 PARIS\",\n  \"name\": \"SAS VALEO MANAGEMENT\",\n  \"status\": \"valid\",\n  \"vat\": \"FR32380072520\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

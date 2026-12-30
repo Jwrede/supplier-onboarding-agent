@@ -1,0 +1,23 @@
+{
+ "case": "C008",
+ "cost_usd": 0.0100348,
+ "duration_ms": 5575,
+ "effort": "low",
+ "key": "c3531502aad2f69f",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports VAT ID DE704395860 as invalid and returns no name or address, so the company's identity is not confirmed. Ask for a correct VAT ID or a tax office certificate, and check the commercial register (Handelsregister).",
+   "Call the company on a number from an independent source, not one taken from the mail, to confirm that it exists, sent this registration and owns the IBAN DE20 3865 4207 6975 8635 41.",
+   "Confirm with our purchasing department that someone really asked this company to register for the spare parts enquiry. The mail names no contact person or reference.",
+   "No LEI is on record. This is common for smaller companies and is a minor point on its own.",
+   "Do not create the supplier or release any payment until the VAT ID and bank details are verified. The invalid VAT ID alone does not prove fraud, so outright rejection is not yet justified."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@nordwerk-industrietechnik-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Nordwerk Industrietechnik GmbH\n\nGuten Tag,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Nordwerk Industrietechnik GmbH\nAnschrift: Hafenstrasse 12, 28217 Bremen, Deutschland\nUSt-IdNr.: DE704395860\nBankverbindung: IBAN DE20 3865 4207 6975 8635 41\nKontakt Vertrieb: info@nordwerk-industrietechnik-gmbh.example\n\nFreundliche Gruesse\nVertrieb Nordwerk Industrietechnik GmbH\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Nordwerk Industrietechnik GmbH\",\n \"country\": \"DE\",\n \"vat_id\": \"DE704395860\",\n \"lei\": null,\n \"iban\": \"DE20386542076975863541\",\n \"contact_email\": \"info@nordwerk-industrietechnik-gmbh.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"DE704395860\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

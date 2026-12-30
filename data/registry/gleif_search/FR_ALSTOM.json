@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "ALSTOM",
+ "records": [
+  {
+   "city": "LA COURNEUVE",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "GE STEAM POWER SERVICE FRANCE",
+   "lei": "969500IAVBPQTB9HW713",
+   "postal_code": "93120",
+   "registered_as": "424 210 599",
+   "registered_at": "RA000192",
+   "registration_status": "RETIRED",
+   "street": "141 RUE RÂTEAU"
+  },
+  {
+   "city": "ISSY-LES-MOULINEAUX",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "GE RENEWABLE HOLDING FRANCE",
+   "lei": "969500GQM2F8BEAG1846",
+   "postal_code": "92130",
+   "registered_as": "484 517 271",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "167 QUAI LA BATAILLE DE STALINGRAD"
+  },
+  {
+   "city": "GRENOBLE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "GE RENEWABLE TECHNOLOGIES",
+   "lei": "96950009466A4LNXQV85",
+   "postal_code": "38100",
+   "registered_as": "752 364 711",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "82 AV LÉON BLUM"
+  },
+  {
+   "city": "ISSY-LES-MOULINEAUX",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "GE HYDRO FRANCE",
+   "lei": "969500276YYU05CJ8F59",
+   "postal_code": "92130",
+   "registered_as": "327 948 907",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "167 QUAI LA BATAILLE DE STALINGRAD"
+  },
+  {
+   "city": "BOULOGNE-BILLANCOURT",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "GE SUPPORT FRANCE SA",
+   "lei": "969500OEEQV92ODL9K95",
+   "postal_code": "92100",
+   "registered_as": "424 210 433",
+   "registered_at": "RA000189",
+   "registration_status": "RETIRED",
+   "street": "204 ROND-POINT DU PONT DE SÈVRES"
+  }
+ ],
+ "status": "ok"
+}

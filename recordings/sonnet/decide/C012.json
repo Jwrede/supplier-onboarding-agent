@@ -1,0 +1,24 @@
+{
+ "case": "C012",
+ "cost_usd": 0.011128799999999998,
+ "duration_ms": 5513,
+ "effort": "low",
+ "key": "d7baf7edabfa1670",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms the VAT number, name and address, but these are public details and do not show that the sender represents the company.",
+   "The sender domain vallourec-oil-and-gas.example is not verified as belonging to the company. To my knowledge, the Vallourec group uses vallourec.com, so this could be a lookalike domain used for impersonation.",
+   "Nothing in the evidence shows that the IBAN belongs to VALLOUREC OIL AND GAS. No flag was raised on the bank account, but that does not confirm the account holder.",
+   "Before creating the record, call the company on a number from an independent source, not from this mail. Confirm the registration, the sender address and the IBAN, ideally with written proof of the account holder.",
+   "Ask internally which buyer requested the registration. The mail does not name one.",
+   "No LEI record was found (lei_missing). This is a minor point and would not block the registration by itself."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@vallourec-oil-and-gas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: VALLOUREC OIL AND GAS\n\nHello,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: VALLOUREC OIL AND GAS\nRegistered address: 54 Rue Anatole France, 59620 Aulnoye-Aymeries, France\nVAT ID: FR 77 384627170\nBank account: IBAN FR96 2758 9560 6577 6122 9101 339\nSales contact: sales@vallourec-oil-and-gas.example\n\nBest regards\nSales team, VALLOUREC OIL AND GAS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"VALLOUREC OIL AND GAS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR77384627170\",\n \"lei\": null,\n \"iban\": \"FR9627589560657761229101339\",\n \"contact_email\": \"sales@vallourec-oil-and-gas.example\"\n}\n\nFlags: lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"54 RUE ANATOLE FRANCE 59620 AULNOYE AYMERIES\",\n  \"name\": \"VALLOUREC OIL AND GAS\",\n  \"status\": \"valid\",\n  \"vat\": \"FR77384627170\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

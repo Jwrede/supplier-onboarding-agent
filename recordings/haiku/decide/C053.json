@@ -1,0 +1,23 @@
+{
+ "case": "C053",
+ "cost_usd": 0.00060139,
+ "duration_ms": 4397,
+ "effort": "low",
+ "key": "15ca0bb19c73285a",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms the VAT ID FR01421259615 is valid, and the registered address matches the mail. The registered name is \"SA LEGRAND\", which matches \"LEGRAND\" apart from the legal form, so the name is consistent.",
+   "The only flag is lei_missing. The company has no LEI on record. This is not a rejection ground, but the gap has to be cleared or accepted by a person.",
+   "No ERP evidence was supplied, so the bank account (IBAN) and VAT ID have not been checked for existing suppliers with the same details. This check must be completed before creation.",
+   "The IBAN is new and was sent by email. Before the account is saved in the vendor master, call LEGRAND on a number from an independent source (not the one in the mail) to confirm the bank details, to guard against payment fraud.",
+   "Sanctions screening results were not included in the evidence. Confirm the EU sanctions check has passed."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vertrieb@legrand.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: LEGRAND\n\nDear procurement team,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: LEGRAND\nRegistered address: 128 Avenue Marechal De Lattre De Tassigny Tassigny, 87000 Limoges, France\nVAT ID: FR 01 421259615\nBank account: IBAN FR07 7456 3495 0349 0065 2571 448\nSales contact: vertrieb@legrand.example\n\nSincerely\nSales team, LEGRAND\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"LEGRAND\",\n \"country\": \"FR\",\n \"vat_id\": \"FR01421259615\",\n \"lei\": null,\n \"iban\": \"FR0774563495034900652571448\",\n \"contact_email\": \"vertrieb@legrand.example\"\n}\n\nFlags: lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"128 AV MAL DE L DE TASSIGNY 87000 LIMOGES\",\n  \"name\": \"SA LEGRAND\",\n  \"status\": \"valid\",\n  \"vat\": \"FR01421259615\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,31 @@
+{
+ "country": "FR",
+ "query": "MERSEN",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "MERSEN FRANCE",
+   "lei": "969500VVZ02THE1HGV02",
+   "postal_code": "75015",
+   "registered_as": "6258",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "91 BOULEVARD PASTEUR 91 A 93"
+  },
+  {
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "MERSEN",
+   "lei": "OQXDLNM5DTBULYMF5U27",
+   "postal_code": "92400",
+   "registered_as": "572 060 333",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "1 B PL DE LA DEFENSE"
+  }
+ ],
+ "status": "ok"
+}

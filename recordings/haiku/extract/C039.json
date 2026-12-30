@@ -1,0 +1,30 @@
+{
+ "case": "C039",
+ "cost_usd": 0.00111407,
+ "duration_ms": 9169,
+ "effort": "low",
+ "key": "5995246fb8340668",
+ "model": "haiku",
+ "output": {
+  "contact_email": "vertrieb@sopra-steria-group.example",
+  "country": "FR",
+  "iban": "FR3859454190373403547490017 6",
+  "legal_name": "Sopra Steria Group",
+  "lei": "96950020QIOHAAK9V551",
+  "reasons": [
+   "Unsolicited registration request with bank details (IBAN) sent by email; payment diversion is the main risk, so bank data must be verified independently before the vendor master is activated.",
+   "The mail claims that our purchasing department requested the registration for spare-parts inquiries. This must be confirmed internally with the requester before any record is created.",
+   "Sopra Steria Group is a known French IT services company whose registered seat is generally given as Paris (Issy-les-Moulineaux), while the mail gives an Annecy address. The registered address and legal entity should be checked against the French trade register (INPI/Infogreffe) or the LEI register (GLEIF).",
+   "The sender domain (sopra-steria-group.example) is not verifiably the company's official domain. Contact should be made via a known contact from an earlier source, not via the details in this mail.",
+   "The VAT ID FR18326820065 passes the French VAT check-digit test (the SIREN 326820065 is valid under the Luhn check and the key 18 matches), so the format is consistent. The IBAN has the correct French length (27 characters); its check digits were not verified here.",
+   "Overall: no clear fraud indicators beyond the unverified request and the unusual address, but the combination of an unsolicited mail, bank details and a claimed internal request calls for verification before activation."
+  ],
+  "risk": "medium",
+  "vat_id": "FR18326820065"
+ },
+ "prompt": "<mail>\nFrom: vertrieb@sopra-steria-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Sopra Steria Group\n\nSehr geehrte Damen und Herren,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Sopra Steria Group\nAnschrift: 3 Rue Du Pre Faucon Pae Des Glaisins, 74000 Annecy, Frankreich\nUSt-IdNr.: FR 18 326820065\nLEI: 96950020QIOHAAK9V551\nBankverbindung: IBAN FR38 5945 4190 3734 0547 4900 176\nKontakt Vertrieb: vertrieb@sopra-steria-group.example\n\nMit freundlichen Gruessen\nVertrieb Sopra Steria Group\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

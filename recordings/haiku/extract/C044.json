@@ -1,0 +1,31 @@
+{
+ "case": "C044",
+ "cost_usd": 0.0009241700000000001,
+ "duration_ms": 7399,
+ "effort": "low",
+ "key": "a70eaf4130a78154",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@ryonha-machine-tool-trading.example",
+  "country": "AE",
+  "iban": "AE078010566412601891620",
+  "legal_name": "Ryonha Machine Tool Trading",
+  "lei": null,
+  "reasons": [
+   "Tax number 8133482242 is given, but it is not an EU VAT ID (UAE is not in the EU) and does not match the 15-digit UAE TRN format, so it was not stored in vat_id. Verify it against official UAE records.",
+   "Location mismatch: the mail says the company has stock in Dubai, but the registered address is in Sharjah (Free Zone, Warehouse 5). Confirm which entity and address are legally registered.",
+   "The registered address is a warehouse unit in a free zone, and the company describes itself only as a generic trading house for industrial components. Check the trade licence and commercial register extract.",
+   "No LEI provided (optional, so not a red flag by itself).",
+   "Unsolicited registration that includes a bank account, which is a common payment diversion pattern. Do not activate the vendor or release payments until the IBAN is verified independently, e.g. via a callback to a phone number from an existing, trusted source, and not via contacts in this mail.",
+   "Sales contact is on the same domain as the company; this is consistent, but it is not independent verification.",
+   "Run sanctions and embargo screening (UAE is a common transit jurisdiction for sanctions evasion) before creating the master record."
+  ],
+  "risk": "medium",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@ryonha-machine-tool-trading.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Ryonha Machine Tool Trading\n\nDear procurement team,\n\nwe are a trading house for industrial components with stock in Dubai and would like to be added to your approved supplier list.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ryonha Machine Tool Trading\nRegistered address: Free Zone, Warehouse 5, 95610 Sharjah, United Arab Emirates\nTax no.: 8133482242\nBank account: IBAN AE07 8010 5664 1260 1891 620\nSales contact: export@ryonha-machine-tool-trading.example\n\nKind regards\nSales team, Ryonha Machine Tool Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

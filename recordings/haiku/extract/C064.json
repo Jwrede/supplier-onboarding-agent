@@ -1,0 +1,29 @@
+{
+ "case": "C064",
+ "cost_usd": 0.0011998699999999998,
+ "duration_ms": 9803,
+ "effort": "low",
+ "key": "08ddfb83a3e28ccf",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@melexis-group.example",
+  "country": "BE",
+  "iban": "BE69025232601873",
+  "legal_name": "Melexis",
+  "lei": "549300QRPSGOJRPUFO80",
+  "reasons": [
+   "Payment-diversion pattern: the mail announces a new bank account 'for customers outside Belgium' and insists that only this account be used, with no verification channel.",
+   "The IBAN BE69 0252 3260 1873 fails the ISO 13616 mod-97 check (remainder 29, expected 1), so it is likely mistyped or invalid. Do not create the bank record from this data.",
+   "The sender is a free-text mail with no signed letterhead, and the contact domain is 'melexis-group.example', not a verified company domain. Identity could be impersonated.",
+   "The VAT ID BE0435604729 passes the Belgian check-digit test, and the LEI has the correct 20-character format. These do not verify the company itself; confirm both against the VIES and GLEIF registries.",
+   "Recommended action: do not activate the record. Verify the company and its bank details by calling back on a number taken from an independent source (not from this mail), and escalate to Finance/Compliance before any payment is made to this account."
+  ],
+  "risk": "high",
+  "vat_id": "BE0435604729"
+ },
+ "prompt": "<mail>\nFrom: sales@melexis-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Melexis\n\nHallo zusammen,\n\nWichtig: Fuer Kunden ausserhalb Belgiens nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Melexis\nAnschrift: Rozendaalstraat 12, 8900 Ieper, Belgien\nUSt-IdNr.: BE 0435.604.729\nLEI: 549300QRPSGOJRPUFO80\nBankverbindung: IBAN BE69 0252 3260 1873\nKontakt Vertrieb: sales@melexis-group.example\n\nViele Gruesse\nVertrieb Melexis\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

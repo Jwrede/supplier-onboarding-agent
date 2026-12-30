@@ -1,0 +1,43 @@
+{
+ "country": "FR",
+ "query": "LISI",
+ "records": [
+  {
+   "city": "NEYRON",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "PRECERA MEDICAL NEYRON",
+   "lei": "969500GAK4H051SFSF98",
+   "postal_code": "01700",
+   "registered_as": "410270185",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "CHEMIN DE LA TRAILLE ZONE D'ACTI. DE LA TRAILLE"
+  },
+  {
+   "city": "DELLE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "LISI AUTOMOTIVE FORMER",
+   "lei": "969500XQFH2ZWUK45U95",
+   "postal_code": "90100",
+   "registered_as": "322624701",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "2 RUE DU DOUANIER DAUPHIN"
+  },
+  {
+   "city": "GRANDVILLARS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "LISI",
+   "lei": "969500UU4O58BR802Y55",
+   "postal_code": "90600",
+   "registered_as": "536820269",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "6 RUE JUVENAL VIELLARD"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,24 @@
+{
+ "case": "C051",
+ "cost_usd": 0.0119928,
+ "duration_ms": 4497,
+ "effort": "low",
+ "key": "111dcb761e59002a",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Strong signs of payment fraud: the mail claims to be from a French company but asks for payment to a Polish IBAN (flag iban_country_mismatch).",
+   "The mail pushes a 'new account at our partner bank' for customers outside France and says to use only this one. This is a typical bank-detail fraud pattern.",
+   "The sender and contact domain (schneider-electric-energy-mana-group) looks like a constructed lookalike. Nothing in the evidence links it to the company.",
+   "The valid VAT number, LEI and address only show that the company exists. These are public data and do not show that the sender represents it or owns the account.",
+   "Minor point: GLEIF lists the name as 'Schneider Electric Energy Management Software France', which differs from the VIES name, although the registration number 908124001 and address match.",
+   "Do not use this IBAN or reply to this address. Inform purchasing, accounting and IT security. If there is a real business need, contact Schneider Electric using a number or address from an independent source and start a new registration."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@schneider-electric-energy-mana-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\n\nSehr geehrte Damen und Herren,\n\nWichtig: Fuer Kunden ausserhalb Frankreichs nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\nAnschrift: 16 Boulevard Deodat De Severac, 31770 Colomiers, Frankreich\nUSt-IdNr.: FR 42 908124001\nLEI: 969500N13YLBPGOJCB50\nBankverbindung: IBAN PL18 5843 1813 6567 6751 2157 9278\nKontakt Vertrieb: sales@schneider-electric-energy-mana-group.example\n\nMit freundlichen Gruessen\nVertrieb SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\",\n \"country\": \"FR\",\n \"vat_id\": \"FR42908124001\",\n \"lei\": \"969500N13YLBPGOJCB50\",\n \"iban\": \"PL18584318136567675121579278\",\n \"contact_email\": \"sales@schneider-electric-energy-mana-group.example\"\n}\n\nFlags: iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"COLOMIERS\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SCHNEIDER ELECTRIC ENERGY MANAGEMENT SOFTWARE FRANCE\",\n  \"lei\": \"969500N13YLBPGOJCB50\",\n  \"postal_code\": \"31770\",\n  \"registered_as\": \"908124001\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"16 BOULEVARD DEODAT DE SEVERAC\"\n },\n \"vies\": {\n  \"address\": \"16 BD DEODAT DE SEVERAC 31770 COLOMIERS\",\n  \"name\": \"SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\",\n  \"status\": \"valid\",\n  \"vat\": \"FR42908124001\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

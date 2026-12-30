@@ -1,0 +1,23 @@
+{
+ "case": "C010",
+ "cost_usd": 0.00070539,
+ "duration_ms": 5444,
+ "effort": "low",
+ "key": "7c5594e51585c02c",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms FR55445074685 as valid, and the registered name (SA ARKEMA) and address match the mail, so the company identity is plausible.",
+   "The bank account is a Luxembourg IBAN for a French company, and the mail asks us to use a 'Konzern-Treasury' account instead of a local one. Sending a third-country payment account by email from the sales contact is a common payment-diversion pattern, so the account must not be accepted on the strength of this mail.",
+   "Before creating the record, someone must call ARKEMA at a number from an independent source (for example the company's official website or a directory entry, not the number in the mail), confirm the Luxembourg IBAN and the account holder name in writing, and check that the account is not already used by another supplier in the ERP.",
+   "The LEI is missing. It should be checked in GLEIF if one exists, but it is not a blocker on its own.",
+   "No rejection is warranted yet: the VAT ID and company identity check out, and the open points can be cleared by verification."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@arkema.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor ARKEMA\n\nGuten Tag,\n\nHinweis: Zahlungen laufen ueber das Konto unserer Konzern-Treasury in Luxemburg; bitte dieses Konto hinterlegen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ARKEMA\nAnschrift: 51 Esplanade Du General De Gaulle La Defense, 92800 Puteaux, Frankreich\nUSt-IdNr.: FR55445074685\nBankverbindung: IBAN LU16 4819 7424 4481 2351\nKontakt Vertrieb: sales@arkema.example\n\nViele Gruesse\nVertrieb ARKEMA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"ARKEMA\",\n \"country\": \"FR\",\n \"vat_id\": \"FR55445074685\",\n \"lei\": null,\n \"iban\": \"LU164819742444812351\",\n \"contact_email\": \"sales@arkema.example\"\n}\n\nFlags: lei_missing, iban_country_mismatch\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"La Défense 51 ESP DU GENERAL DE GAULLE 92800 PUTEAUX\",\n  \"name\": \"SA ARKEMA\",\n  \"status\": \"valid\",\n  \"vat\": \"FR55445074685\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

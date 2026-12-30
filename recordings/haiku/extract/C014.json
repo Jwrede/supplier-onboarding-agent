@@ -1,0 +1,30 @@
+{
+ "case": "C014",
+ "cost_usd": 0.00128677,
+ "duration_ms": 10983,
+ "effort": "low",
+ "key": "105fbad1a1e79224",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@thermador-groupe.example",
+  "country": "FR",
+  "iban": "FR1852612646447552146320165",
+  "legal_name": "THERMADOR GROUPE",
+  "lei": "969500SSIGMAGT008F11",
+  "reasons": [
+   "The VAT ID FR16339159402 passes the French VAT check-digit test (its key matches the SIREN 339159402).",
+   "The IBAN FR1852612646447552146320165 is 27 characters long with the correct French structure and passes the ISO 7064 mod-97 check.",
+   "The sales contact address matches the sender domain (thermador-groupe.example), and the registration was sent from that same address.",
+   "The LEI is 20 characters long, but I did not verify its check digits or look it up in GLEIF, so it is still unconfirmed.",
+   "The registration came by email with bank details and says the buyer requested it. Before the first payment, confirm the buyer's request internally and verify the company, VAT ID, LEI and IBAN against an independent source such as the VIES, the French INSEE/SIRENE register, GLEIF, or a call-back to a number already on file, not one from this mail.",
+   "The registered address (Saint-Quentin-Fallavier, 38070, France) is a real municipality, but I did not check the street address or the company registry entry."
+  ],
+  "risk": "medium",
+  "vat_id": "FR16339159402"
+ },
+ "prompt": "<mail>\nFrom: export@thermador-groupe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: THERMADOR GROUPE\n\nDear procurement team,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: THERMADOR GROUPE\nRegistered address: 60 Rue De Luzais Parc D Activites De Chesnes, 38070 Saint-Quentin-Fallavier, France\nVAT ID: FR 16 339159402\nLEI: 969500SSIGMAGT008F11\nBank account: IBAN FR18 5261 2646 4475 5214 6320 165\nSales contact: export@thermador-groupe.example\n\nBest regards\nSales team, THERMADOR GROUPE\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

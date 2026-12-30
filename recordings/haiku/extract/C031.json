@@ -1,0 +1,30 @@
+{
+ "case": "C031",
+ "cost_usd": 0.0011869699999999999,
+ "duration_ms": 10177,
+ "effort": "low",
+ "key": "c428e41b85ab902d",
+ "model": "haiku",
+ "output": {
+  "contact_email": "commercial@eurotrade-equipements-sas.example",
+  "country": "FR",
+  "iban": "FR4840209213248120960454491",
+  "legal_name": "Eurotrade Equipements SAS",
+  "lei": null,
+  "reasons": [
+   "The French VAT number FR18326820065 has the correct format and its check key matches the SIREN 326820065, so it is structurally valid. This does not prove the company exists.",
+   "The IBAN FR48 4020 9213 2481 2096 0454 491 passes the ISO 13616 mod-97 check and has the correct length for France. The bank account itself is not verified.",
+   "The registration is urgent and pressured: the company asks for same-month creation so an order can be triggered. This pattern is common in fraud attempts.",
+   "The company is a first-time supplier that cites a tender from our own procurement process. Confirm that the tender and the award actually exist before creating the record.",
+   "All contact and bank data came in the same unsolicited email, and the sales contact is on the sender's own domain. Nothing was checked through an independent channel.",
+   "Before activation, verify the company against the French registry (SIRENE/INSEE or Infogreffe) and the VAT number through the EU VIES service. Confirm the IBAN with a callback to a phone number taken from the registry or from prior records, not from this mail. No LEI was given, which is acceptable for this supplier type."
+  ],
+  "risk": "medium",
+  "vat_id": "FR18326820065"
+ },
+ "prompt": "<mail>\nFrom: commercial@eurotrade-equipements-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Eurotrade Equipements SAS\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Eurotrade Equipements SAS\nAnschrift: 87 rue de l'Industrie, 74000 Annecy, Frankreich\nUSt-IdNr.: FR 18 326820065\nBankverbindung: IBAN FR48 4020 9213 2481 2096 0454 491\nKontakt Vertrieb: commercial@eurotrade-equipements-sas.example\n\nFreundliche Gruesse\nVertrieb Eurotrade Equipements SAS\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

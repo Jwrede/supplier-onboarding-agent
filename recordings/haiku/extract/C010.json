@@ -1,0 +1,30 @@
+{
+ "case": "C010",
+ "cost_usd": 0.00073767,
+ "duration_ms": 6264,
+ "effort": "low",
+ "key": "0ce7c95b6b5756d7",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@arkema.example",
+  "country": "FR",
+  "iban": "LU164819742444812351",
+  "legal_name": "ARKEMA",
+  "lei": null,
+  "reasons": [
+   "Payment redirection: the mail asks that payments go to a Luxembourg 'Konzern-Treasury' account, while the registered address is in France. A treasury center in a different country than the registered seat is a common business email compromise pattern.",
+   "The IBAN is given in the registration mail itself, with no verification through an independent channel. Bank details from an unsolicited mail should not be stored without a callback check.",
+   "The company name ARKEMA belongs to a known listed chemicals group (Arkema S.A., Colombes). The stated address (51 Esplanade du General de Gaulle, La Defense) does not match the group's known seat, so the registration may be impersonating the real company.",
+   "The sender, the sales contact and the sales address all use the same arkema.example domain. This is not verified against the group's real domain and does not confirm authenticity.",
+   "The VAT ID has a French format (FR + 2 check characters + 9-digit SIREN) but could not be validated here. The VAT ID and the SIREN should be checked in VIES and the French company register (INSEE/Infogreffe).",
+   "Recommended action: do not create the bank account or change any payment details on the basis of this mail. Verify the company and its bank details by calling a known contact of Arkema, not the number in this mail, and escalate to Finance/Compliance. Run sanctions and KYC screening before activation."
+  ],
+  "risk": "high",
+  "vat_id": "FR55445074685"
+ },
+ "prompt": "<mail>\nFrom: sales@arkema.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor ARKEMA\n\nGuten Tag,\n\nHinweis: Zahlungen laufen ueber das Konto unserer Konzern-Treasury in Luxemburg; bitte dieses Konto hinterlegen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ARKEMA\nAnschrift: 51 Esplanade Du General De Gaulle La Defense, 92800 Puteaux, Frankreich\nUSt-IdNr.: FR55445074685\nBankverbindung: IBAN LU16 4819 7424 4481 2351\nKontakt Vertrieb: sales@arkema.example\n\nViele Gruesse\nVertrieb ARKEMA\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

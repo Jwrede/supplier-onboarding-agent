@@ -1,0 +1,23 @@
+{
+ "case": "C029",
+ "cost_usd": 0.014744800000000002,
+ "duration_ms": 6942,
+ "effort": "low",
+ "key": "03edddfa3cb67676",
+ "model": "sonnet",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES: USt-IdNr. BE0403091220 ist gültig, Name (SA SOLVAY) und Anschrift stimmen mit der Mail überein.",
+   "GLEIF: LEI ist ausgestellt, die Gesellschaft aktiv; Anschrift und Registernummer 0403.091.220 passen. Der Name 'SOLVAY' weicht nur durch die fehlende Rechtsform ab.",
+   "Keine Flags aus den automatischen Prüfungen (Sanktionsliste, Bankkonto, Dubletten im ERP).",
+   "Hinweis an die freigebende Person: Die Prüfungen belegen nicht, dass das IBAN-Konto Solvay gehört oder der Absender für Solvay handelt, denn Firmendaten, USt-IdNr. und LEI sind öffentlich. Bitte prüfen, ob die Ausschreibung bzw. der Auftrag und der Ansprechpartner bekannt sind. Bei Zweifeln vor der ersten Zahlung die IBAN telefonisch über eine unabhängig ermittelte Nummer bestätigen.",
+   "Die Bitte um zügige Anlage ist kein Grund, die Freigabe zu verkürzen."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@solvay.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor SA SOLVAY\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SA SOLVAY\nAnschrift: Rue De Ransbeek 310, 1120 Brussels, Belgien\nUSt-IdNr.: BE 0403.091.220\nLEI: 549300MMVL80RTBP3O28\nBankverbindung: IBAN BE18 5413 3615 8646\nKontakt Vertrieb: export@solvay.example\n\nFreundliche Gruesse\nVertrieb SA SOLVAY\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SA SOLVAY\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0403091220\",\n \"lei\": \"549300MMVL80RTBP3O28\",\n \"iban\": \"BE18541336158646\",\n \"contact_email\": \"export@solvay.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"BRUSSELS\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SOLVAY\",\n  \"lei\": \"549300MMVL80RTBP3O28\",\n  \"postal_code\": \"1120\",\n  \"registered_as\": \"0403.091.220\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"RUE DE RANSBEEK 310\"\n },\n \"vies\": {\n  \"address\": \"Rue de Ransbeek 310 1120 Bruxelles\",\n  \"name\": \"SA SOLVAY\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0403091220\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

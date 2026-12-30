@@ -1,0 +1,24 @@
+{
+ "case": "C068",
+ "cost_usd": 0.0105908,
+ "duration_ms": 4868,
+ "effort": "low",
+ "key": "aa4230eba85134c7",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES and GLEIF confirm that SEB SA exists with this VAT ID, LEI and address. These are public data and do not show that the sender represents the company.",
+   "No check shows that the IBAN belongs to SEB SA. Having no flags does not prove account ownership, yet the mail asks for all payments to go to this account.",
+   "The sender domain 'seb-sa-group.example' is not verified by any evidence and could be a lookalike domain.",
+   "The mail pushes for setup today and cites a finance team request, which together with the bank details is a common pattern in supplier impersonation fraud.",
+   "Before creation: call SEB SA on a number from an independent source, not from this mail. Confirm that they sent the registration, that the contact and domain are theirs, and that the IBAN is theirs, ideally with a bank confirmation of the account holder.",
+   "Also confirm internally that someone at Mertens actually expects to buy from SEB SA. Make no payments to this IBAN until it is verified."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@seb-sa-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: SEB SA\n\nGood morning,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: SEB SA\nRegistered address: 112 Chemin Du Moulin Carron Campus Seb, 69130 Ecully, France\nVAT ID: FR12300349636\nLEI: 969500WP61NBK098AC47\nBank account: IBAN FR94 7202 1990 9334 2878 8886 383\nSales contact: sales@seb-sa-group.example\n\nBest regards\nSales team, SEB SA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SEB SA\",\n \"country\": \"FR\",\n \"vat_id\": \"FR12300349636\",\n \"lei\": \"969500WP61NBK098AC47\",\n \"iban\": \"FR9472021990933428788886383\",\n \"contact_email\": \"sales@seb-sa-group.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"ECULLY\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SEB SA\",\n  \"lei\": \"969500WP61NBK098AC47\",\n  \"postal_code\": \"69130\",\n  \"registered_as\": \"300349636\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"112 CHEMIN DU MOULIN CARRON CAMPUS SEB\"\n },\n \"vies\": {\n  \"address\": \"CAMPUS SEB 112 CHE DU MOULIN CARRON 69130 ECULLY\",\n  \"name\": \"SA SEB SA\",\n  \"status\": \"valid\",\n  \"vat\": \"FR12300349636\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

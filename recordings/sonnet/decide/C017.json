@@ -1,0 +1,24 @@
+{
+ "case": "C017",
+ "cost_usd": 0.0119268,
+ "duration_ms": 5229,
+ "effort": "low",
+ "key": "90dd1a17ddfd6131",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The company data checks out: VIES shows the VAT number as valid, and GLEIF shows an active entity with an issued LEI. Name, address and registration number are consistent, and no check raised a flag.",
+   "These checks only show that the company exists, not that the mail comes from it. Name, address, VAT number and LEI are publicly available and could be copied by anyone.",
+   "Nothing in the evidence shows that the IBAN belongs to SPIE OPERATIONS. A payment to a wrong account would be hard to recover.",
+   "The sender domain spie-operations.example is not confirmed by any independent source as belonging to the company. It may be a lookalike domain (possible supplier or bank-detail fraud).",
+   "The mail refers to a phone call with our purchasing department. Find out who took the call, who initiated it and which number was used.",
+   "Before creating the record, call SPIE OPERATIONS on a number from an independent source, not from this mail. Confirm the registration, the contact address and the IBAN, ideally also with a bank confirmation of the account holder."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@spie-operations.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung SPIE OPERATIONS\n\nSehr geehrte Damen und Herren,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SPIE OPERATIONS\nAnschrift: 10 Avenue De L'Entreprise, 95800 Cergy, Frankreich\nUSt-IdNr.: FR 04 399258755\nLEI: 969500MPA5XEFPUJNU29\nBankverbindung: IBAN FR81 0507 1403 4178 0670 5715 922\nKontakt Vertrieb: sales@spie-operations.example\n\nMit freundlichen Gruessen\nVertrieb SPIE OPERATIONS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SPIE OPERATIONS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR04399258755\",\n \"lei\": \"969500MPA5XEFPUJNU29\",\n \"iban\": \"FR8105071403417806705715922\",\n \"contact_email\": \"sales@spie-operations.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"CERGY\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SPIE OPERATIONS\",\n  \"lei\": \"969500MPA5XEFPUJNU29\",\n  \"postal_code\": \"95800\",\n  \"registered_as\": \"399258755\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"10 AVENUE DE L'ENTREPRISE\"\n },\n \"vies\": {\n  \"address\": \"10 AV DE L'ENTREPRISE 95800 CERGY\",\n  \"name\": \"SAS SPIE OPERATIONS\",\n  \"status\": \"valid\",\n  \"vat\": \"FR04399258755\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

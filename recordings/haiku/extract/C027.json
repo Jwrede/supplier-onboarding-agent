@@ -1,0 +1,30 @@
+{
+ "case": "C027",
+ "cost_usd": 0.00118207,
+ "duration_ms": 9896,
+ "effort": "low",
+ "key": "85c03ed6e46a2dd9",
+ "model": "haiku",
+ "output": {
+  "contact_email": "lumetra-comp@gmx.net",
+  "country": "FR",
+  "iban": "FR6361582503153920638944010",
+  "legal_name": "Lumetra Components SAS",
+  "lei": null,
+  "reasons": [
+   "The VAT ID fails the French check-digit test: the SIREN part 383232185 yields check key 90, but the given key is 56. The number is therefore likely invalid or fabricated.",
+   "The IBAN passes the ISO 7064 mod-97 check, so the format is valid, but that does not confirm the account belongs to the company.",
+   "The sales contact and the sending address are both a free webmail domain (gmx.net), not a company domain, for a company claiming a registered address in Lyon.",
+   "The mail pressures for a quick setup because the first order is planned this month, and it arrives with new bank details, a common pattern in payment diversion fraud.",
+   "No LEI is given (optional), and the registration cannot be verified from the mail alone.",
+   "Before creating the record, verify the company independently: check the VAT number in the EU VIES system and the company in the French registry (INSEE/Infogreffe) using contact details from those sources, not from this mail. Confirm the IBAN with the account holder by phone and hold any payment until this is done."
+  ],
+  "risk": "high",
+  "vat_id": "FR56383232185"
+ },
+ "prompt": "<mail>\nFrom: lumetra-comp@gmx.net\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Lumetra Components SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Lumetra Components SAS\nRegistered address: 14 rue des Forges, 69007 Lyon, France\nVAT ID: FR56383232185\nBank account: IBAN FR63 6158 2503 1539 2063 8944 010\nSales contact: lumetra-comp@gmx.net\n\nKind regards\nSales team, Lumetra Components SAS\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

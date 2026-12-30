@@ -1,0 +1,22 @@
+{
+ "case": "C031",
+ "cost_usd": 0.0086108,
+ "duration_ms": 2810,
+ "effort": "low",
+ "key": "a3599b718c3a8143",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "VIES shows that VAT ID FR18326820065 is valid but registered to SA Sopra Steria Group, not to Eurotrade Equipements SAS. The applicant is using another company's VAT number.",
+   "The registered address in VIES (PAE Les Glaisins, 3 rue du Pré Faucon, 74940 Annecy) does not match the address in the mail (87 rue de l'Industrie, 74000 Annecy).",
+   "This points to possible identity misuse or supplier fraud. The request to set up the record quickly so an order can be placed this month adds to the concern, and no LEI is available to confirm the company's identity.",
+   "Do not create the record or use the IBAN, and do not rely on contact details from this mail. Inform purchasing, and check whether the tender mentioned really involved this company. Consider alerting Sopra Steria through independently sourced contact details."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@eurotrade-equipements-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Eurotrade Equipements SAS\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Eurotrade Equipements SAS\nAnschrift: 87 rue de l'Industrie, 74000 Annecy, Frankreich\nUSt-IdNr.: FR 18 326820065\nBankverbindung: IBAN FR48 4020 9213 2481 2096 0454 491\nKontakt Vertrieb: commercial@eurotrade-equipements-sas.example\n\nFreundliche Gruesse\nVertrieb Eurotrade Equipements SAS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Eurotrade Equipements SAS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR18326820065\",\n \"lei\": null,\n \"iban\": \"FR4840209213248120960454491\",\n \"contact_email\": \"commercial@eurotrade-equipements-sas.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"PAE LES GLAISINS 3 RUE DU PRE FAUCON 74940 ANNECY\",\n  \"name\": \"SA SOPRA STERIA GROUP\",\n  \"status\": \"valid\",\n  \"vat\": \"FR18326820065\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

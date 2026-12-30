@@ -1,0 +1,23 @@
+{
+ "case": "C018",
+ "cost_usd": 0.0105808,
+ "duration_ms": 4739,
+ "effort": "low",
+ "key": "e5e889063a56a3db",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports VAT ID FR56223713176 as invalid and returns no name or address, so neither the company's identity nor its tax registration is confirmed. The supplier should not be created until a valid VAT ID is verified. This could be a typo or a registration issue, but it could also be a fictitious identity.",
+   "The sender domain 'ateliers-moreau-hydraulique-sa.example' contains 'sa', while the company calls itself a SARL. This may be a lookalike domain, so check it against the company's official website or register entry.",
+   "The mail refers to a phone call with our purchasing department. Confirm internally who spoke with whom, and whether we actually initiated or expect this registration.",
+   "Call the company on a number from an independent source, not from this mail. Confirm the registration, the correct VAT ID and the IBAN, and check the company in the French commercial register (SIREN).",
+   "No LEI was found. This is a minor point on its own and is common for small companies."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@ateliers-moreau-hydraulique-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Ateliers Moreau Hydraulique SARL\n\nHallo zusammen,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Ateliers Moreau Hydraulique SARL\nAnschrift: 3 avenue Jean Jaures, 59000 Lille, Frankreich\nUSt-IdNr.: FR56223713176\nBankverbindung: IBAN FR32 4698 7266 7518 2575 2215 764\nKontakt Vertrieb: info@ateliers-moreau-hydraulique-sa.example\n\nFreundliche Gruesse\nVertrieb Ateliers Moreau Hydraulique SARL\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ateliers Moreau Hydraulique SARL\",\n \"country\": \"FR\",\n \"vat_id\": \"FR56223713176\",\n \"lei\": null,\n \"iban\": \"FR3246987266751825752215764\",\n \"contact_email\": \"info@ateliers-moreau-hydraulique-sa.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"FR56223713176\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

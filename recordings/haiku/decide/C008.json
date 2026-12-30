@@ -1,0 +1,23 @@
+{
+ "case": "C008",
+ "cost_usd": 0.0007630899999999999,
+ "duration_ms": 6712,
+ "effort": "low",
+ "key": "4fb3463bc9f6044b",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports the VAT ID DE704395860 as invalid and returns no registered name or address, so the tax registration of the supplier is unconfirmed. The number may be a typo or the company may not be VAT-registered, so it must be verified before creation.",
+   "Verify the VAT ID and company identity through an independent source, such as the company register or a call to a phone number from our own records, not the number or contact given in the mail. Confirm the bank details with the company as well.",
+   "Missing LEI is not a blocker on its own for a domestic supplier. It can be noted for the record.",
+   "The registration says Purchasing requested it, so confirm that request internally before creating the record.",
+   "No ERP duplicate or bank-check results are flagged, and the IBAN has the correct German length (22 characters), but the bank check result is not in the evidence provided, so confirm it separately."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@nordwerk-industrietechnik-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Nordwerk Industrietechnik GmbH\n\nGuten Tag,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Nordwerk Industrietechnik GmbH\nAnschrift: Hafenstrasse 12, 28217 Bremen, Deutschland\nUSt-IdNr.: DE704395860\nBankverbindung: IBAN DE20 3865 4207 6975 8635 41\nKontakt Vertrieb: info@nordwerk-industrietechnik-gmbh.example\n\nFreundliche Gruesse\nVertrieb Nordwerk Industrietechnik GmbH\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Nordwerk Industrietechnik GmbH\",\n \"country\": \"DE\",\n \"vat_id\": \"DE704395860\",\n \"lei\": null,\n \"iban\": \"DE20386542076975863541\",\n \"contact_email\": \"info@nordwerk-industrietechnik-gmbh.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"DE704395860\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

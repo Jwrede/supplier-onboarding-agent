@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "LEGRAND",
+ "records": [
+  {
+   "city": "LIMOGES",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "LEGRAND",
+   "lei": "969500XXRPGD7HCAFA90",
+   "postal_code": "87000",
+   "registered_as": "421259615",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "128 AVENUE MARECHAL DE LATTRE DE TASSIGNY TASSIGNY"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ETS LEGRAND",
+   "lei": "9695005EKDYKD1FMGY52",
+   "postal_code": "75015",
+   "registered_as": "105530661",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "200 RUE DE LA CROIX NIVERT"
+  },
+  {
+   "city": "VILLEURBANNE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "LEGRAND CONSEIL",
+   "lei": "894500K2LCA6WX4L8824",
+   "postal_code": "69100",
+   "registered_as": "912 634 763",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "178 Cours Emile Zola"
+  },
+  {
+   "city": "BUROS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SPFPL LEGRAND",
+   "lei": "96950092CWGSMENI7M79",
+   "postal_code": "64160",
+   "registered_as": "851868828",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "110 COTE DE LARRICQ"
+  },
+  {
+   "city": "BOUCHAIN",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "PHARMACIE LEGRAND",
+   "lei": "969500ETKGUJ0JJCD263",
+   "postal_code": "59111",
+   "registered_as": "529439887",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "319 RUE LEON PIERARD"
+  }
+ ],
+ "status": "ok"
+}

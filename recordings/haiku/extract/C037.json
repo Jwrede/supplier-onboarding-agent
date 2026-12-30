@@ -1,0 +1,30 @@
+{
+ "case": "C037",
+ "cost_usd": 0.0013012699999999998,
+ "duration_ms": 10300,
+ "effort": "low",
+ "key": "da4a9f30d507f84c",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@agfa-gevaert-europe.example",
+  "country": "BE",
+  "iban": "BE19088923903529",
+  "legal_name": "Agfa-Gevaert Deutschland Vertrieb",
+  "lei": "549300IHBDUTUNQJJB79",
+  "reasons": [
+   "Registration requests a new bank account for a supplier record, which is a classic payment-diversion pattern; the change arrives by unverified email.",
+   "The IBAN BE19 0889 2390 3529 fails the ISO 13616 mod-97 check (remainder 91, expected 1), so it is not a valid IBAN as given.",
+   "The Belgian VAT number BE0404021727 fails the Belgian mod-97 check digit test (the check digits should be 74, not 27), so it appears invalid.",
+   "The name refers to a German sales unit ('Deutschland Vertrieb') but the registered address is in Mortsel, Belgium; no German legal entity or German address is given.",
+   "The sales contact address is on the same unverified domain as the sender, so there is no independent contact channel.",
+   "Recommended action: do not create or change the bank details. Verify the registration and bank change by phone using contact data already held in our existing master records (not the details in this mail), and escalate to Finance/AP fraud review."
+  ],
+  "risk": "high",
+  "vat_id": "BE0404021727"
+ },
+ "prompt": "<mail>\nFrom: sales@agfa-gevaert-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Agfa-Gevaert Deutschland Vertrieb\n\nGuten Tag,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Agfa-Gevaert Deutschland Vertrieb\nAnschrift: Septestraat 27, 2640 Mortsel, Belgien\nUSt-IdNr.: BE0404021727\nLEI: 549300IHBDUTUNQJJB79\nBankverbindung: IBAN BE19 0889 2390 3529\nKontakt Vertrieb: sales@agfa-gevaert-europe.example\n\nMit freundlichen Gruessen\nVertrieb Agfa-Gevaert Deutschland Vertrieb\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

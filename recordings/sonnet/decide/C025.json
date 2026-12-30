@@ -1,0 +1,23 @@
+{
+ "case": "C025",
+ "cost_usd": 0.012064799999999999,
+ "duration_ms": 6132,
+ "effort": "low",
+ "key": "2fe47feb960492ea",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES and GLEIF match the name, address, VAT ID and LEI, and no checks are flagged. This shows that REXEL exists, but not that the sender represents it, because these details are publicly available.",
+   "Nothing in the evidence shows that the IBAN belongs to Rexel.",
+   "The mail asks for a quick setup, and it comes in the name of a large, well-known company with only a generic export@ contact and no named person. This fits a possible impersonation pattern, though it does not prove one.",
+   "Before creating the supplier, call Rexel on a number from an independent source, not from this mail. Confirm the registration, the sender address and the IBAN, ideally with a bank confirmation of the account holder.",
+   "Check internally that someone at Mertens really is planning a first order with Rexel this month."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@rexel.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Rexel\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Rexel\nRegistered address: 13 Boulevard Du Fort De Vaux, 75017 Paris, France\nVAT ID: FR 74 479973513\nLEI: 969500N6AVPA51648T62\nBank account: IBAN FR82 7166 7465 6345 1186 6008 718\nSales contact: export@rexel.example\n\nSincerely\nSales team, Rexel\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Rexel\",\n \"country\": \"FR\",\n \"vat_id\": \"FR74479973513\",\n \"lei\": \"969500N6AVPA51648T62\",\n \"iban\": \"FR8271667465634511866008718\",\n \"contact_email\": \"export@rexel.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"PARIS\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"REXEL\",\n  \"lei\": \"969500N6AVPA51648T62\",\n  \"postal_code\": \"75017\",\n  \"registered_as\": \"479973513\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"13 BOULEVARD DU FORT DE VAUX\"\n },\n \"vies\": {\n  \"address\": \"13 BD DU FORT DE VAUX 75017 PARIS\",\n  \"name\": \"SA REXEL\",\n  \"status\": \"valid\",\n  \"vat\": \"FR74479973513\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

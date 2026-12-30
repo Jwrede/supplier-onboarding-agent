@@ -1,0 +1,30 @@
+{
+ "case": "C025",
+ "cost_usd": 0.0017507699999999998,
+ "duration_ms": 13702,
+ "effort": "low",
+ "key": "057653a9a0ea2819",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@rexel.example",
+  "country": "FR",
+  "iban": "FR7671667465634511866008718",
+  "legal_name": "Rexel",
+  "lei": "969500N6AVPA51648T62",
+  "reasons": [
+   "French VAT number FR74479973513 has a valid format and passes the French VAT check-digit test (key 74 matches SIREN 479973513).",
+   "LEI 969500N6AVPA51648T62 is 20 characters and passes the ISO 17442 mod-97 check digit test.",
+   "IBAN passes the mod-97 checksum (FR76 7166 7465 6345 1186 6008 718). Note: the IBAN in the mail is written as FR82, but the check digits are 76 for this account number, so the mail's IBAN is invalid as given and the bank details must be confirmed with the supplier before any payment.",
+   "Sender domain (rexel.example), sales contact address and company name are consistent.",
+   "The request for a quick setup with a first order this month is a common pattern in payment-diversion fraud, so bank details should be verified by a callback to an independently known contact before the first payment, not via this mail.",
+   "Registration data could not be checked against an external company register from this environment; the data is unverified."
+  ],
+  "risk": "low",
+  "vat_id": "FR74479973513"
+ },
+ "prompt": "<mail>\nFrom: export@rexel.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Rexel\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Rexel\nRegistered address: 13 Boulevard Du Fort De Vaux, 75017 Paris, France\nVAT ID: FR 74 479973513\nLEI: 969500N6AVPA51648T62\nBank account: IBAN FR82 7166 7465 6345 1186 6008 718\nSales contact: export@rexel.example\n\nSincerely\nSales team, Rexel\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

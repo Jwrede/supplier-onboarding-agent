@@ -1,0 +1,30 @@
+{
+ "case": "C062",
+ "cost_usd": 0.0013576699999999998,
+ "duration_ms": 12289,
+ "effort": "low",
+ "key": "f1a4e4df93664ed2",
+ "model": "haiku",
+ "output": {
+  "contact_email": "commercial@meridian-process-solutions-sa.example",
+  "country": "FR",
+  "iban": "FR9853272494494196940285890",
+  "legal_name": "Meridian Process Solutions SA",
+  "lei": null,
+  "reasons": [
+   "The VAT ID is structurally valid: the SIREN 479973513 passes the Luhn check and the VAT check key 74 matches the SIREN, so it is consistent with a French registration. This has not yet been confirmed in VIES or against the registry.",
+   "The IBAN is structurally valid (length 27 and mod-97 check passes). Bank details arrived unsolicited by email and have not been verified against the company's own records.",
+   "The mail pressures for fast creation so an order can be placed this month, and claims a first order from our tender. Urgency combined with new bank details is a common payment-diversion pattern.",
+   "The sales contact address is on the same domain as the company name and the sender, which is consistent but not independent verification.",
+   "No LEI is given (optional). The registered address is a Paris address that should be checked against the Infogreffe/SIREN register.",
+   "Before activation: confirm the tender award and the first order internally, verify the company and VAT ID independently (VIES, Infogreffe), and confirm the IBAN by callback to a phone number taken from an independent source, not from this mail. Do not release any payment until this is done."
+  ],
+  "risk": "medium",
+  "vat_id": "FR74479973513"
+ },
+ "prompt": "<mail>\nFrom: commercial@meridian-process-solutions-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Meridian Process Solutions SA\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Meridian Process Solutions SA\nAnschrift: 53 boulevard Pasteur, 75017 Paris, Frankreich\nUSt-IdNr.: FR 74 479973513\nBankverbindung: IBAN FR98 5327 2494 4941 9694 0285 890\nKontakt Vertrieb: commercial@meridian-process-solutions-sa.example\n\nViele Gruesse\nVertrieb Meridian Process Solutions SA\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

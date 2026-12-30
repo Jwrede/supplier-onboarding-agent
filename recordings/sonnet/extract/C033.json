@@ -1,0 +1,30 @@
+{
+ "case": "C033",
+ "cost_usd": 0.0156886,
+ "duration_ms": 8045,
+ "effort": "low",
+ "key": "73b5cd50e810eb68",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@yazd-metalurgy-industries.example",
+  "country": "TR",
+  "iban": "TR912736539948775944691936",
+  "legal_name": "Yazd Metalurgy Industries",
+  "lei": null,
+  "reasons": [
+   "Possible sanctions evasion: the name refers to Yazd, a city in Iran, while the company gives a Turkish free-zone address and says its stock is in Dubai. This is a possible diversion or front-company pattern, not proof of an Iranian link.",
+   "The postal code 95769 does not fit Mersin, where codes begin with 33. Turkish province prefixes only run from 01 to 81.",
+   "The IBAN passes the mod-97 checksum, but the reserve digit after the bank code is 3, whereas Turkish IBANs use 0. Verify the account and its holder with the bank.",
+   "No legal form, trade registry number, LEI, EU VAT ID, phone number or named contact is given. The tax number 7338972463 is unverified.",
+   "Unsolicited registration from a self-described trading house.",
+   "Before creating or activating the record: screen against EU sanctions lists, identify beneficial owners and goods origin, check the Turkish trade registry, and escalate to compliance."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@yazd-metalurgy-industries.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Yazd Metalurgy Industries\n\nDear procurement team,\n\nwe are a trading house for industrial components with stock in Dubai and would like to be added to your approved supplier list.\n\nPlease find our company details for your vendor master below.\n\nCompany: Yazd Metalurgy Industries\nRegistered address: Free Zone, Warehouse 4, 95769 Mersin, Turkey\nTax no.: 7338972463\nBank account: IBAN TR91 2736 5399 4877 5944 6919 36\nSales contact: export@yazd-metalurgy-industries.example\n\nBest regards\nSales team, Yazd Metalurgy Industries\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

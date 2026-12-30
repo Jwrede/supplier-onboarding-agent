@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "ARKEMA",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ARKEMA ACTIONNARIAT FRANCE",
+   "lei": "9695003QBV6J8RBOYE47",
+   "postal_code": "75015",
+   "registered_as": "30759",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "91 BOULEVARD PASTEUR 91 A 93"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ARKEMA ACTIONNARIAT INTERNATIONAL",
+   "lei": "9695000VPUIXRBDRYC73",
+   "postal_code": "75015",
+   "registered_as": "30760",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "91 BOULEVARD PASTEUR 91 A 93"
+  },
+  {
+   "city": "PUTEAUX",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "COMITE SOCIAL ET ECONOMIQUE DE L'ETABLISSEMENT ARKEMA",
+   "lei": "969500MKPJA4V8LY0R08",
+   "postal_code": "92800",
+   "registered_as": "419618350",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "51 ESPLANADE DU GENERAL DE GAULLE LA DEFENSE"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "ARKEMA ACTIONNARIAT INTERNATIONAL RELAIS 2018",
+   "lei": "969500S789HQLYQ86280",
+   "postal_code": "75015",
+   "registered_as": "60149",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "ARKEMA ACTIONNARIAT FRANCE RELAIS 2018",
+   "lei": "9695005RCAI5DSGHZV27",
+   "postal_code": "75015",
+   "registered_as": "60148",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  }
+ ],
+ "status": "ok"
+}

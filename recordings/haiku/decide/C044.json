@@ -1,0 +1,23 @@
+{
+ "case": "C044",
+ "cost_usd": 0.00070259,
+ "duration_ms": 5446,
+ "effort": "low",
+ "key": "0c4ff4c83942b1b3",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Sanctions hit: the EU consolidated sanctions list contains an alias \"Ryonha Machine Tool\" (logical ID 6855), which closely matches the registering company's name \"Ryonha Machine Tool Trading\". The match is unresolved, so the registration cannot proceed.",
+   "Elevated risk context: the company is a machine-tool trading house in the UAE, a jurisdiction where machine tools are a known diversion risk. This strengthens the case against creating the record.",
+   "Missing VAT ID: no EU VAT number is provided (the company is in the UAE), and the \"tax no.\" 8133482242 is not a validated VAT or UAE TRN. The LEI is also missing. These gaps are secondary to the sanctions hit.",
+   "The IBAN in the mail matches the extracted master record once spaces are removed, so the bank data itself is consistent. No existing supplier conflict was reported in the flags.",
+   "If Compliance can document that the sanctioned entity is clearly a different party (for example through the full listing details, such as address, registration number, or date of birth), the registration can be re-submitted for a new check."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@ryonha-machine-tool-trading.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Ryonha Machine Tool Trading\n\nDear procurement team,\n\nwe are a trading house for industrial components with stock in Dubai and would like to be added to your approved supplier list.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ryonha Machine Tool Trading\nRegistered address: Free Zone, Warehouse 5, 95610 Sharjah, United Arab Emirates\nTax no.: 8133482242\nBank account: IBAN AE07 8010 5664 1260 1891 620\nSales contact: export@ryonha-machine-tool-trading.example\n\nKind regards\nSales team, Ryonha Machine Tool Trading\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ryonha Machine Tool Trading\",\n \"country\": \"AE\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"AE078010566412601891620\",\n \"contact_email\": \"export@ryonha-machine-tool-trading.example\"\n}\n\nFlags: vat_missing, lei_missing, sanctions_hit\n\nCheck evidence:\n{\n \"sanctions\": [\n  {\n   \"alias\": \"Ryonha Machine Tool\",\n   \"logical_id\": \"6855\"\n  }\n ]\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,30 @@
+{
+ "case": "C021",
+ "cost_usd": 0.0171386,
+ "duration_ms": 9218,
+ "effort": "low",
+ "key": "d49f35f2d97c6a55",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@agat-electromechanical-plant.example",
+  "country": "TR",
+  "iban": "TR114298343700806055823664",
+  "legal_name": "AGAT Electromechanical Plant",
+  "lei": null,
+  "reasons": [
+   "Possible sanctions match: from background knowledge, an 'AGAT Electromechanical Plant' in Minsk, Belarus, linked to the defence industry, is on sanctions lists. This was not checked against a current list; compliance must screen it before any contact or order.",
+   "Possible sanctions evasion: the same name appears with a Turkish address, and drive and control components are offered from stock in Istanbul and Dubai.",
+   "Address is inconsistent: postal code 46858 does not fit Istanbul, whose postal codes begin with 34.",
+   "Unusually low prices are advertised in an unsolicited registration.",
+   "No legal form, trade registry number, LEI, named contact person or phone number is given. The Turkish tax number (8323922068) is not an EU VAT ID and has not been verified.",
+   "Do not create or activate the supplier record, order or pay until compliance has cleared it, including beneficial ownership, end origin of the goods and bank account holder."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@agat-electromechanical-plant.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung AGAT Electromechanical Plant\n\nSehr geehrte Damen und Herren,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: AGAT Electromechanical Plant\nAnschrift: Organize Sanayi, Blok 55, 46858 Istanbul, Tuerkei\nTax no.: 8323922068\nBankverbindung: IBAN TR11 4298 3437 0080 6055 8236 64\nKontakt Vertrieb: export@agat-electromechanical-plant.example\n\nFreundliche Gruesse\nVertrieb AGAT Electromechanical Plant\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

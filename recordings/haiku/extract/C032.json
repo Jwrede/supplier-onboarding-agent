@@ -1,0 +1,29 @@
+{
+ "case": "C032",
+ "cost_usd": 0.0013542699999999999,
+ "duration_ms": 11724,
+ "effort": "low",
+ "key": "c584d009c75aa36c",
+ "model": "haiku",
+ "output": {
+  "contact_email": "vertrieb@barco.example",
+  "country": "BE",
+  "iban": "BE80713431123897",
+  "legal_name": "BARCO",
+  "lei": null,
+  "reasons": [
+   "The VAT ID BE0473191041 fails the Belgian check-digit test: 97 - (047319104 mod 97) = 18, but the number ends in 41. Either it is a typo or the number is invalid. It must be verified before any record is created.",
+   "The legal form is missing (the name is only 'BARCO', not e.g. 'Barco NV'), and the registered name needs to be confirmed against the Belgian commercial register (KBO/BCE).",
+   "The IBAN is structurally valid (mod-97 check passes), but the bank details were sent by email and have not been verified. Bank details in an unsolicited registration are a classic payment-diversion vector.",
+   "The mail claims prior telephone contact with our purchasing department, but there is no internal reference for that call. Confirm it internally.",
+   "Mitigation before creating the record: verify VAT, legal name and address via VIES and the official register, and confirm the IBAN and contact through an independently sourced phone number (not one from the mail), with dual control on the master data. Re-assess as low only after these checks pass."
+  ],
+  "risk": "high",
+  "vat_id": "BE0473191041"
+ },
+ "prompt": "<mail>\nFrom: vertrieb@barco.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung BARCO\n\nGuten Tag,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: BARCO\nAnschrift: President Kennedypark(Kor) 35, 8500 Kortrijk, Belgien\nUSt-IdNr.: BE 0473.191.041\nBankverbindung: IBAN BE80 7134 3112 3897\nKontakt Vertrieb: vertrieb@barco.example\n\nViele Gruesse\nVertrieb BARCO\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

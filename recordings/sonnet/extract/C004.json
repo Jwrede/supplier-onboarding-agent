@@ -1,0 +1,29 @@
+{
+ "case": "C004",
+ "cost_usd": 0.0061456,
+ "duration_ms": 3319,
+ "effort": "low",
+ "key": "e3623c62257da753",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@van-de-velde-group.example",
+  "country": "BE",
+  "iban": "EE287707596971154419",
+  "legal_name": "Van De Velde",
+  "lei": "5493009LLUCOLP3YH507",
+  "reasons": [
+   "The IBAN is Estonian (EE) although the company is registered in Belgium.",
+   "The mail announces a move to a new bank partner and asks us to use only that account, a typical payment diversion pattern.",
+   "The sender domain 'van-de-velde-group.example' has a '-group' suffix and may be a lookalike of the real company's domain; this has not been verified.",
+   "VAT ID, LEI and account ownership were not checked against external registers. Public company identifiers can be copied by an impersonator.",
+   "Before creating or paying this supplier, confirm the request and bank account by phone using a number from an independent source, not from this mail."
+  ],
+  "risk": "high",
+  "vat_id": "BE0448746744"
+ },
+ "prompt": "<mail>\nFrom: sales@van-de-velde-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Van De Velde\n\nHello,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: Van De Velde\nRegistered address: Lageweg 4, 9260 Wichelen, Belgium\nVAT ID: BE0448746744\nLEI: 5493009LLUCOLP3YH507\nBank account: IBAN EE28 7707 5969 7115 4419\nSales contact: sales@van-de-velde-group.example\n\nBest regards\nSales team, Van De Velde\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

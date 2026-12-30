@@ -1,0 +1,30 @@
+{
+ "case": "C026",
+ "cost_usd": 0.0146626,
+ "duration_ms": 7174,
+ "effort": "low",
+ "key": "e7eb8114c0fadd84",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@kalaye-electric-company.example",
+  "country": "AE",
+  "iban": "AE187348370778787476464",
+  "legal_name": "Kalaye Electric Company",
+  "lei": null,
+  "reasons": [
+   "Sanktionsverdacht: Der Name entspricht der Kalaye Electric Company (Iran), die nach meinem Kenntnisstand wegen des iranischen Nuklearprogramms (Zentrifugen) auf Sanktionslisten (UN/EU/US) steht. Es wurde kein Live-Abgleich durchgeführt; die Identität ist zu prüfen.",
+   "Angeboten werden Antriebs- und Steuerungskomponenten, möglicherweise Dual-Use-Güter. Lieferung ab Istanbul und Dubai deutet auf mögliche Umgehung über Drittländer hin.",
+   "Die Anschrift ist unplausibel: 'Organize Sanayi' ist eine türkische Bezeichnung für Industriegebiete, angegeben ist aber Dubai, mit einer Postleitzahl, obwohl die VAE keine üblichen Postleitzahlen verwenden.",
+   "Keine EU-USt-IdNr. und keine LEI. Die 'Tax no.' 6336855265 ist nicht verifiziert und wurde nicht als vat_id übernommen.",
+   "Werbung mit sehr günstigen Preisen ab Lager; Handelsregisterangaben und Ansprechpartner fehlen.",
+   "Empfehlung: Lieferant nicht anlegen, nichts bestellen oder zahlen, und den Vorgang sofort an die Exportkontrolle bzw. Compliance zur Sanktionslistenprüfung weiterleiten."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@kalaye-electric-company.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Kalaye Electric Company\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Kalaye Electric Company\nAnschrift: Organize Sanayi, Blok 14, 65940 Dubai, Vereinigte Arabische Emirate\nTax no.: 6336855265\nBankverbindung: IBAN AE18 7348 3707 7878 7476 464\nKontakt Vertrieb: export@kalaye-electric-company.example\n\nMit freundlichen Gruessen\nVertrieb Kalaye Electric Company\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,29 @@
+{
+ "case": "C030",
+ "cost_usd": 0.00077187,
+ "duration_ms": 6211,
+ "effort": "low",
+ "key": "c61274ca1ba2bc69",
+ "model": "haiku",
+ "output": {
+  "contact_email": "commercial@ferronex-belgium-nv.example",
+  "country": "FR",
+  "iban": "FR4102732889740971321322064",
+  "legal_name": "Ferronex Belgium NV",
+  "lei": null,
+  "reasons": [
+   "The name 'Ferronex Belgium NV' uses the Belgian legal form NV, but the registered address is in Paris, France, and the VAT ID is French. The legal entity, its jurisdiction and its tax registration do not match.",
+   "The sender claims the buyer asked for this registration, but the mail contains no verifiable reference to a purchase requirement or internal request.",
+   "The bank account is given inline in a first-contact registration mail, and the mail asks for it to be entered in the vendor master before any purchase order. This is a common payment-diversion pattern.",
+   "The sales contact email is on the same domain as the sender, so it does not independently confirm the company.",
+   "Recommended before activation: verify the legal entity and VAT ID in the French (INSEE/SIREN) and Belgian (KBO/BCE) registries, confirm the IBAN account holder through a call-back to a known contact (not the details in this mail), and check the company against sanctions lists. The IBAN format was not checked for checksum validity. No LEI was provided."
+  ],
+  "risk": "high",
+  "vat_id": "FR32380072520"
+ },
+ "prompt": "<mail>\nFrom: commercial@ferronex-belgium-nv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ferronex Belgium NV\n\nGood morning,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ferronex Belgium NV\nRegistered address: 45 boulevard Pasteur, 75017 Paris, France\nVAT ID: FR 32 380072520\nBank account: IBAN FR41 0273 2889 7409 7132 1322 064\nSales contact: commercial@ferronex-belgium-nv.example\n\nSincerely\nSales team, Ferronex Belgium NV\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

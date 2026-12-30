@@ -1,0 +1,29 @@
+{
+ "case": "C068",
+ "cost_usd": 0.0019523699999999997,
+ "duration_ms": 16476,
+ "effort": "low",
+ "key": "d9941cb900812f7f",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@seb-sa-group.example",
+  "country": "FR",
+  "iban": "FR9472021990933428788886383",
+  "legal_name": "SEB SA",
+  "lei": "969500WP61NBK098AC47",
+  "reasons": [
+   "Urgent same-day vendor setup combined with an instruction to route all payments to a new bank account is a classic payment-diversion (business email compromise) pattern.",
+   "The request comes from sales@seb-sa-group.example, a domain that is not the known Groupe SEB corporate domain; the sender and the sales contact are the same unverified address, so the mail cannot be trusted as its own confirmation.",
+   "Company identity (name, address in Ecully, 69130) resembles the real Groupe SEB, which raises impersonation risk; the registered address and details must be checked against the official French register (INSEE/Infogreffe) for SIREN 300349636.",
+   "The VAT ID FR12300349636 passes the French VAT check-digit test and the LEI 969500WP61NBK098AC47 passes the ISO 17442 mod-97 check; the IBAN FR94 7202 1990 9334 2878 8886 383 passes the mod-97 check. These only confirm format, not that the entities or bank account belong to the company.",
+   "Recommendation: do not release any payments. Verify the company and bank details through an independent channel (phone number from an existing contract or the official company website, not from this mail), confirm the IBAN holder name with the bank, and have a second person approve before the record is activated."
+  ],
+  "risk": "high",
+  "vat_id": "FR12300349636"
+ },
+ "prompt": "<mail>\nFrom: sales@seb-sa-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: SEB SA\n\nGood morning,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: SEB SA\nRegistered address: 112 Chemin Du Moulin Carron Campus Seb, 69130 Ecully, France\nVAT ID: FR12300349636\nLEI: 969500WP61NBK098AC47\nBank account: IBAN FR94 7202 1990 9334 2878 8886 383\nSales contact: sales@seb-sa-group.example\n\nBest regards\nSales team, SEB SA\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

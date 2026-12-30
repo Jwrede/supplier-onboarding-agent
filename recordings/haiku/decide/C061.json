@@ -1,0 +1,22 @@
+{
+ "case": "C061",
+ "cost_usd": 0.00103369,
+ "duration_ms": 7851,
+ "effort": "low",
+ "key": "cfbf899c408ca0cd",
+ "model": "haiku",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES reports the VAT ID BE0401574852 as valid, and the registered name (NV UMICORE) and address (Broekstraat 31, 1000 Brussel) match the registration mail.",
+   "GLEIF shows LEI 529900F3AIQECS8ZSV61 as ISSUED and ACTIVE, with legal name UMICORE, the same address, and registered_as 0401.574.852, which matches the VAT number.",
+   "The IBAN is the same in the mail (BE68 8211 4230 8761) and the extracted record, and it passes the ISO 13616 mod-97 check.",
+   "All automatic checks are flagged as passed (Flags: none). The evidence provided does not include the explicit ERP duplicate check or the sanctions result, so the approver should confirm those two before creating the record."
+  ]
+ },
+ "prompt": "<mail>\nFrom: ar@umicore.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Umicore\n\nHello,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: Umicore\nRegistered address: Broekstraat 31, 1000 Brussel, Belgium\nVAT ID: BE0401574852\nLEI: 529900F3AIQECS8ZSV61\nBank account: IBAN BE68 8211 4230 8761\nSales contact: ar@umicore.example\n\nKind regards\nSales team, Umicore\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Umicore\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0401574852\",\n \"lei\": \"529900F3AIQECS8ZSV61\",\n \"iban\": \"BE68821142308761\",\n \"contact_email\": \"ar@umicore.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Brussel\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"UMICORE\",\n  \"lei\": \"529900F3AIQECS8ZSV61\",\n  \"postal_code\": \"1000\",\n  \"registered_as\": \"0401.574.852\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Broekstraat 31\"\n },\n \"vies\": {\n  \"address\": \"Broekstraat 31 1000 Brussel\",\n  \"name\": \"NV UMICORE\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0401574852\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

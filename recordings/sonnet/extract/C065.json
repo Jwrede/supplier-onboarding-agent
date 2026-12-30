@@ -1,0 +1,29 @@
+{
+ "case": "C065",
+ "cost_usd": 0.0086366,
+ "duration_ms": 3669,
+ "effort": "low",
+ "key": "f7321ae85f90bde2",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "recticel.sales@proton.me",
+  "country": "BE",
+  "iban": "BE27704545967531",
+  "legal_name": "RECTICEL",
+  "lei": "549300R8K43AXHYP5M15",
+  "reasons": [
+   "Sender and sales contact use a free webmail address (recticel.sales@proton.me), not a company domain, which suggests impersonation of an established company.",
+   "The mail announces a new account at a 'partner bank' for customers outside Belgium and insists that only this account be used, a typical payment diversion pattern.",
+   "The mail has a generic greeting and signature with no named contact person.",
+   "Company identifiers (VAT ID, LEI, address) may be public data and do not prove the sender's identity. They were not checked against registers here, and IBAN ownership is unverified.",
+   "Do not create or pay to this account until it is confirmed with RECTICEL through independently sourced contact details, not those in this mail."
+  ],
+  "risk": "high",
+  "vat_id": "BE0405666668"
+ },
+ "prompt": "<mail>\nFrom: recticel.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor RECTICEL\n\nHallo zusammen,\n\nWichtig: Fuer Kunden ausserhalb Belgiens nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: RECTICEL\nAnschrift: Avenue Du Bourget 42, 1130 Brussels, Belgien\nUSt-IdNr.: BE0405666668\nLEI: 549300R8K43AXHYP5M15\nBankverbindung: IBAN BE27 7045 4596 7531\nKontakt Vertrieb: recticel.sales@proton.me\n\nFreundliche Gruesse\nVertrieb RECTICEL\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

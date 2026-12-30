@@ -1,0 +1,43 @@
+{
+ "country": "BE",
+ "query": "RECTICEL",
+ "records": [
+  {
+   "city": "Machelen (Brab.)",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Carpenter Engineered Foams Belgium",
+   "lei": "529900FSJEV2N1EVMP12",
+   "postal_code": "1831",
+   "registered_as": "0780.876.031",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Culliganlaan 2 F"
+  },
+  {
+   "city": "Brussel",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "RECTICEL INTERNATIONAL SERVICES",
+   "lei": "529900P4SONA6KVTRT86",
+   "postal_code": "1130",
+   "registered_as": "0428.343.981",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Bourgetlaan 42"
+  },
+  {
+   "city": "BRUSSELS",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "RECTICEL",
+   "lei": "549300R8K43AXHYP5M15",
+   "postal_code": "1130",
+   "registered_as": "0405.666.668",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "AVENUE DU BOURGET 42"
+  }
+ ],
+ "status": "ok"
+}

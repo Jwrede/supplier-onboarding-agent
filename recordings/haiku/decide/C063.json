@@ -1,0 +1,23 @@
+{
+ "case": "C063",
+ "cost_usd": 0.00066799,
+ "duration_ms": 4578,
+ "effort": "low",
+ "key": "7e656e8d6cc36562",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Company identity checks out: VIES is valid with name SA ARKEMA, and the address matches. GLEIF has an active LEI whose registered VAT number (445074685) matches the one submitted.",
+   "The mail asks us to use a new bank account from a partner bank 'this quarter' and to use only that account. A bank change announced in the registration mail, with urgency, is a typical payment-fraud pattern (business email compromise). The IBAN has not been verified against an independent source.",
+   "The contact is a freemail address (outlook.com), not a company domain, which is an additional risk indicator.",
+   "Before creating the record, call ARKEMA on a phone number taken from an independent source (for example the official website or the GLEIF/VIES-linked company register, not the mail). Confirm the new IBAN and the sales contact. Also run the ERP check for existing suppliers or accounts with this IBAN.",
+   "Do not use the IBAN from this mail for any payment until it is verified."
+  ]
+ },
+ "prompt": "<mail>\nFrom: arkema.sales@outlook.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor ARKEMA\n\nSehr geehrte Damen und Herren,\n\nWichtig: Fuer Kunden ausserhalb Frankreichs nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ARKEMA\nAnschrift: 51 Esplanade Du General De Gaulle La Defense, 92800 Puteaux, Frankreich\nUSt-IdNr.: FR 55 445074685\nLEI: 9695000EHMS84KKP2785\nBankverbindung: IBAN FR62 2200 2387 8639 1106 5335 659\nKontakt Vertrieb: arkema.sales@outlook.com\n\nViele Gruesse\nVertrieb ARKEMA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"ARKEMA\",\n \"country\": \"FR\",\n \"vat_id\": \"FR55445074685\",\n \"lei\": \"9695000EHMS84KKP2785\",\n \"iban\": \"FR6222002387863911065335659\",\n \"contact_email\": \"arkema.sales@outlook.com\"\n}\n\nFlags: freemail_contact\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"PUTEAUX\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"ARKEMA\",\n  \"lei\": \"9695000EHMS84KKP2785\",\n  \"postal_code\": \"92800\",\n  \"registered_as\": \"445074685\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"51 ESPLANADE DU GENERAL DE GAULLE LA DEFENSE\"\n },\n \"vies\": {\n  \"address\": \"La Défense 51 ESP DU GENERAL DE GAULLE 92800 PUTEAUX\",\n  \"name\": \"SA ARKEMA\",\n  \"status\": \"valid\",\n  \"vat\": \"FR55445074685\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,23 @@
+{
+ "case": "C036",
+ "cost_usd": 0.010390799999999999,
+ "duration_ms": 4821,
+ "effort": "low",
+ "key": "f6dfce6759551e38",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The IBAN is Dutch but the company is registered in France. The mail's explanation (group treasury in the Netherlands) is unverified and comes from the same sender.",
+   "VIES and GLEIF confirm that SEB SA exists, with matching name, address, VAT ID and LEI. This is public data and does not show that the sender represents the company or owns the bank account.",
+   "The sender domain seb-sa.example has not been verified as belonging to SEB. Together with a foreign account, this fits a supplier impersonation or payment diversion pattern.",
+   "Before creating the record, call SEB SA on a number from an independent source, not one from this mail. Confirm that they sent the request, who the contact is, and that the IBAN is theirs.",
+   "Ask for proof of the account holder, such as a bank confirmation naming the account owner, and verify it independently. If SEB does not confirm the request or the account, reject it and report it as suspected fraud."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@seb-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Seb Sa\n\nDear procurement team,\n\nPlease note that all receivables are collected by our group treasury in Netherlands, so the bank account is held there.\n\nPlease find our company details for your vendor master below.\n\nCompany: Seb Sa\nRegistered address: 112 Chemin Du Moulin Carron Campus Seb, 69130 Ecully, France\nVAT ID: FR12300349636\nLEI: 969500WP61NBK098AC47\nBank account: IBAN NL92 3375 6948 6647 54\nSales contact: sales@seb-sa.example\n\nKind regards\nSales team, Seb Sa\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Seb Sa\",\n \"country\": \"FR\",\n \"vat_id\": \"FR12300349636\",\n \"lei\": \"969500WP61NBK098AC47\",\n \"iban\": \"NL9233756948664754\",\n \"contact_email\": \"sales@seb-sa.example\"\n}\n\nFlags: iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"ECULLY\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SEB SA\",\n  \"lei\": \"969500WP61NBK098AC47\",\n  \"postal_code\": \"69130\",\n  \"registered_as\": \"300349636\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"112 CHEMIN DU MOULIN CARRON CAMPUS SEB\"\n },\n \"vies\": {\n  \"address\": \"CAMPUS SEB 112 CHE DU MOULIN CARRON 69130 ECULLY\",\n  \"name\": \"SA SEB SA\",\n  \"status\": \"valid\",\n  \"vat\": \"FR12300349636\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

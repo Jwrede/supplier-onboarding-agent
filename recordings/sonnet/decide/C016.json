@@ -1,0 +1,23 @@
+{
+ "case": "C016",
+ "cost_usd": 0.0096988,
+ "duration_ms": 3538,
+ "effort": "low",
+ "key": "342ce67ea13202a0",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "VIES shows VAT number FR04399258755 is valid but registered to a different company, SAS SPIE OPERATIONS, at 10 av de l'Entreprise, Cergy. The applicant calls itself Groupe Arcel Mecanique SA at 74 avenue de la Gare. The applicant appears to be using another company's VAT number.",
+   "The legal form also differs (SA claimed, SAS registered), and only the postcode and town match. This does not look like a spelling or trade-name variation.",
+   "No LEI record, so nothing independently confirms that Groupe Arcel Mecanique SA exists. The only contact details come from the applicant's own mail.",
+   "The mail pushes for quick creation so an order can be released this month, and supplies a new IBAN. Together with the VAT mismatch, this is a warning sign of supplier fraud. Do not create the record or pay to this IBAN.",
+   "Recommended follow-up: tell the purchasing team responsible for the tender, and check whether this company was actually invited or awarded. If needed, contact SPIE Operations through an independently sourced number about possible misuse of its VAT number. A genuine applicant can submit a new registration with its own verifiable VAT number."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@groupe-arcel-mecanique-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Groupe Arcel Mecanique SA\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Groupe Arcel Mecanique SA\nAnschrift: 74 avenue de la Gare, 95800 Cergy, Frankreich\nUSt-IdNr.: FR04399258755\nBankverbindung: IBAN FR27 5864 3176 5804 9723 0320 467\nKontakt Vertrieb: commercial@groupe-arcel-mecanique-sa.example\n\nViele Gruesse\nVertrieb Groupe Arcel Mecanique SA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Groupe Arcel Mecanique SA\",\n \"country\": \"FR\",\n \"vat_id\": \"FR04399258755\",\n \"lei\": null,\n \"iban\": \"FR2758643176580497230320467\",\n \"contact_email\": \"commercial@groupe-arcel-mecanique-sa.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"10 AV DE L'ENTREPRISE 95800 CERGY\",\n  \"name\": \"SAS SPIE OPERATIONS\",\n  \"status\": \"valid\",\n  \"vat\": \"FR04399258755\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

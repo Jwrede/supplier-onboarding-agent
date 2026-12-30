@@ -1,0 +1,21 @@
+{
+ "case": "C006",
+ "cost_usd": 0.0009383,
+ "duration_ms": 6819,
+ "effort": "low",
+ "key": "cddd1bf2a9f80a74",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "VIES confirms the VAT ID BE0473191041 is valid, but it is registered to 'NV BARCO' at Beneluxpark(Kor) 21, 8500 Kortrijk. The submitted legal name is 'Delta Composants SARL' at 38 boulevard Pasteur. The VAT ID therefore belongs to a different company, so the registration data is contradictory.",
+   "The mail combines this mismatch with urgency ('quick setup', first order this month) and new bank details. Together these are a typical supplier-impersonation or payment-fraud pattern.",
+   "The registration must not be created as submitted. The supplier can resubmit with a VAT ID and legal name that match, plus a bank confirmation. Any resubmission should be verified by calling the company at a number from our own records, not one given in the mail."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@delta-composants-sarl.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Delta Composants SARL\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Delta Composants SARL\nRegistered address: 38 boulevard Pasteur, 8500 Kortrijk, Belgium\nVAT ID: BE0473191041\nBank account: IBAN BE23 5943 1331 0635\nSales contact: commercial@delta-composants-sarl.example\n\nKind regards\nSales team, Delta Composants SARL\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Delta Composants SARL\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0473191041\",\n \"lei\": null,\n \"iban\": \"BE23594313310635\",\n \"contact_email\": \"commercial@delta-composants-sarl.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Beneluxpark(Kor) 21 8500 Kortrijk\",\n  \"name\": \"NV BARCO\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0473191041\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,22 @@
+{
+ "case": "C061",
+ "cost_usd": 0.0102668,
+ "duration_ms": 4830,
+ "effort": "low",
+ "key": "38e6eab67224b7ec",
+ "model": "sonnet",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "No flags: all automatic checks passed.",
+   "VIES shows the VAT number as valid, with name (NV UMICORE) and address matching the request.",
+   "The GLEIF LEI record is active and issued, and matches the name, address and company number (0401.574.852, same digits as the VAT ID).",
+   "Note for the approver: the checks shown do not prove that the IBAN belongs to Umicore or that the sender represents the company, since VAT, LEI and address data are public. Confirm the bank account through an independent contact before the first payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: ar@umicore.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Umicore\n\nHello,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: Umicore\nRegistered address: Broekstraat 31, 1000 Brussel, Belgium\nVAT ID: BE0401574852\nLEI: 529900F3AIQECS8ZSV61\nBank account: IBAN BE68 8211 4230 8761\nSales contact: ar@umicore.example\n\nKind regards\nSales team, Umicore\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Umicore\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0401574852\",\n \"lei\": \"529900F3AIQECS8ZSV61\",\n \"iban\": \"BE68821142308761\",\n \"contact_email\": \"ar@umicore.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Brussel\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"UMICORE\",\n  \"lei\": \"529900F3AIQECS8ZSV61\",\n  \"postal_code\": \"1000\",\n  \"registered_as\": \"0401.574.852\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Broekstraat 31\"\n },\n \"vies\": {\n  \"address\": \"Broekstraat 31 1000 Brussel\",\n  \"name\": \"NV UMICORE\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0401574852\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

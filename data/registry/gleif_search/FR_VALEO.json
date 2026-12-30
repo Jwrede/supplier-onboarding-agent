@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "VALEO",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VALEO MANAGEMENT SERVICES GIE",
+   "lei": "549300NKNV9EUU6P9F81",
+   "postal_code": "75017",
+   "registered_as": "380 361 675",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "43 RUE BAYEN"
+  },
+  {
+   "city": "CRÉTEIL",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "VALEO COMFORT AND DRIVING ASSISTANCE SAS",
+   "lei": "549300Q1UL7BX7VTZ385",
+   "postal_code": "94046",
+   "registered_as": "438 809 667",
+   "registered_at": "RA000192",
+   "registration_status": "RETIRED",
+   "street": "76, RUE AUGUSTE PERRET ZI EUROPARC CEDEX"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "MUTUELLE VALEO",
+   "lei": "969500S1ANVFJ3WU0S22",
+   "postal_code": "75017",
+   "registered_as": "784718397",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "4 RUE GEORGES PICQUART"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VALEO BAYEN SAS",
+   "lei": "549300U28M3DEHW6K494",
+   "postal_code": "75017",
+   "registered_as": "380 072 520",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "43 RUE BAYEN"
+  },
+  {
+   "city": "CRETEIL",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VALEO SECURITE HABITACLE (2)",
+   "lei": "5493008Z5H0PU8DT4M80",
+   "postal_code": "94000",
+   "registered_as": null,
+   "registered_at": "RA999999",
+   "registration_status": "LAPSED",
+   "street": "76 RUE AUGUSTE PERRET -ZI EUROPARC"
+  }
+ ],
+ "status": "ok"
+}

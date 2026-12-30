@@ -1,0 +1,30 @@
+{
+ "case": "C039",
+ "cost_usd": 0.0164346,
+ "duration_ms": 8333,
+ "effort": "low",
+ "key": "5b11e69ca5485b16",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "vertrieb@sopra-steria-group.example",
+  "country": "FR",
+  "iban": "FR3859454190373405474900176",
+  "legal_name": "Sopra Steria Group",
+  "lei": "96950020QIOHAAK9V551",
+  "reasons": [
+   "Verdacht auf Identitätsmissbrauch: Sopra Steria ist als großer IT-Dienstleister bekannt, ein Angebot von Maschinenersatzteilen passt nicht zum Geschäftsfeld.",
+   "Die Absenderdomain sopra-steria-group.example weicht von der nach allgemeinem Kenntnisstand offiziellen Domain soprasteria.com ab (möglicher Lookalike).",
+   "Firmendaten wie USt-IdNr. und LEI sind öffentlich abrufbar und belegen nicht die Identität des Absenders. Sie wurden hier nicht in VIES oder GLEIF geprüft.",
+   "Die IBAN besteht die Mod-97-Prüfung, der Kontoinhaber ist aber nicht verifiziert (Risiko der Zahlungsumleitung).",
+   "Der Verweis auf eine Aufforderung durch 'Ihren Einkauf' nennt weder Ansprechpartner noch Anfragenummer.",
+   "Empfehlung: Stammsatz nicht freigeben bzw. für Zahlungen sperren, Anfrage intern beim Einkauf bestätigen und Sopra Steria über unabhängig ermittelte Kontaktdaten zurückrufen."
+  ],
+  "risk": "high",
+  "vat_id": "FR18326820065"
+ },
+ "prompt": "<mail>\nFrom: vertrieb@sopra-steria-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Sopra Steria Group\n\nSehr geehrte Damen und Herren,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Sopra Steria Group\nAnschrift: 3 Rue Du Pre Faucon Pae Des Glaisins, 74000 Annecy, Frankreich\nUSt-IdNr.: FR 18 326820065\nLEI: 96950020QIOHAAK9V551\nBankverbindung: IBAN FR38 5945 4190 3734 0547 4900 176\nKontakt Vertrieb: vertrieb@sopra-steria-group.example\n\nMit freundlichen Gruessen\nVertrieb Sopra Steria Group\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

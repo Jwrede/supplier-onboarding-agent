@@ -1,0 +1,31 @@
+{
+ "country": "BE",
+ "query": "BARCO",
+ "records": [
+  {
+   "city": "KORTRIJK",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "BARCO COORDINATION CENTER",
+   "lei": "549300QEX20JH2M13422",
+   "postal_code": "8500",
+   "registered_as": "0431.157.278",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "BENELUXPARK(KOR) 21"
+  },
+  {
+   "city": "KORTRIJK",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "BARCO",
+   "lei": "549300N17QCD827TII61",
+   "postal_code": "8500",
+   "registered_as": "0473.191.041",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "PRESIDENT KENNEDYPARK(KOR) 35"
+  }
+ ],
+ "status": "ok"
+}

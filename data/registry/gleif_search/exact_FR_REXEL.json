@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "REXEL",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL",
+   "lei": "969500N6AVPA51648T62",
+   "postal_code": "75017",
+   "registered_as": "479973513",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "13 BOULEVARD DU FORT DE VAUX"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL FRANCE",
+   "lei": "549300SUS0QAVN09CH04",
+   "postal_code": "75017",
+   "registered_as": "309 304 616",
+   "registered_at": "RA000192",
+   "registration_status": "LAPSED",
+   "street": "13 BOULEVARD DU FORT DE VAUX"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL DEVELOPPEMENT SAS",
+   "lei": "969500K5M4FPQLGIXC23",
+   "postal_code": "75017",
+   "registered_as": "480172840",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "13 BOULEVARD DU FORT DE VAUX"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL MODERE ET SOLIDAIRE",
+   "lei": "969500I87R0KPLXE7Y93",
+   "postal_code": "75009",
+   "registered_as": "2572",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL ACTIONNARIAT CLASSIQUE INTERNATIONAL",
+   "lei": "969500SJD1XL9NS28V30",
+   "postal_code": "75009",
+   "registered_as": "32071",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  }
+ ],
+ "status": "ok"
+}

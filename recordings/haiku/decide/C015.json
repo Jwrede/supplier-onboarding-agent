@@ -1,0 +1,22 @@
+{
+ "case": "C015",
+ "cost_usd": 0.00061459,
+ "duration_ms": 4804,
+ "effort": "low",
+ "key": "0ad967e21f4d3544",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports the VAT ID DE809812300 as invalid and returns no registered name or address, so the company's VAT registration is unconfirmed. A supplier with an invalid VAT ID cannot be set up on the basis of this mail.",
+   "The LEI is missing. This is a secondary flag for a German domestic supplier, but it adds to the open points.",
+   "The bank details arrived by email with a new supplier registration, which is a common payment-fraud pattern. The IBAN in the mail matches the extracted record (DE92 6056 3960 3758 2355 36), but no ERP duplicate check results were provided, so they are not verified.",
+   "Next step: confirm the company's VAT ID and bank account by calling the company at a number from an independent source (for example the company register or the company's official website), not the number or contact in this mail. Also check whether a typo in the VAT ID caused the invalid result. If the VAT ID is confirmed invalid or the company cannot be verified, reject the registration."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@steelcraft-automation-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Steelcraft Automation GmbH\n\nDear procurement team,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: Steelcraft Automation GmbH\nRegistered address: Am Industriepark 3, 44147 Dortmund, Germany\nVAT ID: DE809812300\nBank account: IBAN DE92 6056 3960 3758 2355 36\nSales contact: info@steelcraft-automation-gmbh.example\n\nKind regards\nSales team, Steelcraft Automation GmbH\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Steelcraft Automation GmbH\",\n \"country\": \"DE\",\n \"vat_id\": \"DE809812300\",\n \"lei\": null,\n \"iban\": \"DE92605639603758235536\",\n \"contact_email\": \"info@steelcraft-automation-gmbh.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"DE809812300\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

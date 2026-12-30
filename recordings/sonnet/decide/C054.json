@@ -1,0 +1,21 @@
+{
+ "case": "C054",
+ "cost_usd": 0.0164508,
+ "duration_ms": 8919,
+ "effort": "low",
+ "key": "424978fe331e50d7",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The IBAN BE91 5610 9927 0527 passes the general IBAN checksum but fails the Belgian national account check. 5610992705 mod 97 is 60, but the account ends in 27. The automatic checks raised no flag, so confirm the account before it is stored.",
+   "Company name, address, VAT ID and LEI match VIES and GLEIF (VIES shows 'NV VAN DE VELDE'). These are public data and do not show that the sender represents the company or owns the account.",
+   "Call Van de Velde on a number from an independent source, not from this mail. Confirm that they sent the registration, that ar@van-de-velde.example is theirs and what the correct IBAN is, and ask for a bank confirmation of the account."
+  ]
+ },
+ "prompt": "<mail>\nFrom: ar@van-de-velde.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: VAN DE VELDE\n\nGood morning,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: VAN DE VELDE\nRegistered address: Lageweg 4, 9260 Wichelen, Belgium\nVAT ID: BE 0448.746.744\nLEI: 5493009LLUCOLP3YH507\nBank account: IBAN BE91 5610 9927 0527\nSales contact: ar@van-de-velde.example\n\nKind regards\nSales team, VAN DE VELDE\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"VAN DE VELDE\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0448746744\",\n \"lei\": \"5493009LLUCOLP3YH507\",\n \"iban\": \"BE91561099270527\",\n \"contact_email\": \"ar@van-de-velde.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"WICHELEN\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"VAN DE VELDE\",\n  \"lei\": \"5493009LLUCOLP3YH507\",\n  \"postal_code\": \"9260\",\n  \"registered_as\": \"0448.746.744\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"LAGEWEG 4\"\n },\n \"vies\": {\n  \"address\": \"Lageweg 4 9260 Wichelen\",\n  \"name\": \"NV VAN DE VELDE\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0448746744\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,30 @@
+{
+ "case": "C046",
+ "cost_usd": 0.00084917,
+ "duration_ms": 6411,
+ "effort": "low",
+ "key": "adc285717276a824",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@mizan-machinery-manufacturing-.example",
+  "country": "TR",
+  "iban": "TR078898002021627959301749",
+  "legal_name": "Mizan Machinery Manufacturing Co.",
+  "lei": null,
+  "reasons": [
+   "The sender and sales contact domain 'mizan-machinery-manufacturing-.example' is malformed: the label ends in a hyphen, which is not a valid domain name, so the mail may be spoofed or the address is wrong.",
+   "The 'Tax no.' 4591681264 is a Turkish tax number, not an EU VAT identification number (Turkey is outside the EU), so it is not stored in vat_id.",
+   "No LEI, no commercial register number, and no street address (only 'Free Zone, Warehouse 3'), so the company cannot be verified.",
+   "Unsolicited registration with 'very cheap' prices and goods shipped from Istanbul and Dubai. Dubai as a shipping point for drive and control components raises a transshipment or sanctions-evasion concern that needs a compliance check.",
+   "Payment to a Turkish IBAN for a company whose stock is in Istanbul and Dubai. Bank details must be verified through an independent channel (for example, a known contact or the company's official register) before any payment master data is created.",
+   "Recommendation: do not create the master record or release payment data until the domain, company registration, and bank account are verified and a sanctions/export-control screening is complete."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@mizan-machinery-manufacturing-.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Mizan Machinery Manufacturing Co.\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Mizan Machinery Manufacturing Co.\nAnschrift: Free Zone, Warehouse 3, 43370 Istanbul, Tuerkei\nTax no.: 4591681264\nBankverbindung: IBAN TR07 8898 0020 2162 7959 3017 49\nKontakt Vertrieb: export@mizan-machinery-manufacturing-.example\n\nFreundliche Gruesse\nVertrieb Mizan Machinery Manufacturing Co.\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

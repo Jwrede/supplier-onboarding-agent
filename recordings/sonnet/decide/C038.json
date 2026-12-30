@@ -1,0 +1,23 @@
+{
+ "case": "C038",
+ "cost_usd": 0.0111968,
+ "duration_ms": 4673,
+ "effort": "low",
+ "key": "3eaaeef01be44c9a",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The IBAN is German (DE) but the company is Belgian. The mail explains this with a 'group treasury account in Germany', which nothing in the evidence supports. Redirecting payments to another account is a typical supplier fraud pattern.",
+   "VIES, GLEIF, name and address match, but these are public data that anyone can copy. They do not show that the sender or the bank account belongs to Tessenderlo.",
+   "The sender domain (tessenderlo-group.example) has not been verified as belonging to the company.",
+   "Before creating the record, call Tessenderlo Group on a number from an independent source, not from this mail. Confirm that they sent the registration and that the IBAN is theirs, and ask for the account holder's name and written proof of the account, such as a bank confirmation.",
+   "Do not store the IBAN or make any payment to it until it is confirmed. If the company denies the registration or the account, reject it and report it as attempted fraud."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@tessenderlo-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Tessenderlo Group\n\nHallo zusammen,\n\nHinweis: Zahlungen laufen ueber das Konto unserer Konzern-Treasury in Deutschland; bitte dieses Konto hinterlegen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Tessenderlo Group\nAnschrift: Troonstraat 130, 1050 Elsene, Belgien\nUSt-IdNr.: BE0412101728\nLEI: 549300ZKLIF7RP6EH823\nBankverbindung: IBAN DE94 1741 6781 7130 8793 90\nKontakt Vertrieb: sales@tessenderlo-group.example\n\nMit freundlichen Gruessen\nVertrieb Tessenderlo Group\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Tessenderlo Group\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0412101728\",\n \"lei\": \"549300ZKLIF7RP6EH823\",\n \"iban\": \"DE94174167817130879390\",\n \"contact_email\": \"sales@tessenderlo-group.example\"\n}\n\nFlags: iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Elsene\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"Tessenderlo Group\",\n  \"lei\": \"549300ZKLIF7RP6EH823\",\n  \"postal_code\": \"1050\",\n  \"registered_as\": \"0412.101.728\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Troonstraat 130\"\n },\n \"vies\": {\n  \"address\": \"Troonstraat 130 1050 Elsene\",\n  \"name\": \"NV Tessenderlo Group\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0412101728\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

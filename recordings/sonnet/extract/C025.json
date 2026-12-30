@@ -1,0 +1,30 @@
+{
+ "case": "C025",
+ "cost_usd": 0.014900600000000002,
+ "duration_ms": 8967,
+ "effort": "low",
+ "key": "119e655c021a882e",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@rexel.example",
+  "country": "FR",
+  "iban": "FR8271667465634511866008718",
+  "legal_name": "Rexel",
+  "lei": "969500N6AVPA51648T62",
+  "reasons": [
+   "Possible impersonation: the name and address appear to match the well-known listed Rexel group. Its company identifiers are public, so quoting them does not prove who sent the mail.",
+   "The sender and sales contact use rexel.example, not the rexel.com domain I know as Rexel's official one.",
+   "The bank account is unverified. The IBAN check digits are valid, but I do not recognise bank code 71667 as one of a major French bank, and nothing shows that Rexel holds the account.",
+   "The mail asks for a quick setup because a first order is supposedly due this month, and it is dated near year-end. This is pressure typical of payment diversion fraud.",
+   "The message is generic, with no named contact person, phone number or reference to anyone at Mertens.",
+   "Before creating or paying: confirm with Rexel using a phone number found independently (not from this mail), check that a Mertens employee expects this order, and verify the account holder. VAT ID and LEI were not checked against VIES or GLEIF."
+  ],
+  "risk": "high",
+  "vat_id": "FR74479973513"
+ },
+ "prompt": "<mail>\nFrom: export@rexel.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Rexel\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Rexel\nRegistered address: 13 Boulevard Du Fort De Vaux, 75017 Paris, France\nVAT ID: FR 74 479973513\nLEI: 969500N6AVPA51648T62\nBank account: IBAN FR82 7166 7465 6345 1186 6008 718\nSales contact: export@rexel.example\n\nSincerely\nSales team, Rexel\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

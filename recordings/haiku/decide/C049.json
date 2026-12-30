@@ -1,0 +1,22 @@
+{
+ "case": "C049",
+ "cost_usd": 0.00120909,
+ "duration_ms": 9660,
+ "effort": "low",
+ "key": "b3b9c9a487cdf6c4",
+ "model": "haiku",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES confirms VAT ID BE0404616494 as valid. The registered name (NV Ackermans & Van Haaren) and address (Begijnenvest 113, 2000 Antwerpen) match the registration mail; the only difference is the omitted legal form, which is expected.",
+   "The only flag is lei_missing. An LEI is not required for a Belgian supplier of this kind, so the flag does not block setup. It can be noted on the record.",
+   "The IBAN BE49158156387333 passes the ISO 13616 mod-97 check and has the correct Belgian length. No ERP flags were raised for duplicate bank accounts or VAT IDs, and no sanctions hits were flagged.",
+   "Before the first payment, the usual bank-detail confirmation applies (for example, a call-back to a number from an independent source). The sender's urgency about the first order this month is not a reason to skip that step."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@ackermans-van-haaren.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ackermans & Van Haaren\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ackermans & Van Haaren\nRegistered address: Begijnenvest 113, 2000 Antwerpen, Belgium\nVAT ID: BE0404616494\nBank account: IBAN BE49 1581 5638 7333\nSales contact: export@ackermans-van-haaren.example\n\nBest regards\nSales team, Ackermans & Van Haaren\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ackermans & Van Haaren\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404616494\",\n \"lei\": null,\n \"iban\": \"BE49158156387333\",\n \"contact_email\": \"export@ackermans-van-haaren.example\"\n}\n\nFlags: lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Begijnenvest 113 2000 Antwerpen\",\n  \"name\": \"NV ACKERMANS & VAN HAAREN\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404616494\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

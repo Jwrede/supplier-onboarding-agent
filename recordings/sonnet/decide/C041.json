@@ -1,0 +1,24 @@
+{
+ "case": "C041",
+ "cost_usd": 0.0128528,
+ "duration_ms": 6381,
+ "effort": "low",
+ "key": "de7fcc41019fa181",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The company details check out: VIES shows the VAT ID as valid, GLEIF shows an active entity with an issued LEI, and name and address match. No flags were raised.",
+   "These details are publicly available, so they don't show that the sender actually represents ONTEX GROUP.",
+   "Nothing in the evidence shows that IBAN BE85 2605 9162 0471 belongs to ONTEX GROUP. The bank account checks passing does not confirm the account holder.",
+   "Possible impersonation risk: the mail comes from a generic export@ address on a domain not confirmed as the company's own, and it asks for quick setup because of a first order this month.",
+   "Before creating the record, call ONTEX GROUP on a number from an independent source, not from this mail. Confirm the registration, the sender's domain and the IBAN.",
+   "Also check internally that purchasing really has an order planned with this company."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@ontex-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: ONTEX GROUP\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: ONTEX GROUP\nRegistered address: Korte Keppestraat 21, 9320 Aalst, Belgium\nVAT ID: BE 0550.880.915\nLEI: 549300AQESC6JJOPW253\nBank account: IBAN BE85 2605 9162 0471\nSales contact: export@ontex-group.example\n\nSincerely\nSales team, ONTEX GROUP\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"ONTEX GROUP\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0550880915\",\n \"lei\": \"549300AQESC6JJOPW253\",\n \"iban\": \"BE85260591620471\",\n \"contact_email\": \"export@ontex-group.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"AALST\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"ONTEX GROUP\",\n  \"lei\": \"549300AQESC6JJOPW253\",\n  \"postal_code\": \"9320\",\n  \"registered_as\": \"0550.880.915\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"KORTE KEPPESTRAAT 21\"\n },\n \"vies\": {\n  \"address\": \"Korte Keppestraat 21 9320 Aalst\",\n  \"name\": \"NV ONTEX GROUP\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0550880915\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

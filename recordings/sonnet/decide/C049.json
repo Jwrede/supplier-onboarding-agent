@@ -1,0 +1,22 @@
+{
+ "case": "C049",
+ "cost_usd": 0.0124068,
+ "duration_ms": 6647,
+ "effort": "low",
+ "key": "6008efbba156be08",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms that BE0404616494 is valid, and the registered name and address match the mail. This shows the company exists, but not that the sender represents it or owns the bank account, since these details are usually public.",
+   "No LEI was found. From general knowledge, not from the checks, Ackermans & van Haaren is a large listed Belgian holding company that would be expected to have an LEI and would not typically register as a goods supplier. This points to possible impersonation and should be verified.",
+   "Nothing in the evidence links the IBAN or the sender's email domain to the company. The mail also asks for a quick setup because of a first order this month.",
+   "Before creating the supplier: call the company on a number from an independent source, not from this mail. Confirm that it sent the registration, that the email domain is its own and that the IBAN belongs to it. Also check with our requester that an order is really planned."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@ackermans-van-haaren.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ackermans & Van Haaren\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ackermans & Van Haaren\nRegistered address: Begijnenvest 113, 2000 Antwerpen, Belgium\nVAT ID: BE0404616494\nBank account: IBAN BE49 1581 5638 7333\nSales contact: export@ackermans-van-haaren.example\n\nBest regards\nSales team, Ackermans & Van Haaren\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ackermans & Van Haaren\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404616494\",\n \"lei\": null,\n \"iban\": \"BE49158156387333\",\n \"contact_email\": \"export@ackermans-van-haaren.example\"\n}\n\nFlags: lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Begijnenvest 113 2000 Antwerpen\",\n  \"name\": \"NV ACKERMANS & VAN HAAREN\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404616494\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

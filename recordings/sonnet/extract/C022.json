@@ -1,0 +1,29 @@
+{
+ "case": "C022",
+ "cost_usd": 0.016018599999999997,
+ "duration_ms": 8064,
+ "effort": "low",
+ "key": "6fc1de67b59fac4d",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "info@kessler-roth-antriebe-gmbh.example",
+  "country": "DE",
+  "iban": "DE48918223474344417687",
+  "legal_name": "Kessler & Roth Antriebe GmbH",
+  "lei": null,
+  "reasons": [
+   "VAT ID DE194309990 appears to fail the German check-digit calculation (expected last digit 7, given 0).",
+   "The IBAN checksum is valid, but its bank code 91822347 starts with 9, which to my knowledge is not used for German bank codes. Check it against the Bundesbank bank code list.",
+   "The sender domain is the full company name plus '-gmbh', a pattern that can indicate a lookalike domain. The company's real domain has not been established.",
+   "The mail says a buyer requested the registration but names no buyer or reference.",
+   "No VIES, commercial register or bank account check was performed. Before creating or paying this supplier, confirm the request with the buyer and verify the company and account through independently sourced contacts."
+  ],
+  "risk": "high",
+  "vat_id": "DE194309990"
+ },
+ "prompt": "<mail>\nFrom: info@kessler-roth-antriebe-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Kessler & Roth Antriebe GmbH\n\nGood morning,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Kessler & Roth Antriebe GmbH\nRegistered address: Gewerbering 7, 74076 Heilbronn, Germany\nVAT ID: DE194309990\nBank account: IBAN DE48 9182 2347 4344 4176 87\nSales contact: info@kessler-roth-antriebe-gmbh.example\n\nBest regards\nSales team, Kessler & Roth Antriebe GmbH\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

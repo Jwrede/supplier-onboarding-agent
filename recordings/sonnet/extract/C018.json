@@ -1,0 +1,29 @@
+{
+ "case": "C018",
+ "cost_usd": 0.0145486,
+ "duration_ms": 7559,
+ "effort": "low",
+ "key": "d10e5d6a2f280a56",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "info@ateliers-moreau-hydraulique-sa.example",
+  "country": "FR",
+  "iban": "FR3246987266751825752215764",
+  "legal_name": "Ateliers Moreau Hydraulique SARL",
+  "lei": null,
+  "reasons": [
+   "USt-IdNr. FR56223713176 fails the French check-digit calculation (for SIREN 223713176 the key would be 32, not 56).",
+   "Sender domain ends in '-sa' although the company is an SARL, which may indicate a lookalike domain.",
+   "The mail cites an unnamed phone call with purchasing, which cannot be checked from the mail; confirm who took the call.",
+   "The IBAN passes the mod-97 checksum, but the account holder is not verified.",
+   "No registry, VIES or bank check was possible here. Before creating the record or paying, verify the company and bank details using independently sourced contact data."
+  ],
+  "risk": "high",
+  "vat_id": "FR56223713176"
+ },
+ "prompt": "<mail>\nFrom: info@ateliers-moreau-hydraulique-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Ateliers Moreau Hydraulique SARL\n\nHallo zusammen,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Ateliers Moreau Hydraulique SARL\nAnschrift: 3 avenue Jean Jaures, 59000 Lille, Frankreich\nUSt-IdNr.: FR56223713176\nBankverbindung: IBAN FR32 4698 7266 7518 2575 2215 764\nKontakt Vertrieb: info@ateliers-moreau-hydraulique-sa.example\n\nFreundliche Gruesse\nVertrieb Ateliers Moreau Hydraulique SARL\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

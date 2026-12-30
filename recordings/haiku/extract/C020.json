@@ -1,0 +1,30 @@
+{
+ "case": "C020",
+ "cost_usd": 0.0007724699999999999,
+ "duration_ms": 6043,
+ "effort": "low",
+ "key": "78d0ae5e6ef5ff0a",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@exail-technologies-europe.example",
+  "country": "FR",
+  "iban": "FR5771901340772906374595790",
+  "legal_name": "Exail Technologies Trading",
+  "lei": "549300EWC06TYV07XE53",
+  "reasons": [
+   "Registration combined with a new bank account (IBAN) for a supplier that is not yet in our master data: a classic payment diversion pattern.",
+   "Sender and contact domain exail-technologies-europe.example does not match a verifiable Exail corporate domain; the registration relies only on the mail's own claims.",
+   "The name 'Exail Technologies Trading' has no legal form (e.g. SAS, SARL) and does not clearly match the registered entity, so the legal entity cannot be confirmed from the mail alone.",
+   "Justification 'Neuorganisation des Vertriebs' with a changed bank account is a common pretext in invoice fraud and impersonation of an established supplier.",
+   "VAT ID and LEI are given but not verified here (no VIES or GLEIF lookup performed); the IBAN format is plausible but its ownership is not confirmed.",
+   "Before creating the record: verify VAT ID via VIES, LEI via GLEIF, and confirm the bank account by callback to a contact number from an independently sourced register or the existing Exail relationship, not the details in this mail. Do not create the account with the new bank details until verified."
+  ],
+  "risk": "high",
+  "vat_id": "FR42348541186"
+ },
+ "prompt": "<mail>\nFrom: sales@exail-technologies-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Exail Technologies Trading\n\nSehr geehrte Damen und Herren,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Exail Technologies Trading\nAnschrift: 30 Rue De Gramont, 75002 Paris, Frankreich\nUSt-IdNr.: FR 42 348541186\nLEI: 549300EWC06TYV07XE53\nBankverbindung: IBAN FR57 7190 1340 7729 0637 4595 790\nKontakt Vertrieb: sales@exail-technologies-europe.example\n\nMit freundlichen Gruessen\nVertrieb Exail Technologies Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

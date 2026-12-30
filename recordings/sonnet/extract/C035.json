@@ -1,0 +1,29 @@
+{
+ "case": "C035",
+ "cost_usd": 0.017290600000000003,
+ "duration_ms": 10372,
+ "effort": "low",
+ "key": "b1dad304b65ec0aa",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "vertrieb@deceuninck.example",
+  "country": "BE",
+  "iban": "BE49001208597392",
+  "legal_name": "NV DECEUNINCK",
+  "lei": "549300R6YGQQ24P6WW72",
+  "reasons": [
+   "The IBAN passes the international mod-97 check but fails the Belgian national account check: 0012085973 mod 97 gives 64, but the account ends in 92. The account may be mistyped or fabricated.",
+   "The sender domain deceuninck.example has not been verified as belonging to the company. Possible impersonation.",
+   "The mail pushes for quick setup so an order can be placed this month, and refers to a tender and first order without a reference number. Check this with the responsible buyer.",
+   "The VAT number passes its checksum, but this does not show that the sender represents the company. VAT ID, LEI and account ownership were not checked against any register (VIES, GLEIF, bank).",
+   "Before creating or releasing the record: call back on a phone number obtained independently, get the bank details confirmed, and block payments until then."
+  ],
+  "risk": "high",
+  "vat_id": "BE0405548486"
+ },
+ "prompt": "<mail>\nFrom: vertrieb@deceuninck.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor NV DECEUNINCK\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: NV DECEUNINCK\nAnschrift: Bruggesteenweg 360, 8830 Hooglede, Belgien\nUSt-IdNr.: BE 0405.548.486\nLEI: 549300R6YGQQ24P6WW72\nBankverbindung: IBAN BE49 0012 0859 7392\nKontakt Vertrieb: vertrieb@deceuninck.example\n\nMit freundlichen Gruessen\nVertrieb NV DECEUNINCK\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

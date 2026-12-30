@@ -1,0 +1,23 @@
+{
+ "case": "C045",
+ "cost_usd": 0.009976800000000001,
+ "duration_ms": 3816,
+ "effort": "low",
+ "key": "61342b742c2542b9",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Company identity matches the registries: VIES shows the VAT ID as valid for NV RECTICEL, and GLEIF shows an active entity with an issued LEI. Name and address agree with the mail.",
+   "IBAN country mismatch: the company is Belgian, but the account is in Luxembourg. The mail's 'group treasury' explanation comes from the sender and is not independently confirmed.",
+   "The registry checks confirm that the company exists, not that the sender represents it or that the account belongs to it. These details are public, so this could be an impersonation aimed at diverting payments.",
+   "Before creating the supplier, call RECTICEL on a number from an independent source, not one from this mail. Confirm that they sent the registration, that sales@recticel.example is their address, and that the IBAN is correct.",
+   "Ask for written proof of the account holder and the group treasury arrangement, such as a bank confirmation letter, and verify it through that independent contact."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@recticel.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: RECTICEL\n\nHello,\n\nPlease note that all receivables are collected by our group treasury in Luxembourg, so the bank account is held there.\n\nPlease find our company details for your vendor master below.\n\nCompany: RECTICEL\nRegistered address: Avenue Du Bourget 42, 1130 Brussels, Belgium\nVAT ID: BE0405666668\nLEI: 549300R8K43AXHYP5M15\nBank account: IBAN LU70 9258 8439 5293 3992\nSales contact: sales@recticel.example\n\nBest regards\nSales team, RECTICEL\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"RECTICEL\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0405666668\",\n \"lei\": \"549300R8K43AXHYP5M15\",\n \"iban\": \"LU709258843952933992\",\n \"contact_email\": \"sales@recticel.example\"\n}\n\nFlags: iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"BRUSSELS\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"RECTICEL\",\n  \"lei\": \"549300R8K43AXHYP5M15\",\n  \"postal_code\": \"1130\",\n  \"registered_as\": \"0405.666.668\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"AVENUE DU BOURGET 42\"\n },\n \"vies\": {\n  \"address\": \"Bourgetlaan 42 1130 Brussel\",\n  \"name\": \"NV RECTICEL\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0405666668\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

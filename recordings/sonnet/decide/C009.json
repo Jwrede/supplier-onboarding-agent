@@ -1,0 +1,23 @@
+{
+ "case": "C009",
+ "cost_usd": 0.014310800000000002,
+ "duration_ms": 6639,
+ "effort": "low",
+ "key": "c4b4841df268b377",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Die automatischen Prüfungen sind unauffällig: Die USt-IdNr. ist laut VIES gültig (NV SIPEF), der LEI ist aktiv, Name, Anschrift und Registernummer passen zusammen, und es gibt keine Flags.",
+   "Das belegt nur, dass die Firma existiert, nicht dass die Mail von ihr stammt. Name, Anschrift, USt-IdNr. und LEI sind öffentlich abrufbar, und die Evidenz bestätigt weder die Absenderdomain noch den Inhaber der IBAN.",
+   "Plausibilität: Nach allgemeinem Kenntnisstand (nicht durch die Prüfungen belegt) ist SIPEF eine börsennotierte Agrar- und Plantagengesellschaft (u. a. Palmöl, Bananen). Ein Angebot von Ersatzteilen an einen Maschinenbauer passt dazu nicht und kann auf Identitätsmissbrauch hindeuten.",
+   "Vor der Anlage beim Einkauf klären, wer diese Registrierung angefordert hat, für welche Anfrage und über welchen Kontakt.",
+   "SIPEF unter einer unabhängig recherchierten Telefonnummer (nicht aus der Mail) anrufen und Registrierung, Ansprechpartner, E-Mail-Domain und IBAN BE52 9311 3406 7875 bestätigen lassen."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@sipef.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Sipef\n\nSehr geehrte Damen und Herren,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Sipef\nAnschrift: Calesbergdreef 5 Kasteel Calesberg, 2900 Schoten, Belgien\nUSt-IdNr.: BE 0404.491.285\nLEI: 549300NN3PC8KDD43S24\nBankverbindung: IBAN BE52 9311 3406 7875\nKontakt Vertrieb: export@sipef.example\n\nViele Gruesse\nVertrieb Sipef\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Sipef\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404491285\",\n \"lei\": \"549300NN3PC8KDD43S24\",\n \"iban\": \"BE52931134067875\",\n \"contact_email\": \"export@sipef.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Schoten\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SIPEF\",\n  \"lei\": \"549300NN3PC8KDD43S24\",\n  \"postal_code\": \"2900\",\n  \"registered_as\": \"0404491285\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Calesbergdreef 5 KASTEEL CALESBERG\"\n },\n \"vies\": {\n  \"address\": \"Calesbergdreef 5 2900 Schoten\",\n  \"name\": \"NV SIPEF\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404491285\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

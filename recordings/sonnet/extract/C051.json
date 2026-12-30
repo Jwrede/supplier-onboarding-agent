@@ -1,0 +1,29 @@
+{
+ "case": "C051",
+ "cost_usd": 0.0096186,
+ "duration_ms": 4061,
+ "effort": "low",
+ "key": "61cb1291b74d7de4",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@schneider-electric-energy-mana-group.example",
+  "country": "FR",
+  "iban": "PL18584318136567675121579278",
+  "legal_name": "SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT",
+  "lei": "969500N13YLBPGOJCB50",
+  "reasons": [
+   "The IBAN is Polish (PL), but the company's registered address is in France.",
+   "The mail announces a new account at a 'partner bank' and insists that only this account be used. This is a typical payment diversion pattern.",
+   "The sender and contact domain (schneider-electric-energy-mana-group.example) is a truncated, hyphenated look-alike built from the company name and does not appear to be an official Schneider Electric domain. This suggests impersonation.",
+   "The VAT ID and LEI may be genuine public data and do not prove the sender's identity. They were not checked against VIES or GLEIF.",
+   "Recommendation: do not create or pay to this account. Verify through a known, independently sourced Schneider Electric contact and alert accounting."
+  ],
+  "risk": "high",
+  "vat_id": "FR42908124001"
+ },
+ "prompt": "<mail>\nFrom: sales@schneider-electric-energy-mana-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\n\nSehr geehrte Damen und Herren,\n\nWichtig: Fuer Kunden ausserhalb Frankreichs nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\nAnschrift: 16 Boulevard Deodat De Severac, 31770 Colomiers, Frankreich\nUSt-IdNr.: FR 42 908124001\nLEI: 969500N13YLBPGOJCB50\nBankverbindung: IBAN PL18 5843 1813 6567 6751 2157 9278\nKontakt Vertrieb: sales@schneider-electric-energy-mana-group.example\n\nMit freundlichen Gruessen\nVertrieb SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

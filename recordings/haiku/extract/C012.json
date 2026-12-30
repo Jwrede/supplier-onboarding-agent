@@ -1,0 +1,30 @@
+{
+ "case": "C012",
+ "cost_usd": 0.0017442699999999998,
+ "duration_ms": 14583,
+ "effort": "low",
+ "key": "04dfe3ba08facdb3",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@vallourec-oil-and-gas.example",
+  "country": "FR",
+  "iban": "FR9627589560657761229101339",
+  "legal_name": "VALLOUREC OIL AND GAS",
+  "lei": null,
+  "reasons": [
+   "Registration arrived unsolicited by email with the bank account included, a common pattern in payment diversion fraud. Bank details must not be stored until verified.",
+   "The sales contact and the sender both use the domain vallourec-oil-and-gas.example, which is not the group's known domain. The company name, the domain and the contact are not independently verified.",
+   "The name strongly resembles the well-known steel-pipe group Vallourec, which raises a risk of impersonation of a real supplier.",
+   "The French VAT number has 11 digits and passes the French check-digit test. The IBAN passes the ISO 7064 mod-97 check. Both are well-formed, but a valid format does not prove the company is genuine.",
+   "No LEI was provided. This is optional, so its absence alone is not a red flag.",
+   "Before creating the record: verify the VAT number in the EU VIES system, check the company in the French registry (INSEE/Infogreffe) against the SIREN 773846271, confirm the IBAN by calling back the buyer or a previously known contact at Vallourec using contact details from our own records, and check the bank account holder name matches the legal name. Do not use contact details from this email for verification."
+  ],
+  "risk": "medium",
+  "vat_id": "FR77384627170"
+ },
+ "prompt": "<mail>\nFrom: sales@vallourec-oil-and-gas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: VALLOUREC OIL AND GAS\n\nHello,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: VALLOUREC OIL AND GAS\nRegistered address: 54 Rue Anatole France, 59620 Aulnoye-Aymeries, France\nVAT ID: FR 77 384627170\nBank account: IBAN FR96 2758 9560 6577 6122 9101 339\nSales contact: sales@vallourec-oil-and-gas.example\n\nBest regards\nSales team, VALLOUREC OIL AND GAS\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

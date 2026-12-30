@@ -1,0 +1,30 @@
+{
+ "case": "C058",
+ "cost_usd": 0.0146246,
+ "duration_ms": 7535,
+ "effort": "low",
+ "key": "6929180fc5641eaa",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@virbac-europe.example",
+  "country": "FR",
+  "iban": "FR8525972915058335247916921",
+  "legal_name": "Virbac Deutschland Vertrieb",
+  "lei": null,
+  "reasons": [
+   "Re-registration after a claimed 'reorganisation' with a new bank account is a typical payment diversion pattern.",
+   "The sender domain virbac-europe.example looks like a possible lookalike of the Virbac brand and is not verified as belonging to the company.",
+   "The name indicates a German sales entity ('Deutschland Vertrieb'), but the registered address is in France and no legal form or register number is given.",
+   "Virbac is known as an animal health company, so it is an unusual supplier for a machinery manufacturer; check whether there is a real business need.",
+   "The IBAN and French VAT number pass checksum tests, but this does not prove who owns them. No registry, VIES or account ownership check was done.",
+   "Before creating the record or paying, confirm by phone using a number from existing records or an independent source, not from this mail, and verify the account holder."
+  ],
+  "risk": "high",
+  "vat_id": "FR68417350311"
+ },
+ "prompt": "<mail>\nFrom: sales@virbac-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Virbac Deutschland Vertrieb\n\nHello,\n\nafter a reorganisation of our sales entity we kindly ask you to register us again with the details below, including our new bank account.\n\nPlease find our company details for your vendor master below.\n\nCompany: Virbac Deutschland Vertrieb\nRegistered address: 1Ere Avenue Lid 2065 M, 06510 Carros, France\nVAT ID: FR68417350311\nBank account: IBAN FR85 2597 2915 0583 3524 7916 921\nSales contact: sales@virbac-europe.example\n\nBest regards\nSales team, Virbac Deutschland Vertrieb\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

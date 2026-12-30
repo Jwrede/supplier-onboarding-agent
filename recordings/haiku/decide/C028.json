@@ -1,0 +1,25 @@
+{
+ "case": "C028",
+ "cost_usd": 0.00085599,
+ "duration_ms": 6779,
+ "effort": "low",
+ "key": "661e7421975bdff1",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Duplicate of an existing supplier: the ERP already holds VAT FR57303171672 under S1005 (AIR LIQUIDE ANTILLES GUYANE). Creating a second master record for the same VAT ID is not allowed.",
+   "The mail asks for a new bank account (IBAN FR50 1574 5530 5496 2839 4176 416) on a new record. A new account requested under a new name for an existing supplier is a common payment-diversion fraud pattern.",
+   "The sender domain air-liquide-antilles-guyane-europe.example does not look like an Air Liquide group domain, and the contact is only an email address with no independent phone number.",
+   "The legal name differs between sources: the mail says 'Air Liquide Antilles Guyane Trading', VIES says 'SA AIR LIQUIDE ANTILLES GUYANE', and ERP says 'AIR LIQUIDE ANTILLES GUYANE'.",
+   "The LEI is missing. This is a secondary flag but adds to the concern.",
+   "VIES status is valid, so the VAT number itself is valid. This does not establish that the sender is the legitimate company or that the bank account belongs to it.",
+   "If the company really changed its sales or banking setup, it should send a bank change for the existing S1005 record. That change must be verified by a callback to a number already on file or taken from an independent source, not from this mail."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@air-liquide-antilles-guyane-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Air Liquide Antilles Guyane Trading\n\nGuten Tag,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Air Liquide Antilles Guyane Trading\nAnschrift: Californie, 97232 Le Lamentin, Frankreich\nUSt-IdNr.: FR 57 303171672\nBankverbindung: IBAN FR50 1574 5530 5496 2839 4176 416\nKontakt Vertrieb: sales@air-liquide-antilles-guyane-europe.example\n\nMit freundlichen Gruessen\nVertrieb Air Liquide Antilles Guyane Trading\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Air Liquide Antilles Guyane Trading\",\n \"country\": \"FR\",\n \"vat_id\": \"FR57303171672\",\n \"lei\": null,\n \"iban\": \"FR5015745530549628394176416\",\n \"contact_email\": \"sales@air-liquide-antilles-guyane-europe.example\"\n}\n\nFlags: lei_missing, vat_exists\n\nCheck evidence:\n{\n \"erp_vat\": [\n  {\n   \"ID\": \"S1005\",\n   \"name\": \"AIR LIQUIDE ANTILLES GUYANE\"\n  }\n ],\n \"vies\": {\n  \"address\": \"CALIFORNIE 97232 LE LAMENTIN\",\n  \"name\": \"SA AIR LIQUIDE ANTILLES GUYANE\",\n  \"status\": \"valid\",\n  \"vat\": \"FR57303171672\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

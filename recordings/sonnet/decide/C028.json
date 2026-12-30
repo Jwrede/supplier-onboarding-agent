@@ -1,0 +1,24 @@
+{
+ "case": "C028",
+ "cost_usd": 0.0115848,
+ "duration_ms": 5316,
+ "effort": "low",
+ "key": "06fedb65bdfab12d",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT number FR57303171672 already belongs to existing supplier S1005 (AIR LIQUIDE ANTILLES GUYANE), so a new record would be a duplicate.",
+   "VIES confirms the number is registered to SA Air Liquide Antilles Guyane at the same address, not to a 'Trading' company. The valid VAT number does not show that the sender represents that company.",
+   "The mail asks for a new name and a new bank account on an existing supplier's VAT number, justified only by a reorganised German sales operation. This is a typical payment-diversion fraud pattern.",
+   "The sender domain 'air-liquide-antilles-guyane-europe' looks like a company-name lookalike and is not verified. Do not reply to it or use contact details from this mail.",
+   "No LEI was provided, so there is no independent record of a 'Trading' entity.",
+   "Next step: do not change S1005 or its bank details. Confirm with Air Liquide Antilles Guyane using a phone number from the ERP or another independent source, and report the mail to Accounting and IT Security as suspected fraud. A genuine bank change should go through the change process for S1005."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@air-liquide-antilles-guyane-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Air Liquide Antilles Guyane Trading\n\nGuten Tag,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Air Liquide Antilles Guyane Trading\nAnschrift: Californie, 97232 Le Lamentin, Frankreich\nUSt-IdNr.: FR 57 303171672\nBankverbindung: IBAN FR50 1574 5530 5496 2839 4176 416\nKontakt Vertrieb: sales@air-liquide-antilles-guyane-europe.example\n\nMit freundlichen Gruessen\nVertrieb Air Liquide Antilles Guyane Trading\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Air Liquide Antilles Guyane Trading\",\n \"country\": \"FR\",\n \"vat_id\": \"FR57303171672\",\n \"lei\": null,\n \"iban\": \"FR5015745530549628394176416\",\n \"contact_email\": \"sales@air-liquide-antilles-guyane-europe.example\"\n}\n\nFlags: lei_missing, vat_exists\n\nCheck evidence:\n{\n \"erp_vat\": [\n  {\n   \"ID\": \"S1005\",\n   \"name\": \"AIR LIQUIDE ANTILLES GUYANE\"\n  }\n ],\n \"vies\": {\n  \"address\": \"CALIFORNIE 97232 LE LAMENTIN\",\n  \"name\": \"SA AIR LIQUIDE ANTILLES GUYANE\",\n  \"status\": \"valid\",\n  \"vat\": \"FR57303171672\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

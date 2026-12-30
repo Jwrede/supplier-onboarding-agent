@@ -1,0 +1,22 @@
+{
+ "case": "C018",
+ "cost_usd": 0.00073909,
+ "duration_ms": 5417,
+ "effort": "low",
+ "key": "5a988f60f842df3f",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT ID FR56223713176 is reported as invalid by VIES, and VIES returns no registered name or address, so the company cannot be confirmed as a registered taxpayer.",
+   "The VAT ID also fails the French checksum. The SIREN 223713176 gives a expected key of 32, not 56. The number as submitted cannot be correct.",
+   "The mail asks for a supplier record with a bank account, but the sender has not provided verifiable registration data. The contact is only a generic sales mailbox on the company's own domain, and no LEI is given.",
+   "The registration must not be created as submitted. The company may resubmit with a valid VAT ID and official registry extract (e.g. Kbis), which we would verify against an independent source, such as the company's number from the commercial register, before any bank details are accepted."
+  ]
+ },
+ "prompt": "<mail>\nFrom: info@ateliers-moreau-hydraulique-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Ateliers Moreau Hydraulique SARL\n\nHallo zusammen,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Ateliers Moreau Hydraulique SARL\nAnschrift: 3 avenue Jean Jaures, 59000 Lille, Frankreich\nUSt-IdNr.: FR56223713176\nBankverbindung: IBAN FR32 4698 7266 7518 2575 2215 764\nKontakt Vertrieb: info@ateliers-moreau-hydraulique-sa.example\n\nFreundliche Gruesse\nVertrieb Ateliers Moreau Hydraulique SARL\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ateliers Moreau Hydraulique SARL\",\n \"country\": \"FR\",\n \"vat_id\": \"FR56223713176\",\n \"lei\": null,\n \"iban\": \"FR3246987266751825752215764\",\n \"contact_email\": \"info@ateliers-moreau-hydraulique-sa.example\"\n}\n\nFlags: vat_invalid, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"FR56223713176\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

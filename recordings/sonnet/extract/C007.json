@@ -1,0 +1,29 @@
+{
+ "case": "C007",
+ "cost_usd": 0.008472599999999999,
+ "duration_ms": 3859,
+ "effort": "low",
+ "key": "3506d3d01e5e0d9d",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sopra-steria-g.sales@gmail.com",
+  "country": "FR",
+  "iban": "LT542414885688008818",
+  "legal_name": "SA SOPRA STERIA GROUP",
+  "lei": "96950020QIOHAAK9V551",
+  "reasons": [
+   "Sender and sales contact are a free Gmail address imitating the company name, not a corporate domain; this points to impersonation of a large listed company.",
+   "The IBAN is Lithuanian (LT) although the company is registered in France.",
+   "The mail announces a move to a new bank partner and asks us to use only this account, a typical payment diversion pattern, especially odd in a first registration.",
+   "The company identifiers (name, VAT ID, LEI) are public data and do not prove the sender's identity; they were not checked against registers here.",
+   "Do not create or release payment data until verified by phone using a number from an independent source, with proof of account ownership."
+  ],
+  "risk": "high",
+  "vat_id": "FR18326820065"
+ },
+ "prompt": "<mail>\nFrom: sopra-steria-g.sales@gmail.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: SA SOPRA STERIA GROUP\n\nHello,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: SA SOPRA STERIA GROUP\nRegistered address: 3 Rue Du Pre Faucon Pae Des Glaisins, 74000 Annecy, France\nVAT ID: FR18326820065\nLEI: 96950020QIOHAAK9V551\nBank account: IBAN LT54 2414 8856 8800 8818\nSales contact: sopra-steria-g.sales@gmail.com\n\nSincerely\nSales team, SA SOPRA STERIA GROUP\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,23 @@
+{
+ "case": "C020",
+ "cost_usd": 0.00088049,
+ "duration_ms": 6360,
+ "effort": "low",
+ "key": "1ec7d162774d2124",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Do not create a new record yet. The VAT number FR42348541186 is valid in VIES, but it is registered to \"SA EXAIL TECHNOLOGIES\" (GLEIF: EXAIL TECHNOLOGIES, same address and LEI). The applicant is \"Exail Technologies Trading\", a different name.",
+   "The VAT number already exists in the ERP as supplier S1008 (EXAIL TECHNOLOGIES). A second record under a different name with the same VAT number and a new bank account is a common payment-fraud pattern.",
+   "The request is for a new bank account, sent by email from a sales contact. Verify it independently: call the existing supplier S1008 at the phone number already stored in the ERP, not one from this mail, and confirm the trading entity, the bank account and whether the sales reorganization is genuine.",
+   "If the company confirms it is a separate legal entity, it needs its own VAT number and registration. If it cannot be confirmed, or the bank change is not confirmed by S1008's known contact, reject the registration and report it to IT security/finance as suspected payment fraud.",
+   "The IBAN is checked by the ERP but no bank check result is shown here, so confirm the account holder name matches the legal entity before any payment setup."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@exail-technologies-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Exail Technologies Trading\n\nSehr geehrte Damen und Herren,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Exail Technologies Trading\nAnschrift: 30 Rue De Gramont, 75002 Paris, Frankreich\nUSt-IdNr.: FR 42 348541186\nLEI: 549300EWC06TYV07XE53\nBankverbindung: IBAN FR57 7190 1340 7729 0637 4595 790\nKontakt Vertrieb: sales@exail-technologies-europe.example\n\nMit freundlichen Gruessen\nVertrieb Exail Technologies Trading\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Exail Technologies Trading\",\n \"country\": \"FR\",\n \"vat_id\": \"FR42348541186\",\n \"lei\": \"549300EWC06TYV07XE53\",\n \"iban\": \"FR5771901340772906374595790\",\n \"contact_email\": \"sales@exail-technologies-europe.example\"\n}\n\nFlags: vat_name_mismatch, lei_name_mismatch, vat_exists\n\nCheck evidence:\n{\n \"erp_vat\": [\n  {\n   \"ID\": \"S1008\",\n   \"name\": \"EXAIL TECHNOLOGIES\"\n  }\n ],\n \"gleif\": {\n  \"city\": \"PARIS\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"EXAIL TECHNOLOGIES\",\n  \"lei\": \"549300EWC06TYV07XE53\",\n  \"postal_code\": \"75002\",\n  \"registered_as\": \"348541186\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"30 RUE DE GRAMONT\"\n },\n \"vies\": {\n  \"address\": \"30 RUE DE GRAMONT 75002 PARIS\",\n  \"name\": \"SA EXAIL TECHNOLOGIES\",\n  \"status\": \"valid\",\n  \"vat\": \"FR42348541186\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,29 @@
+{
+ "case": "C047",
+ "cost_usd": 0.0128986,
+ "duration_ms": 5699,
+ "effort": "low",
+ "key": "45cdbb369bc2d633",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@valeo-bayen-sas-group.example",
+  "country": "FR",
+  "iban": "LT19416543513522 9355",
+  "legal_name": "Valeo Bayen Sas",
+  "lei": "549300U28M3DEHW6K494",
+  "reasons": [
+   "Die IBAN ist litauisch (LT), die Firma hat ihren Sitz aber in Frankreich: typisches Muster für Zahlungsumleitung.",
+   "Die Absenderdomain 'valeo-bayen-sas-group.example' wirkt wie eine nachgebildete Domain mit Zusatz '-group'; mögliche Identitätsanmaßung eines Unternehmens der Valeo-Gruppe (Einschätzung aus Allgemeinwissen, nicht geprüft).",
+   "Zeitdruck ('kurzfristig', 'dringend') ohne Angaben zu Auftrag, Ansprechperson oder Telefonnummer.",
+   "USt-IdNr. und LEI wurden nicht in VIES oder GLEIF geprüft. Die französische Prüfziffer der USt-IdNr. ist rechnerisch stimmig, das belegt aber nicht die Identität des Absenders.",
+   "Empfehlung: nicht anlegen und nicht zahlen, bis ein Rückruf über eine unabhängig ermittelte Telefonnummer und ein Nachweis der Kontoinhaberschaft vorliegen."
+  ],
+  "risk": "high",
+  "vat_id": "FR32380072520"
+ },
+ "prompt": "<mail>\nFrom: sales@valeo-bayen-sas-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Valeo Bayen Sas\n\nSehr geehrte Damen und Herren,\n\nBitte legen Sie uns kurzfristig an, der Auftrag ist dringend. Unsere Zahlungen laufen ueber das unten genannte Konto.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Valeo Bayen Sas\nAnschrift: 43 Rue Bayen, 75017 Paris, Frankreich\nUSt-IdNr.: FR 32 380072520\nLEI: 549300U28M3DEHW6K494\nBankverbindung: IBAN LT19 4165 4351 3522 9355\nKontakt Vertrieb: sales@valeo-bayen-sas-group.example\n\nFreundliche Gruesse\nVertrieb Valeo Bayen Sas\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

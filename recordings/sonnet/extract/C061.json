@@ -1,0 +1,28 @@
+{
+ "case": "C061",
+ "cost_usd": 0.008276599999999999,
+ "duration_ms": 3497,
+ "effort": "low",
+ "key": "fedcf8ae4735b3f8",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "ar@umicore.example",
+  "country": "BE",
+  "iban": "BE68821142308761",
+  "legal_name": "Umicore",
+  "lei": "529900F3AIQECS8ZSV61",
+  "reasons": [
+   "The sender domain umicore.example is a reserved .example domain, not a verifiable corporate domain of Umicore. This could indicate impersonation of a well-known company.",
+   "The sales contact is an 'ar@' (accounts receivable) address, with no named contact person, phone number or signature details.",
+   "The mail cites an RFQ for spare parts without any reference number. Check with purchasing that such an RFQ was actually sent to this company. Spare parts also seem atypical for Umicore, a materials technology group.",
+   "The VAT ID, LEI and IBAN have not been checked against VIES, GLEIF or the bank. Before activation, verify them and confirm the bank account by calling a number obtained independently of this mail."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0401574852"
+ },
+ "prompt": "<mail>\nFrom: ar@umicore.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Umicore\n\nHello,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: Umicore\nRegistered address: Broekstraat 31, 1000 Brussel, Belgium\nVAT ID: BE0401574852\nLEI: 529900F3AIQECS8ZSV61\nBank account: IBAN BE68 8211 4230 8761\nSales contact: ar@umicore.example\n\nKind regards\nSales team, Umicore\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

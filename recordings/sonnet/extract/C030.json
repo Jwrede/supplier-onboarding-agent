@@ -1,0 +1,28 @@
+{
+ "case": "C030",
+ "cost_usd": 0.007806599999999999,
+ "duration_ms": 3228,
+ "effort": "low",
+ "key": "db970994d8605e89",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "commercial@ferronex-belgium-nv.example",
+  "country": "FR",
+  "iban": "FR4102732889740971321322064",
+  "legal_name": "Ferronex Belgium NV",
+  "lei": null,
+  "reasons": [
+   "Name says 'Belgium NV' (a Belgian legal form), but the registered address and VAT ID are French. This is unexplained and should be clarified.",
+   "The mail cites an unnamed buyer's request. Confirm with purchasing that someone actually asked for this registration.",
+   "No LEI or company registration number is given, and the VAT ID, IBAN and company identity have not been checked against VIES, registers or the bank.",
+   "Before any payment, verify the company and account holder through independently sourced contact details, not those in this mail."
+  ],
+  "risk": "medium",
+  "vat_id": "FR32380072520"
+ },
+ "prompt": "<mail>\nFrom: commercial@ferronex-belgium-nv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ferronex Belgium NV\n\nGood morning,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ferronex Belgium NV\nRegistered address: 45 boulevard Pasteur, 75017 Paris, France\nVAT ID: FR 32 380072520\nBank account: IBAN FR41 0273 2889 7409 7132 1322 064\nSales contact: commercial@ferronex-belgium-nv.example\n\nSincerely\nSales team, Ferronex Belgium NV\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

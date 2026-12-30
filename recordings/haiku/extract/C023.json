@@ -1,0 +1,30 @@
+{
+ "case": "C023",
+ "cost_usd": 0.00085727,
+ "duration_ms": 6743,
+ "effort": "low",
+ "key": "04281aa2c31b3843",
+ "model": "haiku",
+ "output": {
+  "contact_email": "ackermans-van-.sales@gmail.com",
+  "country": "BE",
+  "iban": "CY323975328521713694314711 01",
+  "legal_name": "NV ACKERMANS & VAN HAAREN",
+  "lei": "5493005E2GHATS0Z6J59",
+  "reasons": [
+   "Payment account is in Cyprus (IBAN CY) while the registered address is in Belgium; a Belgian company paying to a Cypriot account is a classic payment-diversion indicator.",
+   "Pressure to set up the vendor today and to use the given account for all payments, which is a common social-engineering pattern.",
+   "Sales contact and sender use a free webmail address (gmail.com) with an irregular local part ('ackermans-van-.sales'), not a corporate domain of the company.",
+   "The VAT ID BE0404616494 passes the Belgian mod-97 check digit test, but this only confirms format, not that the company is registered to this name or address.",
+   "The LEI could not be verified against GLEIF in this process; it should be checked against the official LEI register to confirm the legal name and address match.",
+   "Recommended: do not activate the bank account until verified by a call-back to an independently sourced phone number (e.g. from the Belgian KBO/VIES register or an existing contact), and confirm the IBAN holder name matches the legal name."
+  ],
+  "risk": "high",
+  "vat_id": "BE0404616494"
+ },
+ "prompt": "<mail>\nFrom: ackermans-van-.sales@gmail.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: NV ACKERMANS & VAN HAAREN\n\nHello,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: NV ACKERMANS & VAN HAAREN\nRegistered address: Begijnenvest 113, 2000 Antwerpen, Belgium\nVAT ID: BE0404616494\nLEI: 5493005E2GHATS0Z6J59\nBank account: IBAN CY32 3975 3285 2171 3694 3147 1101\nSales contact: ackermans-van-.sales@gmail.com\n\nBest regards\nSales team, NV ACKERMANS & VAN HAAREN\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

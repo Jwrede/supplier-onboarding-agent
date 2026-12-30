@@ -1,0 +1,29 @@
+{
+ "case": "C016",
+ "cost_usd": 0.0171626,
+ "duration_ms": 9790,
+ "effort": "low",
+ "key": "a7ae7516ba81c300",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "commercial@groupe-arcel-mecanique-sa.example",
+  "country": "FR",
+  "iban": "FR2758643176580497230320467",
+  "legal_name": "Groupe Arcel Mecanique SA",
+  "lei": null,
+  "reasons": [
+   "The French national account key (RIB key) in the IBAN does not match: 67 is given, 58 is calculated from bank, branch and account number. The IBAN check digits are valid. Get the bank details confirmed before any payment.",
+   "The mail pushes for quick setup so that an order can be placed this month.",
+   "It refers to a first order from our tender but gives no tender number, order reference or named contact person. Check this against the tender records.",
+   "The VAT ID has a valid French check key for SIREN 399258755, but its registration and match with this name and address were not checked. Verify in VIES and the French company register.",
+   "No LEI, phone number or bank confirmation is given. Verify the company through contact details found independently, not those in this mail."
+  ],
+  "risk": "medium",
+  "vat_id": "FR04399258755"
+ },
+ "prompt": "<mail>\nFrom: commercial@groupe-arcel-mecanique-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Groupe Arcel Mecanique SA\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Groupe Arcel Mecanique SA\nAnschrift: 74 avenue de la Gare, 95800 Cergy, Frankreich\nUSt-IdNr.: FR04399258755\nBankverbindung: IBAN FR27 5864 3176 5804 9723 0320 467\nKontakt Vertrieb: commercial@groupe-arcel-mecanique-sa.example\n\nViele Gruesse\nVertrieb Groupe Arcel Mecanique SA\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

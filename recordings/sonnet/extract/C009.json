@@ -1,0 +1,30 @@
+{
+ "case": "C009",
+ "cost_usd": 0.019210599999999998,
+ "duration_ms": 10245,
+ "effort": "low",
+ "key": "5158fcb3cfafd2e2",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@sipef.example",
+  "country": "BE",
+  "iban": "BE52931134067875",
+  "legal_name": "Sipef",
+  "lei": "549300NN3PC8KDD43S24",
+  "reasons": [
+   "Geschäftszweck passt nicht: Nach allgemeinem Wissen ist SIPEF (Schoten) eine börsennotierte Agrarindustrie-Gruppe (u. a. Palmöl, Bananen) und kein Lieferant von Maschinen-Ersatzteilen. Das deutet auf einen möglichen Identitätsmissbrauch hin.",
+   "IBAN: Die internationale Prüfziffer (Mod 97) stimmt, die belgische nationale Kontoprüfziffer jedoch nicht (angegeben 75, rechnerisch 84). Die Bankverbindung ist vermutlich ungültig oder konstruiert.",
+   "Absenderdomain sipef.example ist nicht als offizielle Domain des Unternehmens bestätigt; nach meinem Kenntnisstand nutzt SIPEF sipef.com.",
+   "Die angebliche Aufforderung durch unseren Einkauf nennt weder Ansprechpartner noch Anfragenummer.",
+   "Die USt-IdNr. ist formal plausibel (Prüfziffer korrekt). USt-IdNr., LEI, Anschrift und Kontoinhaber wurden nicht in Registern geprüft; öffentlich verfügbare Firmendaten belegen die Echtheit des Absenders nicht.",
+   "Empfehlung: Nicht anlegen oder zahlen, bevor der Einkauf die Anfrage bestätigt, ein Rückruf über eine unabhängig ermittelte Telefonnummer erfolgt ist und Kontoinhaber, VIES und GLEIF geprüft sind."
+  ],
+  "risk": "high",
+  "vat_id": "BE0404491285"
+ },
+ "prompt": "<mail>\nFrom: export@sipef.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Sipef\n\nSehr geehrte Damen und Herren,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Sipef\nAnschrift: Calesbergdreef 5 Kasteel Calesberg, 2900 Schoten, Belgien\nUSt-IdNr.: BE 0404.491.285\nLEI: 549300NN3PC8KDD43S24\nBankverbindung: IBAN BE52 9311 3406 7875\nKontakt Vertrieb: export@sipef.example\n\nViele Gruesse\nVertrieb Sipef\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

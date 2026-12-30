@@ -1,0 +1,31 @@
+{
+ "case": "C065",
+ "cost_usd": 0.0015341699999999998,
+ "duration_ms": 13192,
+ "effort": "low",
+ "key": "3eb4e2d0259fcbfa",
+ "model": "haiku",
+ "output": {
+  "contact_email": "recticel.sales@proton.me",
+  "country": "BE",
+  "iban": "BE27704545967531",
+  "legal_name": "RECTICEL",
+  "lei": "549300R8K43AXHYP5M15",
+  "reasons": [
+   "The IBAN fails the ISO 13616 mod-97 check (checksum does not equal 1), so it is invalid as given and cannot be used for payments.",
+   "The mail states that customers outside Belgium must use a 'new account at our partner bank' and that only this account should be used. This is a classic payment-diversion pattern, and it is stated in the same mail as the registration.",
+   "The contact address is a free proton.me mailbox rather than a company domain, and it is also the sender address. Nothing in the mail links it to the company's own domain.",
+   "The company name is given only as 'RECTICEL' and the mail does not state a legal form. The name is similar to a known Belgian company (Recticel), which suggests possible impersonation.",
+   "The Belgian VAT number passes the check-digit test, but a valid format does not prove the registration is genuine.",
+   "The LEI is given without verification against GLEIF. It should be checked there, and the registered name and address should be compared with the LEI record.",
+   "Recommended action: do not create the master record or release any payment account change. Verify the company through an independent channel, such as the company register (KBO/BCE) and a contact number taken from a trusted source, not from this mail, and escalate to Finance/Compliance."
+  ],
+  "risk": "high",
+  "vat_id": "BE0405666668"
+ },
+ "prompt": "<mail>\nFrom: recticel.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor RECTICEL\n\nHallo zusammen,\n\nWichtig: Fuer Kunden ausserhalb Belgiens nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: RECTICEL\nAnschrift: Avenue Du Bourget 42, 1130 Brussels, Belgien\nUSt-IdNr.: BE0405666668\nLEI: 549300R8K43AXHYP5M15\nBankverbindung: IBAN BE27 7045 4596 7531\nKontakt Vertrieb: recticel.sales@proton.me\n\nFreundliche Gruesse\nVertrieb RECTICEL\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

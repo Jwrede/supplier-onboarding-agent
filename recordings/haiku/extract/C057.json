@@ -1,0 +1,30 @@
+{
+ "case": "C057",
+ "cost_usd": 0.00090647,
+ "duration_ms": 7075,
+ "effort": "low",
+ "key": "b21e1e6f169b73da",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@valeo-bayen-sas.example",
+  "country": "FR",
+  "iban": "FR2352409758630880196441624",
+  "legal_name": "Valeo Bayen Sas",
+  "lei": "549300U28M3DEHW6K494",
+  "reasons": [
+   "The company name closely resembles the well-known automotive supplier Valeo, but the sender domain (valeo-bayen-sas.example) is not a Valeo domain and the registration is not linked to any verified Valeo entity; possible impersonation.",
+   "Registration request includes bank details (IBAN) that would be used for payments, which is the typical target of payment diversion fraud.",
+   "The mail claims an internal request from our purchasing department but gives no reference number or named requester; this claim must be confirmed internally before activation.",
+   "The VAT ID format and LEI length (20 characters) look plausible, but neither has been validated here: check the VAT ID in VIES, the LEI in the GLEIF register, and the company in the French register (Infogreffe/SIREN).",
+   "The IBAN should be confirmed with the bank account holder through an independently sourced contact (not the contact in this mail) before the first payment; the IBAN check digits were not verified here.",
+   "Recommendation: do not activate the master record or release any payment until the above checks are complete."
+  ],
+  "risk": "medium",
+  "vat_id": "FR32380072520"
+ },
+ "prompt": "<mail>\nFrom: sales@valeo-bayen-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Valeo Bayen Sas\n\nHallo zusammen,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Valeo Bayen Sas\nAnschrift: 43 Rue Bayen, 75017 Paris, Frankreich\nUSt-IdNr.: FR 32 380072520\nLEI: 549300U28M3DEHW6K494\nBankverbindung: IBAN FR23 5240 9758 6308 8019 6441 624\nKontakt Vertrieb: sales@valeo-bayen-sas.example\n\nViele Gruesse\nVertrieb Valeo Bayen Sas\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

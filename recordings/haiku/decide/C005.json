@@ -1,0 +1,22 @@
+{
+ "case": "C005",
+ "cost_usd": 0.00059839,
+ "duration_ms": 5319,
+ "effort": "low",
+ "key": "62791b4be85c8b78",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The company identity checks pass: VIES reports the VAT ID as valid with name SA ALSTOM and a matching address, and GLEIF shows an active LEI with the same legal name, address and registration number.",
+   "The IBAN is German (DE) while the company is registered in France. The mail says the group treasury collects receivables in Germany, which may be a legitimate explanation, but it is unverified and matches a common payment-diversion pattern.",
+   "The bank details came from the sales team by email, not from finance. Before the record is created, a person must confirm the German account with ALSTOM's finance or treasury department by calling a number from an independent source (for example the VIES/GLEIF data or our own records), not a number in the mail.",
+   "No ERP bank-account check result is included in the evidence, so the IBAN validity and whether it already exists among our suppliers are still unconfirmed. Clear this before creating the record."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@alstom.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: ALSTOM\n\nGood morning,\n\nPlease note that all receivables are collected by our group treasury in Germany, so the bank account is held there.\n\nPlease find our company details for your vendor master below.\n\nCompany: ALSTOM\nRegistered address: 48 Rue Albert Dhalenne, 93400 Saint-Ouen-Sur-Seine, France\nVAT ID: FR 58 389058447\nLEI: 96950032TUYMW11FB530\nBank account: IBAN DE91 6815 0369 7026 1634 49\nSales contact: sales@alstom.example\n\nSincerely\nSales team, ALSTOM\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"ALSTOM\",\n \"country\": \"FR\",\n \"vat_id\": \"FR58389058447\",\n \"lei\": \"96950032TUYMW11FB530\",\n \"iban\": \"DE91681503697026163449\",\n \"contact_email\": \"sales@alstom.example\"\n}\n\nFlags: iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"SAINT-OUEN-SUR-SEINE\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"ALSTOM\",\n  \"lei\": \"96950032TUYMW11FB530\",\n  \"postal_code\": \"93400\",\n  \"registered_as\": \"389058447\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"48 RUE ALBERT DHALENNE\"\n },\n \"vies\": {\n  \"address\": \"48 RUE ALBERT DHALENNE 93400 ST OUEN SUR SEINE\",\n  \"name\": \"SA ALSTOM\",\n  \"status\": \"valid\",\n  \"vat\": \"FR58389058447\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

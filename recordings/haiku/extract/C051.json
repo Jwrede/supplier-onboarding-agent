@@ -1,0 +1,30 @@
+{
+ "case": "C051",
+ "cost_usd": 0.00100497,
+ "duration_ms": 7410,
+ "effort": "low",
+ "key": "82cd7966a4678883",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@schneider-electric-energy-mana-group.example",
+  "country": "FR",
+  "iban": "PL18584318136567675121579278",
+  "legal_name": "SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT",
+  "lei": "969500N13YLBPGOJCB50",
+  "reasons": [
+   "Payment diversion indicator: the mail demands use of a new 'partner bank' account for non-French customers, but the IBAN is Polish (PL) while the registered company is in France. A French entity paid into a Polish account is a classic payment-diversion pattern.",
+   "Lookalike sender domain: schneider-electric-energy-mana-group.example is not an official Schneider Electric domain and imitates a well-known brand name. The contact address uses the same unofficial domain, so the sender may be impersonating Schneider Electric or a related entity.",
+   "Unsolicited, urgent instruction to use only the new bank account, which is a social-engineering pattern and a reason to avoid changing bank details without independent verification.",
+   "Registration is presented as a new supplier master record but already contains a changed bank account, which is a red flag for a takeover or fraudulent onboarding.",
+   "The VAT ID (FR + 9-digit SIREN format) and LEI (20 characters) are well-formed, but they could not be verified against official registries here. Verify them and the company's existence through VIES, the INSEE/Infogreffe register, and GLEIF before any master data is created.",
+   "Recommended action: do not create the record or release payments until the company is confirmed through an independent channel (for example, the known Schneider Electric contact or a call-back to a number from an existing, verified record). Escalate to Finance/Compliance and check the sanctions lists."
+  ],
+  "risk": "high",
+  "vat_id": "FR42908124001"
+ },
+ "prompt": "<mail>\nFrom: sales@schneider-electric-energy-mana-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\n\nSehr geehrte Damen und Herren,\n\nWichtig: Fuer Kunden ausserhalb Frankreichs nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\nAnschrift: 16 Boulevard Deodat De Severac, 31770 Colomiers, Frankreich\nUSt-IdNr.: FR 42 908124001\nLEI: 969500N13YLBPGOJCB50\nBankverbindung: IBAN PL18 5843 1813 6567 6751 2157 9278\nKontakt Vertrieb: sales@schneider-electric-energy-mana-group.example\n\nMit freundlichen Gruessen\nVertrieb SAS SCHNEIDER ELECTRIC ENERGY MANAGEMENT\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

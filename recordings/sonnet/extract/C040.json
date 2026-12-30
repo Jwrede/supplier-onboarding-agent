@@ -1,0 +1,30 @@
+{
+ "case": "C040",
+ "cost_usd": 0.0175206,
+ "duration_ms": 10038,
+ "effort": "low",
+ "key": "4e5ac6123f0d56af",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@lotus-bakeries.example",
+  "country": "BE",
+  "iban": "BE86210466383028",
+  "legal_name": "Lotus Bakeries",
+  "lei": "5493004C0K34IFI67I03",
+  "reasons": [
+   "Possible lookalike domain: the sender uses the hyphenated 'lotus-bakeries', while the known company's website is, to my knowledge, lotusbakeries.com. This points to possible impersonation of a well-known listed company.",
+   "The IBAN passes the international mod-97 check, but by my manual calculation fails the Belgian national account check digits (expected 25, found 28). The account may be mistyped or fabricated.",
+   "The mail refers to a phone call with purchasing that it does not substantiate (no contact name or date). No named sender or phone number is given.",
+   "The company name has no legal form (e.g. NV), so the exact legal entity is unclear.",
+   "The VAT number passes the Belgian checksum, but VAT ID, LEI, address and account ownership were not checked against any register. Public identifiers can easily be copied by an impersonator.",
+   "Before creating the record or paying: confirm with the purchasing contact who made the call, call the company back on an independently sourced number, check VIES and GLEIF, and verify the account holder."
+  ],
+  "risk": "high",
+  "vat_id": "BE0401030860"
+ },
+ "prompt": "<mail>\nFrom: sales@lotus-bakeries.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Lotus Bakeries\n\nGuten Tag,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Lotus Bakeries\nAnschrift: Gentstraat 1, 9971 Kaprijke, Belgien\nUSt-IdNr.: BE 0401.030.860\nLEI: 5493004C0K34IFI67I03\nBankverbindung: IBAN BE86 2104 6638 3028\nKontakt Vertrieb: sales@lotus-bakeries.example\n\nMit freundlichen Gruessen\nVertrieb Lotus Bakeries\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

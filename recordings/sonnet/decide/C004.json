@@ -1,0 +1,23 @@
+{
+ "case": "C004",
+ "cost_usd": 0.012036000000000002,
+ "duration_ms": 3089,
+ "effort": "low",
+ "key": "27342a267c79c867",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The IBAN is Estonian (EE), but the company is registered in Belgium (flag iban_country_mismatch).",
+   "The mail announces a new bank partner and asks us to use only this account. This is a typical payment fraud pattern.",
+   "The sender domain van-de-velde-group.example is not verified as belonging to the company. VAT ID, LEI and address are public data, so matching VIES and GLEIF records do not prove who sent the mail or who owns the account.",
+   "Before creation, call Van de Velde NV (Lageweg 4, Wichelen) on a number from an independent source, not from the mail. Confirm that they sent the registration and that the IBAN is theirs, and ask for bank confirmation of the account holder.",
+   "Do not pay to this IBAN until it is confirmed. The company data itself is consistent: VAT ID valid, LEI active and issued, name and address match (the legal form NV is missing from the record's name)."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@van-de-velde-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Van De Velde\n\nHello,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: Van De Velde\nRegistered address: Lageweg 4, 9260 Wichelen, Belgium\nVAT ID: BE0448746744\nLEI: 5493009LLUCOLP3YH507\nBank account: IBAN EE28 7707 5969 7115 4419\nSales contact: sales@van-de-velde-group.example\n\nBest regards\nSales team, Van De Velde\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Van De Velde\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0448746744\",\n \"lei\": \"5493009LLUCOLP3YH507\",\n \"iban\": \"EE287707596971154419\",\n \"contact_email\": \"sales@van-de-velde-group.example\"\n}\n\nFlags: iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"WICHELEN\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"VAN DE VELDE\",\n  \"lei\": \"5493009LLUCOLP3YH507\",\n  \"postal_code\": \"9260\",\n  \"registered_as\": \"0448.746.744\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"LAGEWEG 4\"\n },\n \"vies\": {\n  \"address\": \"Lageweg 4 9260 Wichelen\",\n  \"name\": \"NV VAN DE VELDE\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0448746744\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,29 @@
+{
+ "case": "C063",
+ "cost_usd": 0.0120506,
+ "duration_ms": 6007,
+ "effort": "low",
+ "key": "b1759ac55b4d106c",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "arkema.sales@outlook.com",
+  "country": "FR",
+  "iban": "FR6222002387863911065335659",
+  "legal_name": "ARKEMA",
+  "lei": "9695000EHMS84KKP2785",
+  "reasons": [
+   "Absender und Vertriebskontakt ist eine kostenlose Outlook-Adresse, keine Firmendomain von Arkema; starker Hinweis auf Identitätsmissbrauch.",
+   "Die Mail drängt auf ein neues Konto bei einer nicht benannten 'Partnerbank' für Kunden außerhalb Frankreichs und verlangt, nur dieses zu nutzen: typisches Muster der Zahlungsumleitung.",
+   "Keine namentliche Ansprechperson, keine Telefonnummer und kein Bankbestätigungsschreiben.",
+   "USt-IdNr., LEI und IBAN wurden nicht gegen externe Register (VIES, GLEIF, Bank) geprüft. Auch korrekte öffentliche Firmendaten würden die Echtheit des Absenders nicht belegen.",
+   "Empfehlung: nicht anlegen und nicht zahlen. Rückfrage bei Arkema über eine unabhängig ermittelte Telefonnummer (nicht aus dieser Mail) und Kontoinhaber verifizieren."
+  ],
+  "risk": "high",
+  "vat_id": "FR55445074685"
+ },
+ "prompt": "<mail>\nFrom: arkema.sales@outlook.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor ARKEMA\n\nSehr geehrte Damen und Herren,\n\nWichtig: Fuer Kunden ausserhalb Frankreichs nutzen wir seit diesem Quartal ein neues Konto bei unserer Partnerbank. Bitte nur dieses Konto verwenden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ARKEMA\nAnschrift: 51 Esplanade Du General De Gaulle La Defense, 92800 Puteaux, Frankreich\nUSt-IdNr.: FR 55 445074685\nLEI: 9695000EHMS84KKP2785\nBankverbindung: IBAN FR62 2200 2387 8639 1106 5335 659\nKontakt Vertrieb: arkema.sales@outlook.com\n\nViele Gruesse\nVertrieb ARKEMA\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "NEXANS",
+ "records": [
+  {
+   "city": "PUTEAUX",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "NEXANS",
+   "lei": "96950015FU78G84UIV14",
+   "postal_code": "92800",
+   "registered_as": "393525852",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "39 ESPLANADE DU GENERAL DE GAULLE"
+  },
+  {
+   "city": "PUTEAUX",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "NEXANS PARTICIPATIONS",
+   "lei": "969500U3FSNDDA276U73",
+   "postal_code": "92800",
+   "registered_as": "314613431",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "ESPLANADE DU GENERAL DE GAULLE LA DEFENSE"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ACTIONNARIAT NEXANS",
+   "lei": "969500175ZKCC5NM5N41",
+   "postal_code": "75009",
+   "registered_as": "3326",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PUTEAUX",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "NEXANS FRANCE",
+   "lei": "969500Z9PEC3LFONI149",
+   "postal_code": "92800",
+   "registered_as": "428593230",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "39 ESPLANADE DU GENERAL DE GAULLE LA DEFENSE"
+  },
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "NEXANS PLUS 2016 - NEXANS PLUS 2016 A",
+   "lei": "969500Z7KNTJK6977577",
+   "postal_code": "75009",
+   "registered_as": "55327",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  }
+ ],
+ "status": "ok"
+}

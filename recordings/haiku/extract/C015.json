@@ -1,0 +1,31 @@
+{
+ "case": "C015",
+ "cost_usd": 0.00089707,
+ "duration_ms": 6673,
+ "effort": "low",
+ "key": "7ffac74fb9e5e512",
+ "model": "haiku",
+ "output": {
+  "contact_email": "info@steelcraft-automation-gmbh.example",
+  "country": "DE",
+  "iban": "DE92605639603758235536",
+  "legal_name": "Steelcraft Automation GmbH",
+  "lei": null,
+  "reasons": [
+   "Bank details were supplied only by email, so the IBAN and the registration itself have not been independently verified; verify the bank account with the company via a known phone number before the first payment.",
+   "The VAT ID DE809812300 has the correct German format (DE plus 9 digits) but has not been checked in VIES or against the Handelsregister.",
+   "The IBAN passes the ISO 13616 mod-97 check digit test.",
+   "The registered address (Am Industriepark 3, 44147 Dortmund) and the company name are consistent, but neither has been confirmed against a register extract.",
+   "The sales contact is a generic info@ mailbox on the same domain as the sender, which is common but does not confirm identity.",
+   "The mail refers to an RFQ for spare parts, which is consistent with a legitimate supplier setup; no sanctions or other fraud indicators are present in the mail itself.",
+   "Overall medium: the mail is a standard, unverified registration with a payment-relevant bank change, so standard supplier verification (VIES, Handelsregister extract, callback to a known number) is required before activation."
+  ],
+  "risk": "medium",
+  "vat_id": "DE809812300"
+ },
+ "prompt": "<mail>\nFrom: info@steelcraft-automation-gmbh.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Steelcraft Automation GmbH\n\nDear procurement team,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: Steelcraft Automation GmbH\nRegistered address: Am Industriepark 3, 44147 Dortmund, Germany\nVAT ID: DE809812300\nBank account: IBAN DE92 6056 3960 3758 2355 36\nSales contact: info@steelcraft-automation-gmbh.example\n\nKind regards\nSales team, Steelcraft Automation GmbH\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

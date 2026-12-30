@@ -1,0 +1,23 @@
+{
+ "case": "C052",
+ "cost_usd": 0.0086708,
+ "duration_ms": 3316,
+ "effort": "low",
+ "key": "fce63c58e3650c34",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT ID BE0405548486 is valid in VIES but registered to NV DECEUNINCK, Bruggesteenweg 360, 8830 Hooglede, not to Optimetal SA. The applicant is using another company's VAT number.",
+   "The stated address (85 boulevard Pasteur, 8830 Hooglede) does not match the address registered for that VAT ID; only the postcode and town agree.",
+   "No LEI record was found. This is not decisive by itself, but it leaves no independent confirmation that Optimetal SA exists or owns the IBAN BE74 1115 4261 9880.",
+   "The mail presses for quick creation so an order can be placed this month, which is a warning sign for supplier fraud.",
+   "Do not use the bank details or contact data from this mail. If a genuine business relationship is expected, require a new registration with the company's own VAT ID, verified through an independently sourced contact. Consider informing Deceuninck and the internal fraud contact."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@optimetal-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Optimetal SA\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Optimetal SA\nAnschrift: 85 boulevard Pasteur, 8830 Hooglede, Belgien\nUSt-IdNr.: BE 0405.548.486\nBankverbindung: IBAN BE74 1115 4261 9880\nKontakt Vertrieb: commercial@optimetal-sa.example\n\nViele Gruesse\nVertrieb Optimetal SA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Optimetal SA\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0405548486\",\n \"lei\": null,\n \"iban\": \"BE74111542619880\",\n \"contact_email\": \"commercial@optimetal-sa.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Bruggesteenweg 360 8830 Hooglede\",\n  \"name\": \"NV DECEUNINCK\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0405548486\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

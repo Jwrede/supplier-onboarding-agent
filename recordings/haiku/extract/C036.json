@@ -1,0 +1,30 @@
+{
+ "case": "C036",
+ "cost_usd": 0.0013603699999999999,
+ "duration_ms": 11859,
+ "effort": "low",
+ "key": "15f7bd3e2aebabdd",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@seb-sa.example",
+  "country": "FR",
+  "iban": "NL9233756948664754",
+  "legal_name": "Seb Sa",
+  "lei": "969500WP61NBK098AC47",
+  "reasons": [
+   "Registered address is in France (FR), but the bank account is in the Netherlands (NL). The mail says receivables are collected by a 'group treasury' in the Netherlands. This is a payment-diversion pattern, and the record should not be released for payments until verified.",
+   "Verify the bank account independently before creating the record: call back the supplier at a known number (not one from this mail) and confirm the account holder name matches Seb Sa.",
+   "The French VAT ID FR12300349636 passes the French VAT check-key calculation (key 12), so the format and check digit are consistent. It still needs confirmation in the EU VIES system and in the official French company register.",
+   "The IBAN NL92 3375 6948 6647 54 passes the ISO 7064 mod-97 check and has the correct length for NL.",
+   "The LEI 969500WP61NBK098AC47 is well-formed (20 characters) but its check digits were not verified here. It should be checked against the GLEIF database and should match the legal name.",
+   "The sales contact domain (seb-sa.example) matches the sender domain. The company name 'Seb Sa' is generic and the address is unusual ('Chemin Du Moulin Carron Campus Seb'), so the company's existence should be confirmed in the register."
+  ],
+  "risk": "high",
+  "vat_id": "FR12300349636"
+ },
+ "prompt": "<mail>\nFrom: sales@seb-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Seb Sa\n\nDear procurement team,\n\nPlease note that all receivables are collected by our group treasury in Netherlands, so the bank account is held there.\n\nPlease find our company details for your vendor master below.\n\nCompany: Seb Sa\nRegistered address: 112 Chemin Du Moulin Carron Campus Seb, 69130 Ecully, France\nVAT ID: FR12300349636\nLEI: 969500WP61NBK098AC47\nBank account: IBAN NL92 3375 6948 6647 54\nSales contact: sales@seb-sa.example\n\nKind regards\nSales team, Seb Sa\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

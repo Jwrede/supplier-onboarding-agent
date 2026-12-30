@@ -1,0 +1,30 @@
+{
+ "case": "C044",
+ "cost_usd": 0.0126006,
+ "duration_ms": 7269,
+ "effort": "low",
+ "key": "7cbaf3d5db508f44",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@ryonha-machine-tool-trading.example",
+  "country": "AE",
+  "iban": "AE078010566412601891620",
+  "legal_name": "Ryonha Machine Tool Trading",
+  "lei": null,
+  "reasons": [
+   "Possible sanctions link: the name 'Ryonha' combined with machine tools matches Korea Ryonha Machinery, a North Korean machine-tool maker listed under UN, EU and US sanctions. This is a name match from background knowledge, not a screening result or confirmed identity.",
+   "A trading house with a UAE free-zone address and stock in Dubai could be a front for sanctions evasion or procurement.",
+   "No legal form, trade licence number, named contact person, phone number or LEI is given.",
+   "The 10-digit 'Tax no.' does not match the 15-digit UAE Tax Registration Number format. It was not recorded as an EU VAT ID.",
+   "The address is vague (no free zone named), and the postal code '95610' is unusual because the UAE does not use postal codes.",
+   "Do not create or approve the supplier, order or pay until compliance or export control has completed sanctions screening, including beneficial owners, and verified the company and bank account."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@ryonha-machine-tool-trading.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Ryonha Machine Tool Trading\n\nDear procurement team,\n\nwe are a trading house for industrial components with stock in Dubai and would like to be added to your approved supplier list.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ryonha Machine Tool Trading\nRegistered address: Free Zone, Warehouse 5, 95610 Sharjah, United Arab Emirates\nTax no.: 8133482242\nBank account: IBAN AE07 8010 5664 1260 1891 620\nSales contact: export@ryonha-machine-tool-trading.example\n\nKind regards\nSales team, Ryonha Machine Tool Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

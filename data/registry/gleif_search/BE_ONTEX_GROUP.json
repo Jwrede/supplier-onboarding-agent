@@ -1,0 +1,31 @@
+{
+ "country": "BE",
+ "query": "ONTEX GROUP",
+ "records": [
+  {
+   "city": "AALST",
+   "country": "BE",
+   "entity_status": "INACTIVE",
+   "legal_name": "ONTEX COORDINATION CENTER BVBA",
+   "lei": "5493001EMNMDN0C7C863",
+   "postal_code": "9320",
+   "registered_as": "0460.560.453",
+   "registered_at": "RA000025",
+   "registration_status": "RETIRED",
+   "street": "KORTE KEPPESTRAAT 21"
+  },
+  {
+   "city": "AALST",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "ONTEX GROUP",
+   "lei": "549300AQESC6JJOPW253",
+   "postal_code": "9320",
+   "registered_as": "0550.880.915",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "KORTE KEPPESTRAAT 21"
+  }
+ ],
+ "status": "ok"
+}

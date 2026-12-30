@@ -1,0 +1,24 @@
+{
+ "case": "C030",
+ "cost_usd": 0.0008647899999999999,
+ "duration_ms": 6880,
+ "effort": "low",
+ "key": "9a2717b9e667c7c5",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES identifies the VAT number FR32380072520 as valid but registered to 'SAS VALEO MANAGEMENT' at 100 Rue de Courcelles, 75017 Paris. The submitted name 'Ferronex Belgium NV' and address (45 boulevard Pasteur, Paris) do not match, so the registration cannot be tied to the VAT number as submitted.",
+   "The company is described as a Belgian NV but gives a French address and a French VAT ID, which is inconsistent. The country field is FR.",
+   "No LEI was provided and none was found, so there is no independent registry confirmation of the legal entity.",
+   "The only contact is a sales mailbox on the company's own domain. Bank details were supplied by email and are not yet verified.",
+   "This pattern (name mismatch, unverified identity, bank details changed or supplied by email) is a common supplier-impersonation fraud pattern. Do not create the record until it is resolved.",
+   "Required before any decision to approve: confirm the legal entity, VAT ID and IBAN by calling a phone number from an independent source (such as the commercial register, the company's official website, or the buyer who requested the registration), not the numbers in the mail. Also run the ERP duplicate check on the IBAN and VAT ID, and confirm the account holder name matches the legal entity. Consider informing procurement security/fraud contact. If the company cannot prove it is the holder of VAT FR32380072520 or the Belgian NV, reject."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@ferronex-belgium-nv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Ferronex Belgium NV\n\nGood morning,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Ferronex Belgium NV\nRegistered address: 45 boulevard Pasteur, 75017 Paris, France\nVAT ID: FR 32 380072520\nBank account: IBAN FR41 0273 2889 7409 7132 1322 064\nSales contact: commercial@ferronex-belgium-nv.example\n\nSincerely\nSales team, Ferronex Belgium NV\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Ferronex Belgium NV\",\n \"country\": \"FR\",\n \"vat_id\": \"FR32380072520\",\n \"lei\": null,\n \"iban\": \"FR4102732889740971321322064\",\n \"contact_email\": \"commercial@ferronex-belgium-nv.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"100 RUE DE COURCELLES 75017 PARIS\",\n  \"name\": \"SAS VALEO MANAGEMENT\",\n  \"status\": \"valid\",\n  \"vat\": \"FR32380072520\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,55 @@
+{
+ "country": "BE",
+ "query": "DECEUNINCK",
+ "records": [
+  {
+   "city": "IZEGEM",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "KACHTEM REAL ESTATE NV",
+   "lei": "5493009EQ5MLEN7BIQ07",
+   "postal_code": "8870",
+   "registered_as": "0451.186.887",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "LODEWIJK DE RAETLAAN 28"
+  },
+  {
+   "city": "Ardooie",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "DECEUNINCK ZAKENKANTOOR",
+   "lei": "98450012D5C9AADF9418",
+   "postal_code": "8850",
+   "registered_as": "0440.853.221",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Marktplein 17"
+  },
+  {
+   "city": "Hooglede",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "DECEUNINCK",
+   "lei": "549300R6YGQQ24P6WW72",
+   "postal_code": "8830",
+   "registered_as": "0405.548.486",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Bruggesteenweg 360"
+  },
+  {
+   "city": "IZEGEM",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "DECEUNINCK-DEFORCE NV",
+   "lei": "549300CV58P7O9QTZQ91",
+   "postal_code": "8870",
+   "registered_as": "0423.487.746",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "LODEWIJK DE RAETLAAN 28 KACHTEM"
+  }
+ ],
+ "status": "ok"
+}

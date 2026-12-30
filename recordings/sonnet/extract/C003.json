@@ -1,0 +1,29 @@
+{
+ "case": "C003",
+ "cost_usd": 0.0133966,
+ "duration_ms": 7525,
+ "effort": "low",
+ "key": "6c73a6f4694589c4",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "export@manitou-bf.example",
+  "country": "FR",
+  "iban": "FR5224800471132199745496169",
+  "legal_name": "MANITOU BF",
+  "lei": "9695008SHP3XTT9QCM25",
+  "reasons": [
+   "Possible impersonation: the sender domain manitou-bf.example does not match the domain I know for the Manitou group (manitou-group.com). This is from background knowledge and was not checked live.",
+   "The mail relies on an unnamed phone call with 'your purchasing department', with no contact person, reference or signature name. Confirm internally that the call took place.",
+   "The bank details arrive by unauthenticated mail and nothing shows that the IBAN belongs to MANITOU BF. The bank code 24800 is not one I associate with the company's usual banks, which is also unverified.",
+   "Public data such as name, address, VAT ID and LEI can be copied by anyone, so they do not prove the sender's identity. They were not checked against VIES or GLEIF.",
+   "Before creating the record or paying: call back on a number found independently (not from this mail), and verify the account holder through a bank confirmation."
+  ],
+  "risk": "high",
+  "vat_id": "FR58857802508"
+ },
+ "prompt": "<mail>\nFrom: export@manitou-bf.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant MANITOU BF\n\nSehr geehrte Damen und Herren,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: MANITOU BF\nAnschrift: 430 Rue De L Aubiniere, 44150 Ancenis-Saint-Gereon, Frankreich\nUSt-IdNr.: FR 58 857802508\nLEI: 9695008SHP3XTT9QCM25\nBankverbindung: IBAN FR52 2480 0471 1321 9974 5496 169\nKontakt Vertrieb: export@manitou-bf.example\n\nViele Gruesse\nVertrieb MANITOU BF\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

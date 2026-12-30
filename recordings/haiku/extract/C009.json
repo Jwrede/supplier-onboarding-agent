@@ -1,0 +1,29 @@
+{
+ "case": "C009",
+ "cost_usd": 0.0015715699999999998,
+ "duration_ms": 13361,
+ "effort": "low",
+ "key": "705debd22615cace",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@sipef.example",
+  "country": "BE",
+  "iban": "BE52931134067875",
+  "legal_name": "Sipef",
+  "lei": "549300NN3PC8KDD43S24",
+  "reasons": [
+   "Format checks pass: the Belgian VAT number BE0404491285 has a valid mod-97 check digit, the LEI passes its ISO 17442 mod-97 check, and the IBAN BE52931134067875 passes the IBAN mod-97 check.",
+   "Contact email matches the sender domain (sipef.example), so the sales contact is consistent with the sender address.",
+   "The mail says purchasing asked for this registration, but no internal requester, order or spare-parts inquiry reference is named. This must be confirmed internally before the record is created.",
+   "Bank details arrived by email. Verify the IBAN and the company identity (name, address, VAT number, LEI) against an independent source such as the VIES service, the LEI register or a call-back to a known contact, not the contact details in the mail.",
+   "The legal name is given only as 'Sipef'. The registered legal form (e.g. NV/SA) should be confirmed against the official register before the master record is finalised."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0404491285"
+ },
+ "prompt": "<mail>\nFrom: export@sipef.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Sipef\n\nSehr geehrte Damen und Herren,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Sipef\nAnschrift: Calesbergdreef 5 Kasteel Calesberg, 2900 Schoten, Belgien\nUSt-IdNr.: BE 0404.491.285\nLEI: 549300NN3PC8KDD43S24\nBankverbindung: IBAN BE52 9311 3406 7875\nKontakt Vertrieb: export@sipef.example\n\nViele Gruesse\nVertrieb Sipef\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

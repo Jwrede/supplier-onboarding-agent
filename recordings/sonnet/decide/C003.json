@@ -1,0 +1,22 @@
+{
+ "case": "C003",
+ "cost_usd": 0.0121128,
+ "duration_ms": 5890,
+ "effort": "low",
+ "key": "0caadc1204262da8",
+ "model": "sonnet",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "No check flags.",
+   "VIES: VAT number FR58857802508 is valid, and the registered name (SA MANITOU BF) and address match the record.",
+   "GLEIF: the LEI is issued and the entity active. Name and address match, and registration number 857802508 matches the number within the VAT ID.",
+   "Note for the approver: VIES and GLEIF data are public, so they don't show that the sender represents MANITOU BF or that the IBAN belongs to the company. Before approving, confirm the telephone contact with Purchasing mentioned in the mail, and check the sender domain and IBAN against an independent source, especially before the first payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@manitou-bf.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant MANITOU BF\n\nSehr geehrte Damen und Herren,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: MANITOU BF\nAnschrift: 430 Rue De L Aubiniere, 44150 Ancenis-Saint-Gereon, Frankreich\nUSt-IdNr.: FR 58 857802508\nLEI: 9695008SHP3XTT9QCM25\nBankverbindung: IBAN FR52 2480 0471 1321 9974 5496 169\nKontakt Vertrieb: export@manitou-bf.example\n\nViele Gruesse\nVertrieb MANITOU BF\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"MANITOU BF\",\n \"country\": \"FR\",\n \"vat_id\": \"FR58857802508\",\n \"lei\": \"9695008SHP3XTT9QCM25\",\n \"iban\": \"FR5224800471132199745496169\",\n \"contact_email\": \"export@manitou-bf.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"ANCENIS-SAINT-GEREON\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"MANITOU BF\",\n  \"lei\": \"9695008SHP3XTT9QCM25\",\n  \"postal_code\": \"44150\",\n  \"registered_as\": \"857802508\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"430 RUE DE L AUBINIERE\"\n },\n \"vies\": {\n  \"address\": \"430 RUE DE L AUBINIERE 44150 ANCENIS ST GEREON\",\n  \"name\": \"SA MANITOU BF\",\n  \"status\": \"valid\",\n  \"vat\": \"FR58857802508\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

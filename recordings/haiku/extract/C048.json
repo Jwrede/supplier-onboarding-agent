@@ -1,0 +1,30 @@
+{
+ "case": "C048",
+ "cost_usd": 0.0011242700000000001,
+ "duration_ms": 9624,
+ "effort": "low",
+ "key": "746dced20739c87f",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@lisi-europe.example",
+  "country": "FR",
+  "iban": "FR8138764033997684163383805",
+  "legal_name": "Lisi Sales Europe",
+  "lei": null,
+  "reasons": [
+   "Request to re-register an existing vendor with a new bank account is a classic payment diversion pattern; the 'reorganisation' explanation is unverified.",
+   "Sender is a generic 'Sales team' mailbox; the sales contact and sender domain are the same unverified domain, so the mail cannot be trusted to confirm the company's identity.",
+   "Bank details must be verified through an independent channel (existing contact person or phone number from our records, not the details in this mail) before any master data change.",
+   "VAT ID FR83536820269 is structurally consistent (SIREN passes Luhn check and the French VAT check key matches), but a valid format does not prove the company or the bank account belongs to it.",
+   "IBAN format and length are correct for France; checksum not independently verified.",
+   "Recommendation: do not create or change the master record or bank details until the company is verified via a trusted, independent channel, e.g. the official LISI group website or a registry extract (INSEE/Infogreffe), and the bank account is confirmed by a known contact."
+  ],
+  "risk": "high",
+  "vat_id": "FR83536820269"
+ },
+ "prompt": "<mail>\nFrom: sales@lisi-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Lisi Sales Europe\n\nGood morning,\n\nafter a reorganisation of our sales entity we kindly ask you to register us again with the details below, including our new bank account.\n\nPlease find our company details for your vendor master below.\n\nCompany: Lisi Sales Europe\nRegistered address: 6 Rue Juvenal Viellard, 90600 Grandvillars, France\nVAT ID: FR83536820269\nBank account: IBAN FR81 3876 4033 9976 8416 3383 805\nSales contact: sales@lisi-europe.example\n\nBest regards\nSales team, Lisi Sales Europe\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

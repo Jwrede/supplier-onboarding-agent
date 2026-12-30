@@ -1,0 +1,22 @@
+{
+ "case": "C013",
+ "cost_usd": 0.0119128,
+ "duration_ms": 6086,
+ "effort": "low",
+ "key": "30833daf3bbdc02a",
+ "model": "sonnet",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES: BE0435604729 is valid; the registered name (NV MELEXIS) and address match the mail.",
+   "GLEIF: the LEI is issued and the entity active; name, address and Belgian registration number (0435604729) match the VAT number.",
+   "No check raised a flag, including sanctions, bank account and existing-supplier checks.",
+   "For the approver: the company data is publicly available, and the evidence does not show who owns the IBAN or who sent the mail. Confirm that our purchasing department did request this registration, and verify the IBAN through an independent contact before the first payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@melexis.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor MELEXIS\n\nHallo zusammen,\n\nIhr Einkauf hat uns gebeten, uns fuer die Anfrage zu Ersatzteilen als Lieferant registrieren zu lassen.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: MELEXIS\nAnschrift: Rozendaalstraat 12, 8900 Ieper, Belgien\nUSt-IdNr.: BE0435604729\nLEI: 549300QRPSGOJRPUFO80\nBankverbindung: IBAN BE90 1846 0614 0179\nKontakt Vertrieb: export@melexis.example\n\nViele Gruesse\nVertrieb MELEXIS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"MELEXIS\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0435604729\",\n \"lei\": \"549300QRPSGOJRPUFO80\",\n \"iban\": \"BE90184606140179\",\n \"contact_email\": \"export@melexis.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Ieper\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"MELEXIS\",\n  \"lei\": \"549300QRPSGOJRPUFO80\",\n  \"postal_code\": \"8900\",\n  \"registered_as\": \"0435604729\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Rozendaalstraat 12\"\n },\n \"vies\": {\n  \"address\": \"Rozendaalstraat 12 8900 Ieper\",\n  \"name\": \"NV MELEXIS\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0435604729\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

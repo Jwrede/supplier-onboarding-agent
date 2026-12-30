@@ -1,0 +1,22 @@
+{
+ "case": "C033",
+ "cost_usd": 0.007926800000000001,
+ "duration_ms": 2671,
+ "effort": "low",
+ "key": "c9607749fc6c0662",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Sanctions hit: the name \"Yazd Metalurgy Industries\" closely matches the EU consolidated sanctions list alias \"Yazd Metallurgical Industries\" (logical ID 5684). The differences look like a spelling or translation variant.",
+   "The listed name refers to Yazd, a city in Iran, while the applicant gives a Turkish free zone address, a Turkish IBAN and Dubai stock. This pattern is consistent with possible sanctions circumvention, so the different country does not clear the match.",
+   "No VAT ID or LEI was provided, only an unverified Turkish tax number, so identity cannot be independently checked to rule out the match.",
+   "Do not create the record, place orders or make payments. Escalate to the export control / compliance officer to verify against list entry 5684 and decide on any further steps or reporting."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@yazd-metalurgy-industries.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Yazd Metalurgy Industries\n\nDear procurement team,\n\nwe are a trading house for industrial components with stock in Dubai and would like to be added to your approved supplier list.\n\nPlease find our company details for your vendor master below.\n\nCompany: Yazd Metalurgy Industries\nRegistered address: Free Zone, Warehouse 4, 95769 Mersin, Turkey\nTax no.: 7338972463\nBank account: IBAN TR91 2736 5399 4877 5944 6919 36\nSales contact: export@yazd-metalurgy-industries.example\n\nBest regards\nSales team, Yazd Metalurgy Industries\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Yazd Metalurgy Industries\",\n \"country\": \"TR\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"TR912736539948775944691936\",\n \"contact_email\": \"export@yazd-metalurgy-industries.example\"\n}\n\nFlags: vat_missing, lei_missing, sanctions_hit\n\nCheck evidence:\n{\n \"sanctions\": [\n  {\n   \"alias\": \"Yazd Metallurgical Industries\",\n   \"logical_id\": \"5684\"\n  }\n ]\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

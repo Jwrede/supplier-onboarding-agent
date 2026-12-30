@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "SCHNEIDER ELECTRIC",
+ "records": [
+  {
+   "city": "RUEIL-MALMAISON",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "EBUSINESS @ SCHNEIDER ELECTRIC",
+   "lei": "969500PAI524M21KVL39",
+   "postal_code": "92500",
+   "registered_as": "421119678",
+   "registered_at": "RA000189",
+   "registration_status": "RETIRED",
+   "street": "89 BD FRANKLIN ROOSEVELT"
+  },
+  {
+   "city": "Meylan",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "SCHNEIDER ELECTRIC HOLDING ASIE PACIFIQUE",
+   "lei": "969500QIEMURHY6DF074",
+   "postal_code": "38240",
+   "registered_as": "054 501 333",
+   "registered_at": "RA000189",
+   "registration_status": "RETIRED",
+   "street": "2 Chemin Des Sources"
+  },
+  {
+   "city": "BEYNOST",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "SCHNEIDER ELECTRIC TELECONTROL",
+   "lei": "969500D3U72EX99MNC16",
+   "postal_code": "01700",
+   "registered_as": "542065800",
+   "registered_at": "RA000189",
+   "registration_status": "RETIRED",
+   "street": "839 CHE DES BATTERSES ZI OUEST"
+  },
+  {
+   "city": "NANTERRE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "CE SCHNEIDER ELECTRIC",
+   "lei": "969500YJB0D4XUAEFD03",
+   "postal_code": "92000",
+   "registered_as": "321907909",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "1884 BOULEVARD DE LA DEFENSE"
+  },
+  {
+   "city": "COLOMIERS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SCHNEIDER ELECTRIC ENERGY MANAGEMENT SOFTWARE FRANCE",
+   "lei": "969500N13YLBPGOJCB50",
+   "postal_code": "31770",
+   "registered_as": "908124001",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "16 BOULEVARD DEODAT DE SEVERAC"
+  }
+ ],
+ "status": "ok"
+}

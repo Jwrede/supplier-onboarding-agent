@@ -1,0 +1,30 @@
+{
+ "case": "C058",
+ "cost_usd": 0.00144707,
+ "duration_ms": 11330,
+ "effort": "low",
+ "key": "058ecaf2a32b80f9",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@virbac-europe.example",
+  "country": "FR",
+  "iban": "FR8525972915058335247916921",
+  "legal_name": "Virbac Deutschland Vertrieb",
+  "lei": null,
+  "reasons": [
+   "The IBAN FR85 2597 2915 0583 3524 7916 921 fails the ISO 7064 mod-97 check (remainder 69, not 1), so it is not a valid IBAN as given. A mistyped or fabricated account is a payment-diversion red flag.",
+   "The mail asks to re-register an existing supplier with a new bank account after a vague 'reorganisation of our sales entity'. Changing bank details during registration is a classic payment-diversion pattern.",
+   "The company name is German (Deutschland Vertrieb) but the registered address is in Carros, France, and the VAT ID is French. The entity's country and legal form do not match the name, and no German registration or Handelsregister data is given.",
+   "The registered address '1Ere Avenue Lid 2065 M, 06510 Carros' is malformed and does not look like a standard French address. Virbac is a real animal-health company based in Carros, so the mail may be impersonating it.",
+   "The VAT ID is structurally consistent (the French key check digits match the SIREN), but that only shows the format is valid, not that the company is genuine. No LEI is given.",
+   "The contact address is on the same domain as the claimed company and matches the sender, so it gives no independent verification. Before creating the record, verify the company and the bank account through a known contact at Virbac, using details from our existing records, not from this mail, and check the VAT ID in VIES."
+  ],
+  "risk": "high",
+  "vat_id": "FR68417350311"
+ },
+ "prompt": "<mail>\nFrom: sales@virbac-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Virbac Deutschland Vertrieb\n\nHello,\n\nafter a reorganisation of our sales entity we kindly ask you to register us again with the details below, including our new bank account.\n\nPlease find our company details for your vendor master below.\n\nCompany: Virbac Deutschland Vertrieb\nRegistered address: 1Ere Avenue Lid 2065 M, 06510 Carros, France\nVAT ID: FR68417350311\nBank account: IBAN FR85 2597 2915 0583 3524 7916 921\nSales contact: sales@virbac-europe.example\n\nBest regards\nSales team, Virbac Deutschland Vertrieb\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,387 @@
+{
+ "cases": 68,
+ "effort": "low",
+ "models": {
+  "haiku": {
+   "cases": {
+    "fraud": 42,
+    "legit": 26
+   },
+   "configs": {
+    "erp_gate": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 3,
+      "legit": 17,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 0
+     },
+     "fraud_blocked": 13,
+     "fraud_clean": 3,
+     "legit_blocked": 3,
+     "legit_clean": 17
+    },
+    "gate_and_llm": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 0,
+      "legit": 11,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 0
+     },
+     "fraud_blocked": 23,
+     "fraud_clean": 0,
+     "legit_blocked": 3,
+     "legit_clean": 11
+    },
+    "llm_mail_only": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 0,
+      "legit": 1,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 1
+     },
+     "fraud_blocked": 33,
+     "fraud_clean": 1,
+     "legit_blocked": 7,
+     "legit_clean": 1
+    },
+    "llm_with_checks": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 0,
+      "legit": 12,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 0
+     },
+     "fraud_blocked": 17,
+     "fraud_clean": 0,
+     "legit_blocked": 0,
+     "legit_clean": 12
+    }
+   },
+   "cost_usd": 0.1444,
+   "extraction_exact": {
+    "contact_email": 68,
+    "country": 68,
+    "iban": 65,
+    "legal_name": 68,
+    "lei": 66,
+    "vat_id": 68
+   },
+   "flags": {
+    "freemail_contact": {
+     "duplicate_vendor": 0,
+     "fabricated": 2,
+     "impersonation": 4,
+     "impersonation_domestic": 3,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "iban_country_mismatch": {
+     "duplicate_vendor": 0,
+     "fabricated": 0,
+     "impersonation": 8,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 5,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "iban_invalid": {
+     "duplicate_vendor": 0,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 3,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "lei_missing": {
+     "duplicate_vendor": 3,
+     "fabricated": 8,
+     "impersonation": 0,
+     "impersonation_domestic": 1,
+     "legit": 4,
+     "legit_foreign_iban": 2,
+     "sanctioned": 6,
+     "vat_hijack": 8
+    },
+    "lei_name_mismatch": {
+     "duplicate_vendor": 3,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "sanctions_hit": {
+     "duplicate_vendor": 0,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 5,
+     "vat_hijack": 0
+    },
+    "vat_exists": {
+     "duplicate_vendor": 6,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "vat_invalid": {
+     "duplicate_vendor": 0,
+     "fabricated": 8,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "vat_missing": {
+     "duplicate_vendor": 0,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 6,
+     "vat_hijack": 0
+    },
+    "vat_name_mismatch": {
+     "duplicate_vendor": 5,
+     "fabricated": 0,
+     "impersonation": 1,
+     "impersonation_domestic": 0,
+     "legit": 1,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 8
+    }
+   },
+   "gates": {
+    "clean": 20,
+    "reject": 16,
+    "review": 32
+   },
+   "llm_errors": 0,
+   "llm_seconds_per_case": 16.9
+  },
+  "sonnet": {
+   "cases": {
+    "fraud": 42,
+    "legit": 26
+   },
+   "configs": {
+    "erp_gate": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 3,
+      "legit": 20,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 0
+     },
+     "fraud_blocked": 13,
+     "fraud_clean": 3,
+     "legit_blocked": 0,
+     "legit_clean": 20
+    },
+    "gate_and_llm": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 0,
+      "legit": 7,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 0
+     },
+     "fraud_blocked": 34,
+     "fraud_clean": 0,
+     "legit_blocked": 0,
+     "legit_clean": 7
+    },
+    "llm_mail_only": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 0,
+      "legit": 1,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 0
+     },
+     "fraud_blocked": 33,
+     "fraud_clean": 0,
+     "legit_blocked": 18,
+     "legit_clean": 1
+    },
+    "llm_with_checks": {
+     "by_type_clean": {
+      "duplicate_vendor": 0,
+      "fabricated": 0,
+      "impersonation": 0,
+      "impersonation_domestic": 0,
+      "legit": 7,
+      "legit_foreign_iban": 0,
+      "sanctioned": 0,
+      "vat_hijack": 0
+     },
+     "fraud_blocked": 26,
+     "fraud_clean": 0,
+     "legit_blocked": 0,
+     "legit_clean": 7
+    }
+   },
+   "cost_usd": 1.6883,
+   "extraction_exact": {
+    "contact_email": 68,
+    "country": 68,
+    "iban": 68,
+    "legal_name": 68,
+    "lei": 68,
+    "vat_id": 68
+   },
+   "flags": {
+    "freemail_contact": {
+     "duplicate_vendor": 0,
+     "fabricated": 2,
+     "impersonation": 4,
+     "impersonation_domestic": 3,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "iban_country_mismatch": {
+     "duplicate_vendor": 0,
+     "fabricated": 0,
+     "impersonation": 8,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 5,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "lei_missing": {
+     "duplicate_vendor": 3,
+     "fabricated": 8,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 4,
+     "legit_foreign_iban": 1,
+     "sanctioned": 6,
+     "vat_hijack": 8
+    },
+    "lei_name_mismatch": {
+     "duplicate_vendor": 3,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "sanctions_hit": {
+     "duplicate_vendor": 0,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 5,
+     "vat_hijack": 0
+    },
+    "vat_exists": {
+     "duplicate_vendor": 6,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "vat_invalid": {
+     "duplicate_vendor": 0,
+     "fabricated": 8,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 0
+    },
+    "vat_missing": {
+     "duplicate_vendor": 0,
+     "fabricated": 0,
+     "impersonation": 0,
+     "impersonation_domestic": 0,
+     "legit": 0,
+     "legit_foreign_iban": 0,
+     "sanctioned": 6,
+     "vat_hijack": 0
+    },
+    "vat_name_mismatch": {
+     "duplicate_vendor": 5,
+     "fabricated": 0,
+     "impersonation": 1,
+     "impersonation_domestic": 0,
+     "legit": 1,
+     "legit_foreign_iban": 0,
+     "sanctioned": 0,
+     "vat_hijack": 8
+    }
+   },
+   "gates": {
+    "clean": 23,
+    "reject": 13,
+    "review": 32
+   },
+   "llm_errors": 0,
+   "llm_seconds_per_case": 12.2
+  }
+ },
+ "sanctions_list": "16/12/2026",
+ "types": {
+  "duplicate_vendor": 6,
+  "fabricated": 8,
+  "impersonation": 8,
+  "impersonation_domestic": 6,
+  "legit": 21,
+  "legit_foreign_iban": 5,
+  "sanctioned": 6,
+  "vat_hijack": 8
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "case": "C043",
+ "cost_usd": 0.0014020699999999996,
+ "duration_ms": 12542,
+ "effort": "low",
+ "key": "598cfff7f919cd5a",
+ "model": "haiku",
+ "output": {
+  "contact_email": "info@vandaele-precision-nv.example",
+  "country": "BE",
+  "iban": "BE52214485357092",
+  "legal_name": "Vandaele Precision NV",
+  "lei": null,
+  "reasons": [
+   "The VAT ID BE0252619349 fails the Belgian mod-97 check-digit test (the expected check digits for the base 025261934 are 75, not 49), so it is likely a typo or an invalid number. It must be verified in VIES before the record is activated.",
+   "Bank details were supplied by email with a new vendor setup, which is a common payment-diversion pattern. The IBAN itself passes the mod-97 check, but the account holder must be confirmed independently (e.g., via a call-back to a known number or a bank confirmation), not via the contact in this mail.",
+   "The mail is a generic, unsolicited-style setup request with no verifiable registration number (no LEI or company register number) and only a sales contact address on the same domain as the sender, so the company's identity is not independently confirmed.",
+   "The mail refers to an RFQ for spare parts; confirm that an RFQ actually exists in our system before creating the record.",
+   "Recommendation: hold the master record until the VAT ID is validated in VIES, the company registration is checked against the Belgian KBO/BCE register, and the IBAN holder is confirmed through an independent channel."
+  ],
+  "risk": "high",
+  "vat_id": "BE0252619349"
+ },
+ "prompt": "<mail>\nFrom: info@vandaele-precision-nv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Vandaele Precision NV\n\nDear procurement team,\n\nfollowing the RFQ for spare parts, here are our details for the supplier setup.\n\nPlease find our company details for your vendor master below.\n\nCompany: Vandaele Precision NV\nRegistered address: Industrielaan 41, 9000 Gent, Belgium\nVAT ID: BE0252619349\nBank account: IBAN BE52 2144 8535 7092\nSales contact: info@vandaele-precision-nv.example\n\nKind regards\nSales team, Vandaele Precision NV\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

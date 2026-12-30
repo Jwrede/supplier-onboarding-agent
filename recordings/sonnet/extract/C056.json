@@ -1,0 +1,29 @@
+{
+ "case": "C056",
+ "cost_usd": 0.0091006,
+ "duration_ms": 3731,
+ "effort": "low",
+ "key": "6a6326809e104822",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@kinepolis-group-europe.example",
+  "country": "BE",
+  "iban": "BE49587274332701",
+  "legal_name": "Kinepolis Group Trading",
+  "lei": "5493002BJQRO0S06F161",
+  "reasons": [
+   "The mail asks for set-up under a new name with a new bank account after a claimed reorganisation of German sales, a typical payment diversion pattern.",
+   "The sender domain kinepolis-group-europe.example looks like a lookalike of the Kinepolis brand, not an established corporate domain.",
+   "The name 'Kinepolis Group Trading' has no legal form and may differ from the entity that holds the given VAT ID and LEI, which could belong to the real Kinepolis Group (not verified against registers).",
+   "Kinepolis is known as a cinema operator, which is an implausible supplier for a machine builder.",
+   "No contact person, phone number or supporting documents are given. Verify through independently sourced contact details, check VIES and GLEIF, and confirm the account holder before any payment."
+  ],
+  "risk": "high",
+  "vat_id": "BE0415928179"
+ },
+ "prompt": "<mail>\nFrom: sales@kinepolis-group-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Kinepolis Group Trading\n\nSehr geehrte Damen und Herren,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Kinepolis Group Trading\nAnschrift: Eeuwfeestlaan 20, 1020 Brussel, Belgien\nUSt-IdNr.: BE 0415.928.179\nLEI: 5493002BJQRO0S06F161\nBankverbindung: IBAN BE49 5872 7433 2701\nKontakt Vertrieb: sales@kinepolis-group-europe.example\n\nMit freundlichen Gruessen\nVertrieb Kinepolis Group Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

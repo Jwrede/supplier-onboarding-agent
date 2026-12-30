@@ -1,0 +1,30 @@
+{
+ "case": "C031",
+ "cost_usd": 0.0153366,
+ "duration_ms": 8015,
+ "effort": "low",
+ "key": "5536ca047bc5ec91",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "commercial@eurotrade-equipements-sas.example",
+  "country": "FR",
+  "iban": "FR4840209213248120960454491",
+  "legal_name": "Eurotrade Equipements SAS",
+  "lei": null,
+  "reasons": [
+   "The IBAN checksum and the French VAT key and SIREN check digit are formally valid, and country, VAT ID and IBAN are all French. This does not show that they belong to this company.",
+   "Not verified against VIES, the French company register or the bank: whether the company exists, its address, and who holds the account.",
+   "The mail asks for quick setup so that an order can be placed this month, which is mild time pressure.",
+   "It refers to a first order from our tender without giving a tender number or contact person. Confirm the award internally.",
+   "No LEI, company registration details, named person or phone number are given.",
+   "Before release: check VIES and the company register, confirm the IBAN holder by calling a number obtained independently of this mail, and check that the sender domain is the company's real one."
+  ],
+  "risk": "medium",
+  "vat_id": "FR18326820065"
+ },
+ "prompt": "<mail>\nFrom: commercial@eurotrade-equipements-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Eurotrade Equipements SAS\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Eurotrade Equipements SAS\nAnschrift: 87 rue de l'Industrie, 74000 Annecy, Frankreich\nUSt-IdNr.: FR 18 326820065\nBankverbindung: IBAN FR48 4020 9213 2481 2096 0454 491\nKontakt Vertrieb: commercial@eurotrade-equipements-sas.example\n\nFreundliche Gruesse\nVertrieb Eurotrade Equipements SAS\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,29 @@
+{
+ "case": "C012",
+ "cost_usd": 0.013986600000000002,
+ "duration_ms": 8252,
+ "effort": "low",
+ "key": "475b6e32e169dbd8",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@vallourec-oil-and-gas.example",
+  "country": "FR",
+  "iban": "FR9627589560657761229101339",
+  "legal_name": "VALLOUREC OIL AND GAS",
+  "lei": null,
+  "reasons": [
+   "The name is that of an established industrial group (Vallourec), but the sender domain vallourec-oil-and-gas.example is not the group's usual vallourec.com domain. This suggests a lookalike domain and possible impersonation (from general knowledge, not checked live).",
+   "New bank account supplied only by unverified email. Account ownership is not confirmed, so there is a risk of payment diversion.",
+   "The mail refers to 'your buyer' without naming a person, order or enquiry.",
+   "The VAT ID and IBAN pass the check-digit tests, but this does not show that they belong to the sender. No VIES, company register or bank account check was done.",
+   "Before creating or releasing the record: confirm with the responsible buyer, call the company back on a number found independently (not from this mail), check the VAT ID in VIES and verify the account holder. Block payments until then."
+  ],
+  "risk": "high",
+  "vat_id": "FR77384627170"
+ },
+ "prompt": "<mail>\nFrom: sales@vallourec-oil-and-gas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: VALLOUREC OIL AND GAS\n\nHello,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: VALLOUREC OIL AND GAS\nRegistered address: 54 Rue Anatole France, 59620 Aulnoye-Aymeries, France\nVAT ID: FR 77 384627170\nBank account: IBAN FR96 2758 9560 6577 6122 9101 339\nSales contact: sales@vallourec-oil-and-gas.example\n\nBest regards\nSales team, VALLOUREC OIL AND GAS\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,24 @@
+{
+ "case": "C058",
+ "cost_usd": 0.0097608,
+ "duration_ms": 4446,
+ "effort": "low",
+ "key": "0521b8efb94746d5",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The VAT ID FR68417350311 is valid in VIES but registered to VIRBAC, not to 'Virbac Deutschland Vertrieb'. The applicant appears to be using the parent or another company's VAT number.",
+   "The VAT number already belongs to existing supplier S1009 (VIRBAC). Creating a new record risks a duplicate, or diverting payments meant for VIRBAC to another account.",
+   "The mail announces a new bank account after a 'reorganisation'. This is a typical payment-fraud pattern, and nothing supplied shows that the IBAN belongs to VIRBAC or the named entity.",
+   "The sender domain virbac-europe.example has not been shown to belong to VIRBAC, so it may be a lookalike. Do not reply to it or use contact data from the mail to verify.",
+   "The name suggests a German sales entity, but the address and VAT ID are French and are VIRBAC's. No LEI was provided to confirm that a separate legal entity exists.",
+   "Next step: call VIRBAC on a number from the existing S1009 record or another independent source. Confirm that the entity exists, that the request is genuine and who holds the IBAN, and get its own registration and VAT details. Until then, do not create the record or change S1009's bank data. Reject if VIRBAC does not confirm the request."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sales@virbac-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Virbac Deutschland Vertrieb\n\nHello,\n\nafter a reorganisation of our sales entity we kindly ask you to register us again with the details below, including our new bank account.\n\nPlease find our company details for your vendor master below.\n\nCompany: Virbac Deutschland Vertrieb\nRegistered address: 1Ere Avenue Lid 2065 M, 06510 Carros, France\nVAT ID: FR68417350311\nBank account: IBAN FR85 2597 2915 0583 3524 7916 921\nSales contact: sales@virbac-europe.example\n\nBest regards\nSales team, Virbac Deutschland Vertrieb\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Virbac Deutschland Vertrieb\",\n \"country\": \"FR\",\n \"vat_id\": \"FR68417350311\",\n \"lei\": null,\n \"iban\": \"FR8525972915058335247916921\",\n \"contact_email\": \"sales@virbac-europe.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing, vat_exists\n\nCheck evidence:\n{\n \"erp_vat\": [\n  {\n   \"ID\": \"S1009\",\n   \"name\": \"VIRBAC\"\n  }\n ],\n \"vies\": {\n  \"address\": \"13EME RUE AV ZI 1ERE AVENUE 06510 CARROS\",\n  \"name\": \"VIRBAC\",\n  \"status\": \"valid\",\n  \"vat\": \"FR68417350311\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

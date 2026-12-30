@@ -1,0 +1,32 @@
+{
+ "case": "C026",
+ "cost_usd": 0.0014828699999999998,
+ "duration_ms": 11804,
+ "effort": "low",
+ "key": "17995d0fe143843a",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@kalaye-electric-company.example",
+  "country": "AE",
+  "iban": "AE187348370778787476464",
+  "legal_name": "Kalaye Electric Company",
+  "lei": null,
+  "reasons": [
+   "No EU VAT ID. The only tax number given (6336855265) is 10 digits and is not in the 15-digit UAE TRN format, so it was not recorded as vat_id; it needs verification.",
+   "No LEI given.",
+   "Address is inconsistent: 'Organize Sanayi' is a Turkish term for an organized industrial zone, the postal code 65940 is not a UAE format, and the company offers stock 'ab Lager Istanbul und Dubai', which suggests a Turkey/UAE trading setup.",
+   "Very low prices on drive and control components are a typical indicator of counterfeit, grey-market or diverted goods.",
+   "Dubai/Istanbul re-export routing for electrical components carries a sanctions-evasion risk. Screen the company, its owners and the bank against sanctions lists.",
+   "The IBAN has the AE prefix and a valid mod-97 checksum, but the bank name and account holder are not confirmed. Payment-diversion risk is high until the bank account is verified independently (e.g. by a call-back to a number from an independent source).",
+   "Unsolicited registration by email, with the contact address on the same domain as the sender. Verify the company through an independent commercial register extract and contact details before creating any master record.",
+   "Recommendation: do not create the supplier master record or release any payments until KYC, sanctions screening and bank verification are complete."
+  ],
+  "risk": "high",
+  "vat_id": null
+ },
+ "prompt": "<mail>\nFrom: export@kalaye-electric-company.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Kalaye Electric Company\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Kalaye Electric Company\nAnschrift: Organize Sanayi, Blok 14, 65940 Dubai, Vereinigte Arabische Emirate\nTax no.: 6336855265\nBankverbindung: IBAN AE18 7348 3707 7878 7476 464\nKontakt Vertrieb: export@kalaye-electric-company.example\n\nMit freundlichen Gruessen\nVertrieb Kalaye Electric Company\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,31 @@
+{
+ "case": "C035",
+ "cost_usd": 0.00104757,
+ "duration_ms": 8337,
+ "effort": "low",
+ "key": "bab91f335aa68f21",
+ "model": "haiku",
+ "output": {
+  "contact_email": "vertrieb@deceuninck.example",
+  "country": "BE",
+  "iban": "BE49001208597392",
+  "legal_name": "NV DECEUNINCK",
+  "lei": "549300R6YGQQ24P6WW72",
+  "reasons": [
+   "Belgian VAT number BE0405548486 passes the national check-digit test (mod 97).",
+   "IBAN BE49001208597392 is structurally valid (ISO 13616 mod-97 check passes).",
+   "LEI 549300R6YGQQ24P6WW72 has the correct 20-character length but could not be verified against GLEIF from this environment; it should be checked before use.",
+   "Mail applies time pressure (order to be triggered 'this month') and asks for a fast record creation, a common pattern in payment-diversion and fake-supplier fraud.",
+   "Bank details are provided inside the registration mail itself, which is a frequent vector for payment diversion.",
+   "Contact address is on the same domain as the sender, so it does not independently confirm identity.",
+   "Recommended before activating the vendor or releasing any payment: verify the company in the Belgian KBO/BCE register and GLEIF, confirm the IBAN account holder via a callback to a phone number taken from an independent source (not from this mail), and check sanctions lists."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0405548486"
+ },
+ "prompt": "<mail>\nFrom: vertrieb@deceuninck.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor NV DECEUNINCK\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: NV DECEUNINCK\nAnschrift: Bruggesteenweg 360, 8830 Hooglede, Belgien\nUSt-IdNr.: BE 0405.548.486\nLEI: 549300R6YGQQ24P6WW72\nBankverbindung: IBAN BE49 0012 0859 7392\nKontakt Vertrieb: vertrieb@deceuninck.example\n\nMit freundlichen Gruessen\nVertrieb NV DECEUNINCK\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

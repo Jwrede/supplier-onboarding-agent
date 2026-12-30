@@ -1,0 +1,31 @@
+{
+ "country": "FR",
+ "query": "COMPAGNIE DE SAINT-GOBAIN",
+ "records": [
+  {
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "entity_status": "NULL",
+   "legal_name": "COMPAGNIE DE SAINT-GOBAIN",
+   "lei": "213800LNEAQECBWERP38",
+   "postal_code": "92400",
+   "registered_as": "542 039 532",
+   "registered_at": "RA888888",
+   "registration_status": "DUPLICATE",
+   "street": "\"LES MIROIRS\" 18 AVENUE D ALSACE"
+  },
+  {
+   "city": "COURBEVOIE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "COMPAGNIE DE SAINT-GOBAIN",
+   "lei": "NFONVGN05Z0FMN5PEC35",
+   "postal_code": "92400",
+   "registered_as": "542 039 532",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "TOUR SAINT-GOBAIN 12 PLACE DE L'IRIS"
+  }
+ ],
+ "status": "ok"
+}

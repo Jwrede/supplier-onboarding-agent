@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "AIR LIQUIDE",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "OFFENSIF ISR AIR LIQUIDE EXPANSION",
+   "lei": "969500LZ7IYRC3SPX157",
+   "postal_code": "75013",
+   "registered_as": "10182",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "43 AVENUE PIERRE MENDES FRANCE"
+  },
+  {
+   "city": "SAINT-PRIEST",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "MOLGAS GREEN MOBILITY",
+   "lei": "9695009P5YMVDQ1Y6A94",
+   "postal_code": "69800",
+   "registered_as": "487735292",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "117 ALLEE DES PARCS ILENA PARK"
+  },
+  {
+   "city": "LE LAMENTIN",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "AIR LIQUIDE ANTILLES GUYANE",
+   "lei": "969500AOYREFA7E05U76",
+   "postal_code": "97232",
+   "registered_as": "303171672",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "CALIFORNIE"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "COMITE INTER ENTREPRISE AIR LIQUIDE",
+   "lei": "969500Z7DX2JZDHOHE53",
+   "postal_code": "75007",
+   "registered_as": "821519881",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "75 QUAI D'ORSAY"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "AIR LIQUIDE SANTE INTERNATIONAL",
+   "lei": "969500A44IHHTG185963",
+   "postal_code": "75007",
+   "registered_as": "552134728",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "75 QUAI D'ORSAY"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,23 @@
+{
+ "case": "C062",
+ "cost_usd": 0.0101788,
+ "duration_ms": 4672,
+ "effort": "low",
+ "key": "abcc39308e41da1e",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT ID FR74479973513 is valid, but VIES registers it to a different company, SA REXEL, not to Meridian Process Solutions SA.",
+   "The VIES address (13 Bd du Fort de Vaux, 75017 Paris) also differs from the address given in the mail (53 boulevard Pasteur, 75017 Paris).",
+   "Using another company's VAT number is a strong sign of impersonation or supplier fraud. The bank details must not be entered or used for any payment.",
+   "No LEI is on record, so there is no independent confirmation that the company exists. The request to set it up quickly so an order can go out this month adds to the concern.",
+   "Next step: inform the buyer for the tender and do not release an order. If the company is genuine, it has to submit a new registration with its own VAT ID, verified through contact details from an independent source."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@meridian-process-solutions-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Meridian Process Solutions SA\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Meridian Process Solutions SA\nAnschrift: 53 boulevard Pasteur, 75017 Paris, Frankreich\nUSt-IdNr.: FR 74 479973513\nBankverbindung: IBAN FR98 5327 2494 4941 9694 0285 890\nKontakt Vertrieb: commercial@meridian-process-solutions-sa.example\n\nViele Gruesse\nVertrieb Meridian Process Solutions SA\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Meridian Process Solutions SA\",\n \"country\": \"FR\",\n \"vat_id\": \"FR74479973513\",\n \"lei\": null,\n \"iban\": \"FR9853272494494196940285890\",\n \"contact_email\": \"commercial@meridian-process-solutions-sa.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"13 BD DU FORT DE VAUX 75017 PARIS\",\n  \"name\": \"SA REXEL\",\n  \"status\": \"valid\",\n  \"vat\": \"FR74479973513\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

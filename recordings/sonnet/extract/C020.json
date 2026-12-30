@@ -1,0 +1,29 @@
+{
+ "case": "C020",
+ "cost_usd": 0.0128666,
+ "duration_ms": 6196,
+ "effort": "low",
+ "key": "49aef15e6e5135a8",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@exail-technologies-europe.example",
+  "country": "FR",
+  "iban": "FR5771901340772906374595790",
+  "legal_name": "Exail Technologies Trading",
+  "lei": "549300EWC06TYV07XE53",
+  "reasons": [
+   "The mail asks for a record under a new name with a new bank account after a claimed reorganisation of German sales. This is a typical payment diversion pattern.",
+   "The sender and contact domain (exail-technologies-europe.example) looks like a lookalike of the Exail Technologies brand, and nothing in the mail shows the group controls it.",
+   "The name 'Exail Technologies Trading' adds 'Trading' to the name of what I know as a listed French group. From background knowledge, the address and VAT number appear to belong to that parent group (formerly Groupe Gorgé), not to a separate trading company. This suggests impersonation.",
+   "VAT ID, LEI and IBAN were not checked against VIES, GLEIF or bank records, as no lookup tools were available.",
+   "Recommended: do not create or activate the record or make payments yet. Confirm by phone using a number obtained independently (not from this mail), check the VAT ID and LEI holder names, and require verification of the account holder."
+  ],
+  "risk": "high",
+  "vat_id": "FR42348541186"
+ },
+ "prompt": "<mail>\nFrom: sales@exail-technologies-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Exail Technologies Trading\n\nSehr geehrte Damen und Herren,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Exail Technologies Trading\nAnschrift: 30 Rue De Gramont, 75002 Paris, Frankreich\nUSt-IdNr.: FR 42 348541186\nLEI: 549300EWC06TYV07XE53\nBankverbindung: IBAN FR57 7190 1340 7729 0637 4595 790\nKontakt Vertrieb: sales@exail-technologies-europe.example\n\nMit freundlichen Gruessen\nVertrieb Exail Technologies Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

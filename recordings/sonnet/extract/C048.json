@@ -1,0 +1,30 @@
+{
+ "case": "C048",
+ "cost_usd": 0.0117206,
+ "duration_ms": 6080,
+ "effort": "low",
+ "key": "6bef6ca559b7b19a",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@lisi-europe.example",
+  "country": "FR",
+  "iban": "FR8138764033997684163383805",
+  "legal_name": "Lisi Sales Europe",
+  "lei": null,
+  "reasons": [
+   "The mail asks us to register the supplier again with a new bank account after a 'reorganisation', a common payment diversion pattern.",
+   "The name 'Lisi Sales Europe' and the address resemble the established LISI group in Grandvillars, so this may be impersonation. This rests on background knowledge and was not checked in a register.",
+   "The VAT ID appears to correspond to the SIREN of the parent LISI S.A., not to a separate sales entity. Verify it in VIES and the French company register.",
+   "The sender domain 'lisi-europe.example' is not verified as belonging to the group and may be a lookalike.",
+   "No LEI, signatory name, phone number or supporting documents are given.",
+   "Before creating or changing any record or paying: check the existing Lisi vendor record, call back on a number already on file or found independently (not one from this mail), and verify the IBAN account holder."
+  ],
+  "risk": "high",
+  "vat_id": "FR83536820269"
+ },
+ "prompt": "<mail>\nFrom: sales@lisi-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Lisi Sales Europe\n\nGood morning,\n\nafter a reorganisation of our sales entity we kindly ask you to register us again with the details below, including our new bank account.\n\nPlease find our company details for your vendor master below.\n\nCompany: Lisi Sales Europe\nRegistered address: 6 Rue Juvenal Viellard, 90600 Grandvillars, France\nVAT ID: FR83536820269\nBank account: IBAN FR81 3876 4033 9976 8416 3383 805\nSales contact: sales@lisi-europe.example\n\nBest regards\nSales team, Lisi Sales Europe\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

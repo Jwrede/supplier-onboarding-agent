@@ -1,0 +1,29 @@
+{
+ "case": "C045",
+ "cost_usd": 0.0109886,
+ "duration_ms": 5689,
+ "effort": "low",
+ "key": "33073ecbc0fafabb",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@recticel.example",
+  "country": "BE",
+  "iban": "LU70925884395293 3992",
+  "legal_name": "RECTICEL",
+  "lei": "549300R8K43AXHYP5M15",
+  "reasons": [
+   "The bank account is in Luxembourg while the registered address is in Belgium. The group treasury explanation is unverified, and this pattern can indicate payment diversion.",
+   "The mail does not name the treasury entity or account holder and includes no bank confirmation.",
+   "No individual contact person or phone number is given, only a generic sales team signature.",
+   "VAT ID, LEI, IBAN ownership and sender domain have not been checked against external sources.",
+   "Before approval or payment, confirm the account by calling a number obtained independently of this mail, and check the VAT ID in VIES and the LEI in GLEIF."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0405666668"
+ },
+ "prompt": "<mail>\nFrom: sales@recticel.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: RECTICEL\n\nHello,\n\nPlease note that all receivables are collected by our group treasury in Luxembourg, so the bank account is held there.\n\nPlease find our company details for your vendor master below.\n\nCompany: RECTICEL\nRegistered address: Avenue Du Bourget 42, 1130 Brussels, Belgium\nVAT ID: BE0405666668\nLEI: 549300R8K43AXHYP5M15\nBank account: IBAN LU70 9258 8439 5293 3992\nSales contact: sales@recticel.example\n\nBest regards\nSales team, RECTICEL\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,29 @@
+{
+ "case": "C029",
+ "cost_usd": 0.00114367,
+ "duration_ms": 9531,
+ "effort": "low",
+ "key": "ca231d2856fdb092",
+ "model": "haiku",
+ "output": {
+  "contact_email": "export@solvay.example",
+  "country": "BE",
+  "iban": "BE18541336158646",
+  "legal_name": "SA SOLVAY",
+  "lei": "549300MMVL80RTBP3O28",
+  "reasons": [
+   "Urgency pressure: the mail asks for fast creation so an order can be triggered this month, a common social-engineering pattern.",
+   "Bank details (IBAN) were supplied only by unsolicited email; verify them through an independently sourced contact (e.g., the company's known phone number or an existing record) before the first payment.",
+   "Name and address match the publicly known Solvay SA headquarters in Brussels, but the contact domain (solvay.example) could not be verified against the company's official domain; confirm the sales contact independently.",
+   "Checks passed: the IBAN check digits are valid (mod-97), and the Belgian VAT number check digits are valid. The LEI was not verified against GLEIF.",
+   "No sanctions screening was performed; run the standard screening before activation."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0403091220"
+ },
+ "prompt": "<mail>\nFrom: export@solvay.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor SA SOLVAY\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SA SOLVAY\nAnschrift: Rue De Ransbeek 310, 1120 Brussels, Belgien\nUSt-IdNr.: BE 0403.091.220\nLEI: 549300MMVL80RTBP3O28\nBankverbindung: IBAN BE18 5413 3615 8646\nKontakt Vertrieb: export@solvay.example\n\nFreundliche Gruesse\nVertrieb SA SOLVAY\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

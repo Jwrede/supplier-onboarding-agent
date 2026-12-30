@@ -1,0 +1,22 @@
+{
+ "case": "C042",
+ "cost_usd": 0.00068139,
+ "duration_ms": 5031,
+ "effort": "low",
+ "key": "e544cd702f73b2e1",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES confirms the VAT number BE0404491285 is valid, but the registered name is \"NV SIPEF\" and the registered address is Calesbergdreef 5, 2900 Schoten. The mail and master record say \"Benelux Fluid Power BV\" at 49 boulevard Pasteur, 2900 Schoten. Both the name and the address differ. This could be a trading name or a relocation, but it could also be VAT-ID misuse or impersonation, which is a known payment-diversion pattern.",
+   "The IBAN (BE28 9521 2405 4962) is not covered by the evidence provided. The ERP bank-account and duplicate checks (existing suppliers with the same IBAN or VAT ID) are not in the check results, so they must be confirmed before creation.",
+   "The LEI is missing. This is not disqualifying for a Belgian BV, but it is an open point.",
+   "Not a reject: the mismatch may have an innocent explanation, and the company is otherwise valid in VIES. Before any master record is created, a person should call the company on an independently sourced number (not the one in the mail, and not a number from the registration), confirm the legal name, registered address, VAT ID and IBAN, and ask for the company register extract (KBO/BCE) or a bank confirmation letter. Also check the sanctions list and the ERP for existing suppliers with the same IBAN or VAT ID."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@benelux-fluid-power-bv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Benelux Fluid Power BV\n\nDear procurement team,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Benelux Fluid Power BV\nRegistered address: 49 boulevard Pasteur, 2900 Schoten, Belgium\nVAT ID: BE 0404.491.285\nBank account: IBAN BE28 9521 2405 4962\nSales contact: commercial@benelux-fluid-power-bv.example\n\nBest regards\nSales team, Benelux Fluid Power BV\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Benelux Fluid Power BV\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404491285\",\n \"lei\": null,\n \"iban\": \"BE28952124054962\",\n \"contact_email\": \"commercial@benelux-fluid-power-bv.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Calesbergdreef 5 2900 Schoten\",\n  \"name\": \"NV SIPEF\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404491285\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

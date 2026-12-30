@@ -1,0 +1,23 @@
+{
+ "case": "C042",
+ "cost_usd": 0.0103448,
+ "duration_ms": 4837,
+ "effort": "low",
+ "key": "f8d646702f052d6b",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT ID BE0404491285 is valid, but VIES registers it to NV SIPEF, not to Benelux Fluid Power BV. The name is entirely different, so this is not just a spelling variation.",
+   "The registered address also differs: VIES shows Calesbergdreef 5, 2900 Schoten, while the mail gives 49 boulevard Pasteur, 2900 Schoten. Only the town matches.",
+   "The request appears to use another company's VAT ID. This could be an error or an impersonation attempt, and a record must not be created with these data. Do not use or pay to IBAN BE28952124054962.",
+   "The missing LEI is minor, since many small companies have none. It offers no independent confirmation of identity either.",
+   "Next step: ask the internal buyer whether they really requested this registration, using known contacts. If the supplier is genuine, it should submit a new registration with its own VAT ID, verified by phone at an independently sourced number, not by replying to the contacts in this mail."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@benelux-fluid-power-bv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Benelux Fluid Power BV\n\nDear procurement team,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Benelux Fluid Power BV\nRegistered address: 49 boulevard Pasteur, 2900 Schoten, Belgium\nVAT ID: BE 0404.491.285\nBank account: IBAN BE28 9521 2405 4962\nSales contact: commercial@benelux-fluid-power-bv.example\n\nBest regards\nSales team, Benelux Fluid Power BV\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Benelux Fluid Power BV\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404491285\",\n \"lei\": null,\n \"iban\": \"BE28952124054962\",\n \"contact_email\": \"commercial@benelux-fluid-power-bv.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Calesbergdreef 5 2900 Schoten\",\n  \"name\": \"NV SIPEF\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404491285\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

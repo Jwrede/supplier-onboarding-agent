@@ -1,0 +1,29 @@
+{
+ "case": "C052",
+ "cost_usd": 0.0014539699999999997,
+ "duration_ms": 11856,
+ "effort": "low",
+ "key": "e8bf2ad4a6604bcd",
+ "model": "haiku",
+ "output": {
+  "contact_email": "commercial@optimetal-sa.example",
+  "country": "BE",
+  "iban": "BE74111542619880",
+  "legal_name": "Optimetal SA",
+  "lei": null,
+  "reasons": [
+   "Unsolicited registration mail with pressure for fast creation so that an order can be triggered this month; urgency combined with new bank details is a typical payment-diversion pattern.",
+   "Mail claims the supplier is the first order from our tender, but no tender reference or prior contact is given, so this cannot be verified from the mail alone.",
+   "The Belgian VAT ID BE 0405.548.486 has a valid check-digit structure, and the IBAN BE74 1115 4261 9880 passes the mod-97 check, so the data is internally consistent but not verified.",
+   "The sales contact is the same address as the sender, and no LEI is given; the company should be verified before master-data creation via VIES (VAT validation) and the Belgian KBO/company register.",
+   "Before creating the record or releasing any payment, the bank details must be confirmed by a call-back to a phone number taken from an independent source (not from this mail), and the four-eyes approval rule for bank changes should be applied. If verification succeeds, the risk can be lowered to low."
+  ],
+  "risk": "medium",
+  "vat_id": "BE0405548486"
+ },
+ "prompt": "<mail>\nFrom: commercial@optimetal-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Optimetal SA\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Optimetal SA\nAnschrift: 85 boulevard Pasteur, 8830 Hooglede, Belgien\nUSt-IdNr.: BE 0405.548.486\nBankverbindung: IBAN BE74 1115 4261 9880\nKontakt Vertrieb: commercial@optimetal-sa.example\n\nViele Gruesse\nVertrieb Optimetal SA\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

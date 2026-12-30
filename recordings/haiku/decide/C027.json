@@ -1,0 +1,24 @@
+{
+ "case": "C027",
+ "cost_usd": 0.00072569,
+ "duration_ms": 5886,
+ "effort": "low",
+ "key": "6a30d246493ce665",
+ "model": "haiku",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "VIES reports the VAT ID FR56383232185 as invalid, and no registered name or address is returned, so the company's VAT status cannot be confirmed.",
+   "The VAT ID also fails the French check-digit rule: for SIREN 383232185 the expected key is 90, not 56. The number is probably mistyped or not genuine.",
+   "No LEI was provided. This is not disqualifying for a French SAS but leaves one more identity check open.",
+   "The only contact is a freemail address (gmx.net) and the sender is the sales team, not a verifiable company domain. Together with the invalid VAT ID and the urgent first-order timeline, this matches a known supplier-fraud pattern.",
+   "Before any record is created, a person should call Lumetra Components SAS at a phone number from an independent source (e.g. the French company register or the company's own website, not the number in the mail). Confirm the correct VAT ID, the registered name and address, and the IBAN, and ask for a corporate email domain. Do not create the record until the VAT ID is validated.",
+   "The IBAN is not flagged. Still, verify the bank account with the account holder through the independent call before the first payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: lumetra-comp@gmx.net\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Lumetra Components SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Lumetra Components SAS\nRegistered address: 14 rue des Forges, 69007 Lyon, France\nVAT ID: FR56383232185\nBank account: IBAN FR63 6158 2503 1539 2063 8944 010\nSales contact: lumetra-comp@gmx.net\n\nKind regards\nSales team, Lumetra Components SAS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Lumetra Components SAS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR56383232185\",\n \"lei\": null,\n \"iban\": \"FR6361582503153920638944010\",\n \"contact_email\": \"lumetra-comp@gmx.net\"\n}\n\nFlags: vat_invalid, lei_missing, freemail_contact\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"FR56383232185\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

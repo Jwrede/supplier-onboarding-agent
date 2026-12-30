@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "SOPRA STERIA",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SOPRA STERIA ACTIONS",
+   "lei": "96950004ADJ5PMKIBN71",
+   "postal_code": "75015",
+   "registered_as": "55255",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "91 BOULEVARD PASTEUR 91 A 93"
+  },
+  {
+   "city": "ANNECY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SOPRA STERIA GROUP",
+   "lei": "96950020QIOHAAK9V551",
+   "postal_code": "74000",
+   "registered_as": "326820065",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "3 RUE DU PRE FAUCON PAE DES GLAISINS"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "SOPRA STERIA ACTIONNARIAT PEE",
+   "lei": "969500ATJ9PQO87XJ984",
+   "postal_code": "75015",
+   "registered_as": "50574",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "SOPRA STERIA ACTIONS RELAIS 2018",
+   "lei": "969500KTUGSA0KBLMC57",
+   "postal_code": "75015",
+   "registered_as": "60343",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "SOPRA STERIA ACTIONS RELAIS 2017",
+   "lei": "9695001KLF17VM6IGQ40",
+   "postal_code": "75015",
+   "registered_as": "57661",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  }
+ ],
+ "status": "ok"
+}

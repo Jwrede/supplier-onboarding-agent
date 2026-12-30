@@ -1,0 +1,28 @@
+{
+ "case": "C019",
+ "cost_usd": 0.0078846,
+ "duration_ms": 3178,
+ "effort": "low",
+ "key": "41d53401dc6e3228",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "commercial@technova-industrie-sas.example",
+  "country": "FR",
+  "iban": "FR2935718211192978221615985",
+  "legal_name": "Technova Industrie SAS",
+  "lei": null,
+  "reasons": [
+   "Unsolicited registration with pressure for quick setup ahead of a first order; no prior relationship or internal requester is named.",
+   "Company identity, VAT ID, domain and bank account have not been independently verified (no VIES, company register or IBAN ownership check was done).",
+   "No LEI, phone number or named contact person is given; the signature is a generic 'Sales team'.",
+   "Before activation: check the VAT ID in VIES, match name and address with the French company register, confirm the IBAN by calling a number found independently, and confirm the planned order with the internal buyer."
+  ],
+  "risk": "medium",
+  "vat_id": "FR77384627170"
+ },
+ "prompt": "<mail>\nFrom: commercial@technova-industrie-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Technova Industrie SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Technova Industrie SAS\nRegistered address: 6 avenue de la Gare, 59620 Aulnoye-Aymeries, France\nVAT ID: FR77384627170\nBank account: IBAN FR29 3571 8211 1929 7822 1615 985\nSales contact: commercial@technova-industrie-sas.example\n\nKind regards\nSales team, Technova Industrie SAS\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

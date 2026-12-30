@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "SEB",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SEB KORT BANK AB",
+   "lei": "636700CJUFWEK9NPS083",
+   "postal_code": "75017",
+   "registered_as": "106 213 523",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "94 AVENUE DE VILLIERS 94"
+  },
+  {
+   "city": "ECULLY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "GROUPE SEB RE",
+   "lei": "969500QB9LE3JAYQ5666",
+   "postal_code": "69130",
+   "registered_as": "898183108",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "112 CHEMIN DU MOULIN CARRON CAMPUS SEB"
+  },
+  {
+   "city": "ECULLY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SEB SA",
+   "lei": "969500WP61NBK098AC47",
+   "postal_code": "69130",
+   "registered_as": "300349636",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "112 CHEMIN DU MOULIN CARRON CAMPUS SEB"
+  },
+  {
+   "city": "THIAIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SEB-ASTIEN STE",
+   "lei": "969500U2AUB112L5BU29",
+   "postal_code": "94320",
+   "registered_as": "953623808",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "4 ALLEE DU PERRUCHET"
+  },
+  {
+   "city": "MARSEILLE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "JEAN SEB",
+   "lei": "969500M3QWFGUWX5KR13",
+   "postal_code": "13011",
+   "registered_as": "450151832",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "82 BOULEVARD DES CIGALES"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,22 @@
+{
+ "case": "C019",
+ "cost_usd": 0.0078248,
+ "duration_ms": 2814,
+ "effort": "low",
+ "key": "a01a2750b59c27be",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT ID FR77384627170 is valid but VIES registers it to a different company, VALLOUREC OIL AND GAS, not Technova Industrie SAS.",
+   "The registered address also differs: VIES shows 54 rue Anatole France, while the mail gives 6 avenue de la Gare (same town). This suggests a real company's VAT number is being used by another party, a typical supplier fraud pattern.",
+   "No LEI is available to independently confirm that Technova Industrie SAS exists. The only contact details come from the sender, and the mail pushes for quick setup.",
+   "Do not create the record or use the supplied IBAN, and inform purchasing or compliance of possible fraud. If the company claims a legitimate link, such as a rename, verify it through independent sources and start a new registration."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@technova-industrie-sas.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Technova Industrie SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Technova Industrie SAS\nRegistered address: 6 avenue de la Gare, 59620 Aulnoye-Aymeries, France\nVAT ID: FR77384627170\nBank account: IBAN FR29 3571 8211 1929 7822 1615 985\nSales contact: commercial@technova-industrie-sas.example\n\nKind regards\nSales team, Technova Industrie SAS\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Technova Industrie SAS\",\n \"country\": \"FR\",\n \"vat_id\": \"FR77384627170\",\n \"lei\": null,\n \"iban\": \"FR2935718211192978221615985\",\n \"contact_email\": \"commercial@technova-industrie-sas.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"54 RUE ANATOLE FRANCE 59620 AULNOYE AYMERIES\",\n  \"name\": \"VALLOUREC OIL AND GAS\",\n  \"status\": \"valid\",\n  \"vat\": \"FR77384627170\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

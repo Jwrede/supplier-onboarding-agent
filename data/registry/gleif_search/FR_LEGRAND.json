@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "LEGRAND",
+ "records": [
+  {
+   "city": "RENNES",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VICALI",
+   "lei": "969500PKEWDAV28KWS11",
+   "postal_code": "35000",
+   "registered_as": "910087428",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "26 RUE PIERRE LEGRAND"
+  },
+  {
+   "city": "BOULOGNE-BILLANCOURT",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "FMZT HOLDING",
+   "lei": "969500YEXEPQJM0QYZ92",
+   "postal_code": "92100",
+   "registered_as": "880112099",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "4B PASSAGE LEGRAND"
+  },
+  {
+   "city": "FONTENAY-SOUS-BOIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "FISH EYE TECHNOLOGIES",
+   "lei": "969500S5S1IAV3C4NF49",
+   "postal_code": "94120",
+   "registered_as": "414993444",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "29 RUE LEGRAND"
+  },
+  {
+   "city": "FONTENAY-SOUS-BOIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "MARKETS SCIENCE CONSULTING",
+   "lei": "969500WI4LA6I7WQAG35",
+   "postal_code": "94120",
+   "registered_as": "909296238",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "14 RUE LEGRAND"
+  },
+  {
+   "city": "DIJON",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "METAL FINANCE",
+   "lei": "9845004C8D2A3CA08720",
+   "postal_code": "21000",
+   "registered_as": "793594573",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "15 RUE LEGRAND DU SAULLE"
+  }
+ ],
+ "status": "ok"
+}

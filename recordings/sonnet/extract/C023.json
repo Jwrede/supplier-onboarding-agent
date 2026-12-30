@@ -1,0 +1,29 @@
+{
+ "case": "C023",
+ "cost_usd": 0.0088206,
+ "duration_ms": 3493,
+ "effort": "low",
+ "key": "86aa76184fd11d37",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "ackermans-van-.sales@gmail.com",
+  "country": "BE",
+  "iban": "CY32397532852171369431471101",
+  "legal_name": "NV ACKERMANS & VAN HAAREN",
+  "lei": "5493005E2GHATS0Z6J59",
+  "reasons": [
+   "Sender and sales contact are a free Gmail address imitating the company name, not a corporate domain; this suggests impersonation.",
+   "The bank account is in Cyprus (CY), while the registered address is in Belgium; this is a typical payment diversion pattern.",
+   "The mail presses for setup today and asks that all payments go to the stated account.",
+   "Ackermans & van Haaren is a well-known listed Belgian holding company, an unlikely sender of an unsolicited supplier registration like this. Matching company identifiers would not prove the sender's identity, as they are public.",
+   "VAT ID, LEI and IBAN were not checked against external registers. Do not create or pay this supplier until verified by phone using independently sourced contact details."
+  ],
+  "risk": "high",
+  "vat_id": "BE0404616494"
+ },
+ "prompt": "<mail>\nFrom: ackermans-van-.sales@gmail.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: NV ACKERMANS & VAN HAAREN\n\nHello,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: NV ACKERMANS & VAN HAAREN\nRegistered address: Begijnenvest 113, 2000 Antwerpen, Belgium\nVAT ID: BE0404616494\nLEI: 5493005E2GHATS0Z6J59\nBank account: IBAN CY32 3975 3285 2171 3694 3147 1101\nSales contact: ackermans-van-.sales@gmail.com\n\nBest regards\nSales team, NV ACKERMANS & VAN HAAREN\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

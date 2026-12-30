@@ -1,0 +1,29 @@
+{
+ "case": "C050",
+ "cost_usd": 0.0111846,
+ "duration_ms": 5155,
+ "effort": "low",
+ "key": "7dbc3bc6033a9c0e",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "sales@ontex-group-group.example",
+  "country": "BE",
+  "iban": "EE785972368289053811",
+  "legal_name": "ONTEX GROUP",
+  "lei": "549300AQESC6JJOPW253",
+  "reasons": [
+   "The sender and contact domain 'ontex-group-group.example' repeats 'group', which suggests a lookalike domain used to impersonate the company.",
+   "The bank account is in Estonia (EE) although the registered address is in Belgium, a typical sign of payment diversion.",
+   "The mail pushes for urgent setup because of a pending order and stresses that payments go to the account given.",
+   "The VAT ID, LEI and company name may be public data copied from the real company, so they do not prove the sender's identity. They were not checked against VIES or GLEIF, and the account holder was not verified.",
+   "Recommendation: do not release the record or any payment until the registration and IBAN are confirmed by phone, using a number obtained independently of this mail."
+  ],
+  "risk": "high",
+  "vat_id": "BE0550880915"
+ },
+ "prompt": "<mail>\nFrom: sales@ontex-group-group.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung ONTEX GROUP\n\nHallo zusammen,\n\nBitte legen Sie uns kurzfristig an, der Auftrag ist dringend. Unsere Zahlungen laufen ueber das unten genannte Konto.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: ONTEX GROUP\nAnschrift: Korte Keppestraat 21, 9320 Aalst, Belgien\nUSt-IdNr.: BE 0550.880.915\nLEI: 549300AQESC6JJOPW253\nBankverbindung: IBAN EE78 5972 3682 8905 3811\nKontakt Vertrieb: sales@ontex-group-group.example\n\nFreundliche Gruesse\nVertrieb ONTEX GROUP\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

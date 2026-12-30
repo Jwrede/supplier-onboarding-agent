@@ -1,0 +1,23 @@
+{
+ "case": "C002",
+ "cost_usd": 0.00065879,
+ "duration_ms": 7039,
+ "effort": "low",
+ "key": "3ed24cc4a0be9e8d",
+ "model": "haiku",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "VIES reports the VAT ID NL246522289B07 as invalid, and no registered name or address is returned, so the company's identity and tax status cannot be confirmed.",
+   "The contact is a freemail address (gmx.net) rather than a corporate domain, which is inconsistent with a registered B.V. and a known fraud pattern.",
+   "The sender pushes for a fast setup because a first order is planned this month. Combined with the invalid VAT ID and an unverified bank account, this matches common supplier-fraud and payment-redirection patterns.",
+   "No LEI is provided. This is a minor point on its own but adds to the concerns.",
+   "The registration can be resubmitted if the company provides a valid VAT ID, a corporate contact domain, and a bank confirmation on company letterhead. Any resubmission should be verified by calling the company at a number from an independent source, such as the Chamber of Commerce (KvK) register."
+  ]
+ },
+ "prompt": "<mail>\nFrom: hollandse-aa@gmx.net\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Hollandse Aandrijftechniek B.V.\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Hollandse Aandrijftechniek B.V.\nRegistered address: Kanaalweg 88, 3526 KM Utrecht, Netherlands\nVAT ID: NL246522289B07\nBank account: IBAN NL89 9211 5527 3757 92\nSales contact: hollandse-aa@gmx.net\n\nKind regards\nSales team, Hollandse Aandrijftechniek B.V.\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Hollandse Aandrijftechniek B.V.\",\n \"country\": \"NL\",\n \"vat_id\": \"NL246522289B07\",\n \"lei\": null,\n \"iban\": \"NL8992115527375792\",\n \"contact_email\": \"hollandse-aa@gmx.net\"\n}\n\nFlags: vat_invalid, lei_missing, freemail_contact\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": null,\n  \"name\": null,\n  \"status\": \"invalid\",\n  \"vat\": \"NL246522289B07\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

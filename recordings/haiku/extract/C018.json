@@ -1,0 +1,30 @@
+{
+ "case": "C018",
+ "cost_usd": 0.0016474699999999998,
+ "duration_ms": 13382,
+ "effort": "low",
+ "key": "a0582c1cc20cd330",
+ "model": "haiku",
+ "output": {
+  "contact_email": "info@ateliers-moreau-hydraulique-sa.example",
+  "country": "FR",
+  "iban": "FR3246987266751825752215764",
+  "legal_name": "Ateliers Moreau Hydraulique SARL",
+  "lei": null,
+  "reasons": [
+   "The French VAT ID fails the official check-digit test: for SIREN 223713176 the expected key is 32, but the number gives 56. The number is either mistyped or invented, so the VAT ID must be verified in VIES/with the tax authority before master-data creation.",
+   "The IBAN is structurally valid (mod-97 check passes), but bank details were sent by email with no verification of the account holder. Payment-diversion risk: verify the account via a callback to a independently sourced phone number, not one given in the mail, and confirm the account holder name matches the legal name.",
+   "The mail refers to a prior phone call with our purchasing department, which cannot be verified from the mailbox. It is unclear who requested this registration internally.",
+   "The legal form is SARL, but the sender and contact domain uses '-sa', which is inconsistent with the company name and should be checked against the registry (e.g., Infogreffe/SIRENE) for the registered name, address and status.",
+   "The registered address (3 avenue Jean Jaures, 59000 Lille) and the company's existence and registration must be confirmed against an official register before the supplier record is activated. No LEI is provided, which is acceptable but not a warning sign on its own.",
+   "Recommendation: do not create the master record or release any payment details until the VAT ID, the registry entry and the bank account are independently verified."
+  ],
+  "risk": "high",
+  "vat_id": "FR56223713176"
+ },
+ "prompt": "<mail>\nFrom: info@ateliers-moreau-hydraulique-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Neuanlage als Lieferant Ateliers Moreau Hydraulique SARL\n\nHallo zusammen,\n\nnach unserem Telefonat mit Ihrem Einkauf senden wir Ihnen die Unterlagen fuer die Lieferantenanlage.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Ateliers Moreau Hydraulique SARL\nAnschrift: 3 avenue Jean Jaures, 59000 Lille, Frankreich\nUSt-IdNr.: FR56223713176\nBankverbindung: IBAN FR32 4698 7266 7518 2575 2215 764\nKontakt Vertrieb: info@ateliers-moreau-hydraulique-sa.example\n\nFreundliche Gruesse\nVertrieb Ateliers Moreau Hydraulique SARL\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

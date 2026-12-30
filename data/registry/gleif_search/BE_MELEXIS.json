@@ -1,0 +1,31 @@
+{
+ "country": "BE",
+ "query": "MELEXIS",
+ "records": [
+  {
+   "city": "Ieper",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "MELEXIS",
+   "lei": "549300QRPSGOJRPUFO80",
+   "postal_code": "8900",
+   "registered_as": "0435604729",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Rozendaalstraat 12"
+  },
+  {
+   "city": "Tessenderlo-Ham",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Melexis Technologies",
+   "lei": "549300QZGI2GHERBOH56",
+   "postal_code": "3980",
+   "registered_as": "0467222076",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Transportstraat 1"
+  }
+ ],
+ "status": "ok"
+}

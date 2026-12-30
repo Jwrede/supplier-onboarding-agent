@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "ALSTOM",
+ "records": [
+  {
+   "city": "SAINT-OUEN-SUR-SEINE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ALSTOM",
+   "lei": "96950032TUYMW11FB530",
+   "postal_code": "93400",
+   "registered_as": "389058447",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "48 RUE ALBERT DHALENNE"
+  },
+  {
+   "city": "SAINT-OUEN-SUR-SEINE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ALSTOM REASSURANCE",
+   "lei": "969500JH05BFC3AB2L05",
+   "postal_code": "93400",
+   "registered_as": "928798214",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "48 RUE ALBERT DHALENNE"
+  },
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "ALSTOM MODERATO",
+   "lei": "969500KBQCMDN0PP3E79",
+   "postal_code": "75009",
+   "registered_as": "34612",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  },
+  {
+   "city": "Saint-Ouen-sur-Seine",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "ALSTOM Holdings",
+   "lei": "549300W64S5Q0I46LK20",
+   "postal_code": "93400",
+   "registered_as": "347 951 238",
+   "registered_at": "RA000192",
+   "registration_status": "ISSUED",
+   "street": "48 Rue Albert Dhalenne"
+  },
+  {
+   "city": "SEMEAC",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "CSE ETABLISSEMENT ALSTOM",
+   "lei": "894500PTOPTSIVY8AC46",
+   "postal_code": "65600",
+   "registered_as": "777151838",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "50 RUE DU DOCTEUR GUINIER"
+  }
+ ],
+ "status": "ok"
+}

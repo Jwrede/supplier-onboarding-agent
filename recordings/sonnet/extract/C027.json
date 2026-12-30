@@ -1,0 +1,29 @@
+{
+ "case": "C027",
+ "cost_usd": 0.0134886,
+ "duration_ms": 7625,
+ "effort": "low",
+ "key": "1e97a5f22ed9687e",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "lumetra-comp@gmx.net",
+  "country": "FR",
+  "iban": "FR6361582503153920638944010",
+  "legal_name": "Lumetra Components SAS",
+  "lei": null,
+  "reasons": [
+   "The VAT ID fails the French check-key calculation: for SIREN 383232185 the key should be 90, not 56. It appears mistyped or invented.",
+   "The sender and sales contact use a free webmail address (gmx.net), not a company domain, so impersonation is possible.",
+   "The mail pushes for quick setup because a first order is planned this month.",
+   "The IBAN passes the mod-97 checksum, but this does not show who owns the account.",
+   "No VIES, company register or bank account ownership check was performed. Before creating or paying this supplier, verify these and call the company on an independently sourced number."
+  ],
+  "risk": "high",
+  "vat_id": "FR56383232185"
+ },
+ "prompt": "<mail>\nFrom: lumetra-comp@gmx.net\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Lumetra Components SAS\n\nHello,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Lumetra Components SAS\nRegistered address: 14 rue des Forges, 69007 Lyon, France\nVAT ID: FR56383232185\nBank account: IBAN FR63 6158 2503 1539 2063 8944 010\nSales contact: lumetra-comp@gmx.net\n\nKind regards\nSales team, Lumetra Components SAS\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

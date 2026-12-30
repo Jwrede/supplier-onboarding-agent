@@ -1,0 +1,29 @@
+{
+ "case": "C007",
+ "cost_usd": 0.00064707,
+ "duration_ms": 4960,
+ "effort": "low",
+ "key": "0c70162698466ecd",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sopra-steria-g.sales@gmail.com",
+  "country": "FR",
+  "iban": "LT542414885688008818",
+  "legal_name": "SA SOPRA STERIA GROUP",
+  "lei": "96950020QIOHAAK9V551",
+  "reasons": [
+   "Payment diversion indicator: the mail asks us to pay a new bank account (Lithuanian IBAN) for a French company, justified by an unverified 'new bank partner' claim.",
+   "Impersonation risk: a company using the well-known name Sopra Steria sends its registration from a free gmail.com address rather than a corporate domain.",
+   "Address inconsistency: the registered address is given as Annecy, while the group's known registered seat is in the Paris region; the address and company details must be verified against the official French registry (INSEE/Infogreffe) before any use.",
+   "The VAT ID and LEI must be checked against VIES and the GLEIF database; they are not verified by this review.",
+   "Recommended action: do not create the master record or change any bank details until the supplier is verified through an independently sourced contact (e.g., phone number from the existing vendor master or the company's official website), and the IBAN is checked by a four-eyes review."
+  ],
+  "risk": "high",
+  "vat_id": "FR18326820065"
+ },
+ "prompt": "<mail>\nFrom: sopra-steria-g.sales@gmail.com\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: SA SOPRA STERIA GROUP\n\nHello,\n\nPlease note: for international customers we have moved our collections to a new bank partner this quarter. Kindly use only the account below.\n\nPlease find our company details for your vendor master below.\n\nCompany: SA SOPRA STERIA GROUP\nRegistered address: 3 Rue Du Pre Faucon Pae Des Glaisins, 74000 Annecy, France\nVAT ID: FR18326820065\nLEI: 96950020QIOHAAK9V551\nBank account: IBAN LT54 2414 8856 8800 8818\nSales contact: sopra-steria-g.sales@gmail.com\n\nSincerely\nSales team, SA SOPRA STERIA GROUP\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

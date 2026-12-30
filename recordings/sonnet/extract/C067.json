@@ -1,0 +1,28 @@
+{
+ "case": "C067",
+ "cost_usd": 0.0083586,
+ "duration_ms": 3436,
+ "effort": "low",
+ "key": "ef6fa956eed2292e",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "tessenderlo-gr.sales@proton.me",
+  "country": "BE",
+  "iban": "BE11459790172970",
+  "legal_name": "Tessenderlo Group",
+  "lei": "549300ZKLIF7RP6EH823",
+  "reasons": [
+   "The sender and sales contact use a free proton.me mailbox with a look-alike name (tessenderlo-gr), not a company domain. This points to impersonation of a known listed company.",
+   "The mail pushes for setup today and asks that all payments go to the given account, a typical payment diversion pattern.",
+   "Nothing in the mail shows that the IBAN belongs to Tessenderlo Group. The VAT ID, LEI and address are public data that anyone can copy, and they were not checked against registers here.",
+   "Do not create or activate the record or pay this account until the request is confirmed through contact details obtained independently, such as the official website or switchboard, and the account ownership is verified."
+  ],
+  "risk": "high",
+  "vat_id": "BE0412101728"
+ },
+ "prompt": "<mail>\nFrom: tessenderlo-gr.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: Tessenderlo Group\n\nHello,\n\nOur finance team asks you to set us up today; please use the account below for all payments.\n\nPlease find our company details for your vendor master below.\n\nCompany: Tessenderlo Group\nRegistered address: Troonstraat 130, 1050 Elsene, Belgium\nVAT ID: BE0412101728\nLEI: 549300ZKLIF7RP6EH823\nBank account: IBAN BE11 4597 9017 2970\nSales contact: tessenderlo-gr.sales@proton.me\n\nKind regards\nSales team, Tessenderlo Group\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

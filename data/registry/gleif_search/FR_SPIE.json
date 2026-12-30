@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "SPIE",
+ "records": [
+  {
+   "city": "CERGY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SPIE GLOBAL SERVICES ENERGY",
+   "lei": "9695005VV22BRDYBUR95",
+   "postal_code": "95800",
+   "registered_as": "709900245",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "10 AVENUE DE L'ENTREPRISE"
+  },
+  {
+   "city": "SAINT-OUEN-SUR-SEINE",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SPIE BUILDING SOLUTIONS",
+   "lei": "969500MSM580D53OT580",
+   "postal_code": "93400",
+   "registered_as": "440055861",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "6 RUE FRUCTIDOR TSA 90026 - 93484 SAINT OUEN SUR SEINE CEDEX"
+  },
+  {
+   "city": "CERGY",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "SPIE OPERATIONS",
+   "lei": "969500MPA5XEFPUJNU29",
+   "postal_code": "95800",
+   "registered_as": "399258755",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "10 AVENUE DE L'ENTREPRISE"
+  },
+  {
+   "city": "Paris La Défense",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "FCT SPIE TITRISATION",
+   "lei": "875500EGCUHQ1NSZPR43",
+   "postal_code": "92972",
+   "registered_as": null,
+   "registered_at": "RA999999",
+   "registration_status": "ISSUED",
+   "street": "17 Cours Valmy"
+  },
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "SPIE RELAIS 2020",
+   "lei": "969500HMFR33ORTPK055",
+   "postal_code": "75009",
+   "registered_as": "67817",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  }
+ ],
+ "status": "ok"
+}

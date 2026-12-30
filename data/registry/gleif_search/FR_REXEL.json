@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "REXEL",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL MODERE ET SOLIDAIRE",
+   "lei": "969500I87R0KPLXE7Y93",
+   "postal_code": "75009",
+   "registered_as": "2572",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL ACTIONNARIAT CLASSIQUE INTERNATIONAL",
+   "lei": "969500SJD1XL9NS28V30",
+   "postal_code": "75009",
+   "registered_as": "32071",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "REXEL ACTIONNARIAT CLASSIQUE FRANCE",
+   "lei": "969500B74F7Y8ZFATG30",
+   "postal_code": "75009",
+   "registered_as": "32070",
+   "registered_at": "RA000190",
+   "registration_status": "ISSUED",
+   "street": "1 BOULEVARD HAUSSMANN"
+  },
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "REXEL ACTIONNARIAT CLASSIQUE INTERNATIONAL RELAIS 2016",
+   "lei": "969500MRHBO9B23LJV90",
+   "postal_code": "75009",
+   "registered_as": "56047",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  },
+  {
+   "city": "PARIS 9",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "REXEL ACTIONNARIAT CLASSIQUE FRANCE RELAIS 2016",
+   "lei": "96950091T4SG47SML091",
+   "postal_code": "75009",
+   "registered_as": "56048",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "1 BD HAUSSMANN"
+  }
+ ],
+ "status": "ok"
+}

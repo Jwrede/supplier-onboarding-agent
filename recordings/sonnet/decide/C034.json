@@ -1,0 +1,23 @@
+{
+ "case": "C034",
+ "cost_usd": 0.009682799999999998,
+ "duration_ms": 3729,
+ "effort": "low",
+ "key": "3a65043b4637d21c",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "The company data matches: VIES shows the VAT number as valid for NV SIPEF at Calesbergdreef 5, Schoten, and the GLEIF LEI record (active, issued) has the same name, address and registration number. These are public data, so they do not show that the sender represents SIPEF.",
+   "The contact is a freemail address (sipef.sales@proton.me), not a company domain.",
+   "The IBAN is Croatian (HR) although the company is Belgian. Nothing shows that the account belongs to SIPEF, and the mail steers payments to it.",
+   "The mail presses for urgent creation. Together with the freemail sender and the foreign account, this fits a pattern of supplier impersonation or payment fraud.",
+   "Before creation: call SIPEF at a number from an independent source (not from this mail) and confirm the registration, the contact person and the IBAN. Ask for written bank confirmation of the account holder. Do not reply to or rely on the proton.me address for verification, and make no payments to this IBAN until it is confirmed. Reject if SIPEF does not confirm."
+  ]
+ },
+ "prompt": "<mail>\nFrom: sipef.sales@proton.me\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung SIPEF\n\nGuten Tag,\n\nBitte legen Sie uns kurzfristig an, der Auftrag ist dringend. Unsere Zahlungen laufen ueber das unten genannte Konto.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SIPEF\nAnschrift: Calesbergdreef 5 Kasteel Calesberg, 2900 Schoten, Belgien\nUSt-IdNr.: BE 0404.491.285\nLEI: 549300NN3PC8KDD43S24\nBankverbindung: IBAN HR51 7795 0265 4095 0286 3\nKontakt Vertrieb: sipef.sales@proton.me\n\nMit freundlichen Gruessen\nVertrieb SIPEF\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SIPEF\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0404491285\",\n \"lei\": \"549300NN3PC8KDD43S24\",\n \"iban\": \"HR5177950265409502863\",\n \"contact_email\": \"sipef.sales@proton.me\"\n}\n\nFlags: freemail_contact, iban_country_mismatch\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"Schoten\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SIPEF\",\n  \"lei\": \"549300NN3PC8KDD43S24\",\n  \"postal_code\": \"2900\",\n  \"registered_as\": \"0404491285\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"Calesbergdreef 5 KASTEEL CALESBERG\"\n },\n \"vies\": {\n  \"address\": \"Calesbergdreef 5 2900 Schoten\",\n  \"name\": \"NV SIPEF\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0404491285\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

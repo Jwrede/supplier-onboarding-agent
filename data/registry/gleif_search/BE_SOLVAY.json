@@ -1,0 +1,67 @@
+{
+ "country": "BE",
+ "query": "SOLVAY",
+ "records": [
+  {
+   "city": "Liège",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Catherine JADIN - Notaire Associé",
+   "lei": "648800SH24Q4WUR5QZ46",
+   "postal_code": "4000",
+   "registered_as": "0870.472.159",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Rue Ernest-Solvay 29 Boîte A"
+  },
+  {
+   "city": "BOUFFIOULX",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "COMAGLO",
+   "lei": "967600KAZUF1DA93X379",
+   "postal_code": "6200",
+   "registered_as": "0428387632",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "RUE SOLVAY 57"
+  },
+  {
+   "city": "Woluwe-Saint-Pierre",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "ADVOCATENKANTOOR HERMAN CRAENINCKX",
+   "lei": "699400VZDKZF61R42977",
+   "postal_code": "1150",
+   "registered_as": "0479.477.928",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Drève Aurélie Solvay 10"
+  },
+  {
+   "city": "Saintes",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "ESCOS",
+   "lei": "9676000D82NLJSJWNE10",
+   "postal_code": "1480",
+   "registered_as": "0472961310",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "90 Avenue Ernest Solvay"
+  },
+  {
+   "city": "Morlanwelz",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "MAGILAN",
+   "lei": "648800XAIRDC21UY1H70",
+   "postal_code": "7141",
+   "registered_as": "0420.041.375",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Rue Ernest Solvay(CAR) 66"
+  }
+ ],
+ "status": "ok"
+}

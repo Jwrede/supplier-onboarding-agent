@@ -1,0 +1,67 @@
+{
+ "country": "BE",
+ "query": "UMICORE",
+ "records": [
+  {
+   "city": "Brussel",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "UMICORE",
+   "lei": "529900F3AIQECS8ZSV61",
+   "postal_code": "1000",
+   "registered_as": "0401.574.852",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Broekstraat 31"
+  },
+  {
+   "city": "Bruxelles",
+   "country": "BE",
+   "entity_status": "INACTIVE",
+   "legal_name": "UMICORE ABRASIVES",
+   "lei": "529900XFCJF0YU735Z74",
+   "postal_code": "1000",
+   "registered_as": "0881426726",
+   "registered_at": "RA000025",
+   "registration_status": "RETIRED",
+   "street": "rue du Marais 31"
+  },
+  {
+   "city": "LIÈGE",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "EVERZINC BELGIUM",
+   "lei": "529900K5CDKAHKIUXN97",
+   "postal_code": "4031",
+   "registered_as": "0631.891.157",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "RUE DENIS-LECOCQ 90"
+  },
+  {
+   "city": "Brussel",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Umicore Battery Materials",
+   "lei": "529900B8A3XNLGX5WI85",
+   "postal_code": "1000",
+   "registered_as": "0801.174.864",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Broekstraat 31"
+  },
+  {
+   "city": "Brussel",
+   "country": "BE",
+   "entity_status": "INACTIVE",
+   "legal_name": "UMICORE HOLDING BELGIUM",
+   "lei": "529900VIZ2RKWN5UJK82",
+   "postal_code": "1000",
+   "registered_as": "0731.571.921",
+   "registered_at": "RA000025",
+   "registration_status": "RETIRED",
+   "street": "Broekstraat 31"
+  }
+ ],
+ "status": "ok"
+}

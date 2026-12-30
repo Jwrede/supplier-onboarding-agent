@@ -1,0 +1,31 @@
+{
+ "country": "BE",
+ "query": "ACKERMANS & VAN HAAREN",
+ "records": [
+  {
+   "city": "BRUSSELS",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "ACKERMANS & VAN HAAREN COORDINATION CENTER NV",
+   "lei": "549300EYH0M5ZXN6CZ32",
+   "postal_code": "1000",
+   "registered_as": "0429.810.463",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "BISCHOFFSHEIMLAAN 11"
+  },
+  {
+   "city": "Antwerpen",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "ACKERMANS & VAN HAAREN",
+   "lei": "5493005E2GHATS0Z6J59",
+   "postal_code": "2000",
+   "registered_as": "0404616494",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Begijnenvest 113"
+  }
+ ],
+ "status": "ok"
+}

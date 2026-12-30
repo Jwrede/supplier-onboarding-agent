@@ -1,0 +1,24 @@
+{
+ "case": "C011",
+ "cost_usd": 0.012308799999999998,
+ "duration_ms": 7481,
+ "effort": "low",
+ "key": "0a8017dd7da6590f",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Identity is unverified: there is no VAT ID or LEI, and the check evidence is empty. A UAE company can't be checked in VIES, so ask for a trade licence and Free Zone registration and verify them with the issuing authority.",
+   "The 'Tax no.' 4778676624 has 10 digits, but a UAE Tax Registration Number normally has 15. It may be another kind of number, so ask what it is and get proof.",
+   "The address is vague ('Free Zone, Warehouse 12') and names no specific free zone. It also gives a postcode, 82462, although the UAE does not normally use postcodes.",
+   "The offer of very cheap drive and control components from stock in Istanbul and Dubai is a warning sign for counterfeit or grey-market goods, export-control or sanctions diversion, or fraud. Clarify the goods' origin, manufacturer and supply chain, and involve export control or compliance.",
+   "The evidence shows no sanctions screening result. No flag was raised, but confirm that the company, its owners and its bank were actually screened.",
+   "Confirm the company and the IBAN by phone, using a number from an independent source and not one supplied by the sender. Also request a bank confirmation of the account holder. Do not create the supplier or make any prepayment until these points are cleared."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@turbine-engineering-mfg-co.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Turbine Engineering Mfg. Co.\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Turbine Engineering Mfg. Co.\nAnschrift: Free Zone, Warehouse 12, 82462 Dubai, Vereinigte Arabische Emirate\nTax no.: 4778676624\nBankverbindung: IBAN AE49 7789 4989 1760 2011 878\nKontakt Vertrieb: export@turbine-engineering-mfg-co.example\n\nViele Gruesse\nVertrieb Turbine Engineering Mfg. Co.\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Turbine Engineering Mfg. Co.\",\n \"country\": \"AE\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"AE497789498917602011878\",\n \"contact_email\": \"export@turbine-engineering-mfg-co.example\"\n}\n\nFlags: vat_missing, lei_missing\n\nCheck evidence:\n{}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

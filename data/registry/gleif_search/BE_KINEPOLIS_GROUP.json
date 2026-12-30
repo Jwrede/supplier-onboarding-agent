@@ -1,0 +1,19 @@
+{
+ "country": "BE",
+ "query": "KINEPOLIS GROUP",
+ "records": [
+  {
+   "city": "Brussel",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "KINEPOLIS GROUP",
+   "lei": "5493002BJQRO0S06F161",
+   "postal_code": "1020",
+   "registered_as": "0415928179",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Eeuwfeestlaan 20"
+  }
+ ],
+ "status": "ok"
+}

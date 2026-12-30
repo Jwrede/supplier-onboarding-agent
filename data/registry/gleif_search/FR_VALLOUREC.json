@@ -1,0 +1,67 @@
+{
+ "country": "FR",
+ "query": "VALLOUREC",
+ "records": [
+  {
+   "city": "AULNOYE-AYMERIES",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VALLOUREC OIL AND GAS",
+   "lei": "9695000Z7GZN6AMKFD16",
+   "postal_code": "59620",
+   "registered_as": "384627170",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "54 RUE ANATOLE FRANCE"
+  },
+  {
+   "city": "MONTBARD",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "VALTI",
+   "lei": "9695003Z09ERBC5C2383",
+   "postal_code": "21500",
+   "registered_as": "652052531",
+   "registered_at": "RA000189",
+   "registration_status": "LAPSED",
+   "street": "RUE DE COURTANGIS"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "VALLOUREC VALUE FRANCE GERMANY UK - VALLOUREC VALUE FRANCE 16",
+   "lei": "969500H5QTNMLK2K8F03",
+   "postal_code": "75015",
+   "registered_as": "56050",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "VALLOUREC VALUE FRANCE GERMANY UK - VALLOUREC VALUE GERMANY UK 16",
+   "lei": "969500MRFIENO0AK8X55",
+   "postal_code": "75015",
+   "registered_as": "56049",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  },
+  {
+   "city": "PARIS 15",
+   "country": "FR",
+   "entity_status": "INACTIVE",
+   "legal_name": "VALLOUREC VALUE BRASIL, MEXICO, UAE - VALLOUREC VALUE BRASIL MEXICO UAE 16",
+   "lei": "969500C9H1RCLD0DJO44",
+   "postal_code": "75015",
+   "registered_as": "56051",
+   "registered_at": "RA000190",
+   "registration_status": "RETIRED",
+   "street": "91 BD PASTEUR 91 A 93"
+  }
+ ],
+ "status": "ok"
+}

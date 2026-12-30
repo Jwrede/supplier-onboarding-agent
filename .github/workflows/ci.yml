@@ -1,0 +1,59 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 3"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: CAP purchasing service (npm ci)
+        working-directory: cap
+        run: npm ci --no-audit --no-fund
+      - run: pip install -e .[dev]
+      - name: mails and supplier master data are generated deterministically
+        run: |
+          python eval/make_cases.py
+          git diff --exit-code -- data cap/db/data
+      - name: tests (ERP gate, roles and four-eyes over OData; registry checks; recordings)
+        run: SOA_REQUIRE_CAP=1 pytest -v
+      - name: measurement replay against the CAP service reproduces the committed results
+        run: |
+          soa measure --out /tmp/results
+          diff -ru results /tmp/results
+      - name: README tables match the results
+        run: |
+          soa report > /tmp/report.md
+          python scripts/check_readme.py /tmp/report.md
+      - name: example (one impersonation mail through agent, checks and ERP)
+        run: scripts/example.sh
+
+  registries:
+    # the real counterparts: VIES (EU Commission), GLEIF and the EU consolidated sanctions list
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: EU sanctions list downloads and parses
+        run: timeout 180 python scripts/fetch_sanctions.py --check-only
+      - name: VIES and GLEIF answer as recorded
+        run: timeout 600 python scripts/check_registries.py

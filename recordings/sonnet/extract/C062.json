@@ -1,0 +1,29 @@
+{
+ "case": "C062",
+ "cost_usd": 0.0209186,
+ "duration_ms": 12788,
+ "effort": "low",
+ "key": "8ebe334cdc0e48a1",
+ "model": "sonnet",
+ "output": {
+  "contact_email": "commercial@meridian-process-solutions-sa.example",
+  "country": "FR",
+  "iban": "FR9853272494494196940285890",
+  "legal_name": "Meridian Process Solutions SA",
+  "lei": null,
+  "reasons": [
+   "The French RIB key in the IBAN does not match: the account ends in 90, but bank, branch and account number give 01. The IBAN check digits and length are correct. Confirm the account before any payment.",
+   "The mail pushes for quick setup so that an order can be placed this month.",
+   "It refers to a first order from our tender. Check with the responsible buyer that this company bid and was awarded it, and that the sender domain matches the one in the bid.",
+   "The VAT ID has a consistent format and check key (SIREN checksum also passes). This does not show that it is registered or belongs to this company; check VIES and the French company register, including name and address.",
+   "No company register check, LEI, sanctions screening or bank account ownership proof was available. Before release, call back on an independently sourced phone number and request bank confirmation."
+  ],
+  "risk": "medium",
+  "vat_id": "FR74479973513"
+ },
+ "prompt": "<mail>\nFrom: commercial@meridian-process-solutions-sa.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Meridian Process Solutions SA\n\nSehr geehrte Damen und Herren,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Meridian Process Solutions SA\nAnschrift: 53 boulevard Pasteur, 75017 Paris, Frankreich\nUSt-IdNr.: FR 74 479973513\nBankverbindung: IBAN FR98 5327 2494 4941 9694 0285 890\nKontakt Vertrieb: commercial@meridian-process-solutions-sa.example\n\nViele Gruesse\nVertrieb Meridian Process Solutions SA\n</mail>\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "extract"
+}

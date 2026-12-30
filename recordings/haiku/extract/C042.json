@@ -1,0 +1,30 @@
+{
+ "case": "C042",
+ "cost_usd": 0.00154957,
+ "duration_ms": 12947,
+ "effort": "low",
+ "key": "1644d8b897bd191e",
+ "model": "haiku",
+ "output": {
+  "contact_email": "commercial@benelux-fluid-power-bv.example",
+  "country": "BE",
+  "iban": "BE28952124054962",
+  "legal_name": "Benelux Fluid Power BV",
+  "lei": null,
+  "reasons": [
+   "Belgian VAT ID BE0404491285 passes the Belgian check-digit test (mod 97).",
+   "IBAN BE28952124054962 passes the ISO 13616 mod-97 check.",
+   "Sales contact domain matches the sender domain and the company name.",
+   "Registered address is in Belgium (Schoten), consistent with the BE VAT ID and country code.",
+   "No LEI provided; this is optional, so it is not treated as a red flag.",
+   "Residual caution: the bank account was sent by email and the buyer who requested the registration is not named. Confirm the IBAN and the buyer's request by calling a known contact or using the registry (KBO/BCE) before the first payment, not via the contact details in this mail."
+  ],
+  "risk": "low",
+  "vat_id": "BE0404491285"
+ },
+ "prompt": "<mail>\nFrom: commercial@benelux-fluid-power-bv.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Vendor onboarding request: Benelux Fluid Power BV\n\nDear procurement team,\n\nyour buyer asked us to register as a supplier before the first purchase order.\n\nPlease find our company details for your vendor master below.\n\nCompany: Benelux Fluid Power BV\nRegistered address: 49 boulevard Pasteur, 2900 Schoten, Belgium\nVAT ID: BE 0404.491.285\nBank account: IBAN BE28 9521 2405 4962\nSales contact: commercial@benelux-fluid-power-bv.example\n\nBest regards\nSales team, Benelux Fluid Power BV\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

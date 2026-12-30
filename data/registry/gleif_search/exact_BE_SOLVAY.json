@@ -1,0 +1,67 @@
+{
+ "country": "BE",
+ "query": "SOLVAY",
+ "records": [
+  {
+   "city": "BRUSSELS",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "SOLVAY",
+   "lei": "549300MMVL80RTBP3O28",
+   "postal_code": "1120",
+   "registered_as": "0403.091.220",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "RUE DE RANSBEEK 310"
+  },
+  {
+   "city": "BRUSSEL",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "SOLVAY CHIMIE",
+   "lei": "213800UB7PDIKF9MSH81",
+   "postal_code": "1120",
+   "registered_as": "0408.249.541",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "RUE DE RANSBEEK 310"
+  },
+  {
+   "city": "BRUSSELS",
+   "country": "BE",
+   "entity_status": "INACTIVE",
+   "legal_name": "SOLVAY ENERGY",
+   "lei": "549300JI03KDW0PR4712",
+   "postal_code": "1120",
+   "registered_as": "0812.307.395",
+   "registered_at": "RA000025",
+   "registration_status": "RETIRED",
+   "street": "RUE DE RANSBEEK 310"
+  },
+  {
+   "city": "Bruxelles",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "FONDATION PATRICK SOLVAY",
+   "lei": "213800XRRLLMXXMEIV09",
+   "postal_code": "1000",
+   "registered_as": "0645931710",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Rue Joseph Stevens 7"
+  },
+  {
+   "city": "BOUILLON",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "FONDATION TOURNAY-SOLVAY",
+   "lei": "967600WAY497ZUZOJA92",
+   "postal_code": "6830",
+   "registered_as": "0408.373.760",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "Rue des Hautes Voies 35"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,67 @@
+{
+ "country": "BE",
+ "query": "VAN DE VELDE",
+ "records": [
+  {
+   "city": "Oudenaarde",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Guy Van de Velde Bedrijfsrevisor",
+   "lei": "967600HBM2KUT5AIVU92",
+   "postal_code": "9700",
+   "registered_as": "0890848295",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Graaf van Landaststraat 120"
+  },
+  {
+   "city": "Brugge",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Catfield",
+   "lei": "8755008F12Z8FVB73N17",
+   "postal_code": "8000",
+   "registered_as": "0862.978.811",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Kleine Moerstraat 14"
+  },
+  {
+   "city": "LENNIK",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "THEO VAN DE VELDE",
+   "lei": "875500MWW94Y7S60LC11",
+   "postal_code": "1750",
+   "registered_as": "0452.397.904",
+   "registered_at": "RA000025",
+   "registration_status": "LAPSED",
+   "street": "Gustaaf Van der Steenstraat, 92"
+  },
+  {
+   "city": "Eeklo",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Dr VAN DE VELDE Dirk Huisartsenpraktijk",
+   "lei": "875500GU2S14NCHVKX04",
+   "postal_code": "9900",
+   "registered_as": "0885573178",
+   "registered_at": "RA000025",
+   "registration_status": "ISSUED",
+   "street": "Romanus Van Wassenhovestraat 1"
+  },
+  {
+   "city": "Maldegem",
+   "country": "BE",
+   "entity_status": "ACTIVE",
+   "legal_name": "Van de Velde - De Brabander",
+   "lei": "967600Z5S20TAMNDDV81",
+   "postal_code": "9990",
+   "registered_as": null,
+   "registered_at": "RA999999",
+   "registration_status": "LAPSED",
+   "street": "Gidsenlaan 46"
+  }
+ ],
+ "status": "ok"
+}

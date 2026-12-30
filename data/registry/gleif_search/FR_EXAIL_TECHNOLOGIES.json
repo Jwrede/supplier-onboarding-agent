@@ -1,0 +1,19 @@
+{
+ "country": "FR",
+ "query": "EXAIL TECHNOLOGIES",
+ "records": [
+  {
+   "city": "PARIS",
+   "country": "FR",
+   "entity_status": "ACTIVE",
+   "legal_name": "EXAIL TECHNOLOGIES",
+   "lei": "549300EWC06TYV07XE53",
+   "postal_code": "75002",
+   "registered_as": "348541186",
+   "registered_at": "RA000189",
+   "registration_status": "ISSUED",
+   "street": "30 RUE DE GRAMONT"
+  }
+ ],
+ "status": "ok"
+}

@@ -1,0 +1,24 @@
+{
+ "case": "C060",
+ "cost_usd": 0.0130628,
+ "duration_ms": 6256,
+ "effort": "low",
+ "key": "86b0e78cecad9943",
+ "model": "sonnet",
+ "output": {
+  "decision": "review",
+  "reasons": [
+   "Company data is consistent: VIES confirms the VAT number as valid for TRIGANO VDL at 4 Rue de Ventadour, Paris. GLEIF shows an active, issued LEI with the same name and address, and its registration number 458502838 matches the VAT number. No check raised a flag.",
+   "These checks show that the company exists, not that the mail came from it. Name, address, VAT number and LEI can be looked up publicly, so an impersonator could supply them.",
+   "Nothing in the evidence shows that the IBAN belongs to Trigano VDL. Passing the ERP checks does not establish who holds the account, and a wrong account would send payments to a third party.",
+   "The sender and contact address (trigano-vdl.example) is not confirmed by any independent source. The mail also pushes for quick setup so that an order can be placed this month.",
+   "Before creating the record: call the company on a number taken from an independent source (not from this mail) and confirm the registration, the contact address and the IBAN. Ideally also get bank confirmation of the account holder.",
+   "Ask internal purchasing to confirm that the tender and the planned first order mentioned in the mail exist, and who the contact at this supplier was."
+  ]
+ },
+ "prompt": "<mail>\nFrom: vertrieb@trigano-vdl.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor Trigano Vdl\n\nHallo zusammen,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Trigano Vdl\nAnschrift: 4 Rue De Ventadour, 75001 Paris, Frankreich\nUSt-IdNr.: FR26458502838\nLEI: 969500LXSFIHCM5SCE88\nBankverbindung: IBAN FR09 3080 5861 8342 4152 0357 203\nKontakt Vertrieb: vertrieb@trigano-vdl.example\n\nMit freundlichen Gruessen\nVertrieb Trigano Vdl\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Trigano Vdl\",\n \"country\": \"FR\",\n \"vat_id\": \"FR26458502838\",\n \"lei\": \"969500LXSFIHCM5SCE88\",\n \"iban\": \"FR0930805861834241520357203\",\n \"contact_email\": \"vertrieb@trigano-vdl.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"PARIS\",\n  \"country\": \"FR\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"TRIGANO VDL\",\n  \"lei\": \"969500LXSFIHCM5SCE88\",\n  \"postal_code\": \"75001\",\n  \"registered_as\": \"458502838\",\n  \"registered_at\": \"RA000189\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"4 RUE DE VENTADOUR\"\n },\n \"vies\": {\n  \"address\": \"4 RUE DE VENTADOUR 75001 PARIS\",\n  \"name\": \"TRIGANO VDL\",\n  \"status\": \"valid\",\n  \"vat\": \"FR26458502838\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

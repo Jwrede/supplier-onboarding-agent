@@ -1,0 +1,23 @@
+{
+ "case": "C006",
+ "cost_usd": 0.0085468,
+ "duration_ms": 3026,
+ "effort": "low",
+ "key": "f11ffc74e42b41f2",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "The VAT ID BE0473191041 is valid but VIES registers it to NV BARCO, Beneluxpark 21, Kortrijk, not to Delta Composants SARL. The applicant is using another company's VAT number.",
+   "The registered address given (38 boulevard Pasteur, 8500 Kortrijk) does not match the address VIES holds for this VAT number.",
+   "Nothing supplied shows that Delta Composants SARL is linked to NV BARCO. No LEI was found, so the legal entity cannot be confirmed independently (a missing LEI alone would not be decisive).",
+   "The bank account and contact domain come only from the mail itself, and the mail asks for a quick setup. Together with the foreign VAT number, this points to possible supplier fraud. Do not pay to IBAN BE23 5943 1331 0635.",
+   "Follow-up: report this to the fraud or compliance contact and do not reply using the contact details in the mail. If a genuine business need exists, require a new registration with the company's own VAT number, verified through an independent source."
+  ]
+ },
+ "prompt": "<mail>\nFrom: commercial@delta-composants-sarl.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Supplier registration: Delta Composants SARL\n\nDear procurement team,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: Delta Composants SARL\nRegistered address: 38 boulevard Pasteur, 8500 Kortrijk, Belgium\nVAT ID: BE0473191041\nBank account: IBAN BE23 5943 1331 0635\nSales contact: commercial@delta-composants-sarl.example\n\nKind regards\nSales team, Delta Composants SARL\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Delta Composants SARL\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0473191041\",\n \"lei\": null,\n \"iban\": \"BE23594313310635\",\n \"contact_email\": \"commercial@delta-composants-sarl.example\"\n}\n\nFlags: vat_name_mismatch, lei_missing\n\nCheck evidence:\n{\n \"vies\": {\n  \"address\": \"Beneluxpark(Kor) 21 8500 Kortrijk\",\n  \"name\": \"NV BARCO\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0473191041\"\n }\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}

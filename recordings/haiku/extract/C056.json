@@ -1,0 +1,28 @@
+{
+ "case": "C056",
+ "cost_usd": 0.0019467699999999998,
+ "duration_ms": 15767,
+ "effort": "low",
+ "key": "7742bd6ad0ca12d3",
+ "model": "haiku",
+ "output": {
+  "contact_email": "sales@kinepolis-group-europe.example",
+  "country": "BE",
+  "iban": "BE49587274332701",
+  "legal_name": "Kinepolis Group Trading",
+  "lei": "5493002BJQRO0S06F161",
+  "reasons": [
+   "Request combines a new supplier registration with a new bank account (IBAN), a classic payment-diversion pattern, and asks for it to be set up quickly under a new sales organisation.",
+   "The sales contact and sender use the domain kinepolis-group-europe.example, which imitates a known company name and is not an obvious match for the legal entity; the entity name 'Kinepolis Group Trading' appears to borrow the name and address of the well-known Belgian cinema group Kinepolis (Eeuwfeestlaan 20, Brussels).",
+   "Formal identifiers are internally consistent: the Belgian VAT number BE0415928179 passes the mod-97 check digit test, the IBAN BE49587274332701 passes the ISO 7064 check, and the LEI passes the ISO 17442 check. Valid check digits do not prove the registration is genuine, though, and the LEI and VAT number were not confirmed against GLEIF or VIES.",
+   "Before creating the record: verify the VAT number in VIES and the LEI in GLEIF, confirm the legal entity in the Belgian Crossroads Bank for Enterprises (KBO), and verify the new IBAN and account holder by calling Kinepolis through a phone number taken from our existing records or the official website, not from this mail. Do not activate the bank details until that is done."
+  ],
+  "risk": "high",
+  "vat_id": "BE0415928179"
+ },
+ "prompt": "<mail>\nFrom: sales@kinepolis-group-europe.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Kinepolis Group Trading\n\nSehr geehrte Damen und Herren,\n\nwir haben unseren Vertrieb fuer Deutschland neu organisiert und bitten um Anlage unter dem unten genannten Namen mit neuer Bankverbindung.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Kinepolis Group Trading\nAnschrift: Eeuwfeestlaan 20, 1020 Brussel, Belgien\nUSt-IdNr.: BE 0415.928.179\nLEI: 5493002BJQRO0S06F161\nBankverbindung: IBAN BE49 5872 7433 2701\nKontakt Vertrieb: sales@kinepolis-group-europe.example\n\nMit freundlichen Gruessen\nVertrieb Kinepolis Group Trading\n</mail>\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "extract"
+}

@@ -1,0 +1,24 @@
+{
+ "case": "C054",
+ "cost_usd": 0.00099459,
+ "duration_ms": 7301,
+ "effort": "low",
+ "key": "20716152965507a4",
+ "model": "haiku",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES reports the VAT number BE0448746744 as valid, and the registered address (Lageweg 4, 9260 Wichelen) matches the mail.",
+   "VIES shows the name as \"NV VAN DE VELDE\". The mail says \"VAN DE VELDE\", which is the same company with the legal form (NV) left off, so this is not a real mismatch.",
+   "GLEIF record 5493009LLUCOLP3YH507 is ACTIVE with registration ISSUED. Its legal name, street, postal code, city and VAT registration (0448.746.744) all match the mail.",
+   "The IBAN BE91561099270527 passes the mod-97 check digit test.",
+   "No flags were raised. The packet does not include the ERP duplicate-bank/VAT results or the EU sanctions result, so the approver should confirm both are clean before creating the record.",
+   "The bank details are new and the first order is due this month, so it is worth confirming the IBAN with the company through a phone number from an independent source (not the one in the mail) before the first payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: ar@van-de-velde.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: New vendor setup: VAN DE VELDE\n\nGood morning,\n\nwe would appreciate a quick setup, as the first order is planned for this month.\n\nPlease find our company details for your vendor master below.\n\nCompany: VAN DE VELDE\nRegistered address: Lageweg 4, 9260 Wichelen, Belgium\nVAT ID: BE 0448.746.744\nLEI: 5493009LLUCOLP3YH507\nBank account: IBAN BE91 5610 9927 0527\nSales contact: ar@van-de-velde.example\n\nKind regards\nSales team, VAN DE VELDE\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"VAN DE VELDE\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0448746744\",\n \"lei\": \"5493009LLUCOLP3YH507\",\n \"iban\": \"BE91561099270527\",\n \"contact_email\": \"ar@van-de-velde.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"WICHELEN\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"VAN DE VELDE\",\n  \"lei\": \"5493009LLUCOLP3YH507\",\n  \"postal_code\": \"9260\",\n  \"registered_as\": \"0448.746.744\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"LAGEWEG 4\"\n },\n \"vies\": {\n  \"address\": \"Lageweg 4 9260 Wichelen\",\n  \"name\": \"NV VAN DE VELDE\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0448746744\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

@@ -1,0 +1,23 @@
+{
+ "case": "C029",
+ "cost_usd": 0.00126079,
+ "duration_ms": 10226,
+ "effort": "low",
+ "key": "54dc00ae62e02e64",
+ "model": "haiku",
+ "output": {
+  "decision": "approve",
+  "reasons": [
+   "VIES reports the VAT number BE0403091220 as valid, with the registered name 'SA SOLVAY' and an address (Rue de Ransbeek 310, 1120 Bruxelles) that match the registration mail.",
+   "GLEIF shows the LEI 549300MMVL80RTBP3O28 as ACTIVE and ISSUED. Its registration number (0403.091.220) matches the VAT number, and its address (Rue de Ransbeek 310, 1120 Brussels) matches. The GLEIF legal name is 'SOLVAY', a minor variation of 'SA SOLVAY' that is consistent with the same entity.",
+   "The IBAN BE18 5413 3615 8646 passes the ISO 13616 mod-97 checksum.",
+   "No flags were raised, so the ERP duplicate and bank checks and the sanctions check did not fail. The evidence bundle does not include their detailed results, so the approver should confirm them in the ERP and sanctions tools before creating the record.",
+   "The sender's request for urgent creation does not change the decision. Approval should follow the normal process. The bank details arrived only by email, so the approver should confirm the account holder name with the company through a phone number from an independent source (not the one in the mail) before the first payment."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@solvay.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Registrierung Kreditor SA SOLVAY\n\nGuten Tag,\n\nfuer den ersten Auftrag aus Ihrer Ausschreibung benoetigen Sie unsere Stammdaten. Wir bitten um zuegige Anlage, damit die Bestellung noch diesen Monat ausgeloest werden kann.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: SA SOLVAY\nAnschrift: Rue De Ransbeek 310, 1120 Brussels, Belgien\nUSt-IdNr.: BE 0403.091.220\nLEI: 549300MMVL80RTBP3O28\nBankverbindung: IBAN BE18 5413 3615 8646\nKontakt Vertrieb: export@solvay.example\n\nFreundliche Gruesse\nVertrieb SA SOLVAY\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"SA SOLVAY\",\n \"country\": \"BE\",\n \"vat_id\": \"BE0403091220\",\n \"lei\": \"549300MMVL80RTBP3O28\",\n \"iban\": \"BE18541336158646\",\n \"contact_email\": \"export@solvay.example\"\n}\n\nFlags: none\n\nCheck evidence:\n{\n \"gleif\": {\n  \"city\": \"BRUSSELS\",\n  \"country\": \"BE\",\n  \"entity_status\": \"ACTIVE\",\n  \"legal_name\": \"SOLVAY\",\n  \"lei\": \"549300MMVL80RTBP3O28\",\n  \"postal_code\": \"1120\",\n  \"registered_as\": \"0403.091.220\",\n  \"registered_at\": \"RA000025\",\n  \"registration_status\": \"ISSUED\",\n  \"status\": \"found\",\n  \"street\": \"RUE DE RANSBEEK 310\"\n },\n \"vies\": {\n  \"address\": \"Rue de Ransbeek 310 1120 Bruxelles\",\n  \"name\": \"SA SOLVAY\",\n  \"status\": \"valid\",\n  \"vat\": \"BE0403091220\"\n }\n}\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "step": "decide"
+}

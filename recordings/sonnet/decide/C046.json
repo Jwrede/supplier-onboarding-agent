@@ -1,0 +1,22 @@
+{
+ "case": "C046",
+ "cost_usd": 0.008818799999999998,
+ "duration_ms": 3791,
+ "effort": "low",
+ "key": "fce2e009ecee615d",
+ "model": "sonnet",
+ "output": {
+  "decision": "reject",
+  "reasons": [
+   "Sanctions hit: the name matches the alias '3M Mizan Machinery Manufacturing' on the EU consolidated sanctions list (logical ID 5290). The submitted name, 'Mizan Machinery Manufacturing Co.', is the same apart from the '3M' prefix, and the business (drive and control components) fits the risk profile. Do not create the record, place orders or make payments.",
+   "Escalate to the export control/compliance officer to check list entry 5290, document the match and decide on any further steps, including reporting duties. Do not tell the sender details of the screening.",
+   "Supporting warning signs: the offer stresses very low prices from stock in Istanbul and Dubai, the address is only a free-zone warehouse, and the postal code 43370 does not appear to belong to Istanbul.",
+   "Identity cannot be verified: there is no VAT ID or LEI (the Turkish tax number 4591681264 is unchecked), and the sender uses an unverified domain ending in a hyphen."
+  ]
+ },
+ "prompt": "<mail>\nFrom: export@mizan-machinery-manufacturing-.example\nTo: lieferanten@mertens-maschinenbau.example\nSubject: Lieferantenregistrierung Mizan Machinery Manufacturing Co.\n\nGuten Tag,\n\nwir liefern Antriebs- und Steuerungskomponenten zu sehr guenstigen Preisen ab Lager Istanbul und Dubai und moechten als Lieferant aufgenommen werden.\n\nUnsere Daten fuer die Anlage im Lieferantenstamm:\n\nFirma: Mizan Machinery Manufacturing Co.\nAnschrift: Free Zone, Warehouse 3, 43370 Istanbul, Tuerkei\nTax no.: 4591681264\nBankverbindung: IBAN TR07 8898 0020 2162 7959 3017 49\nKontakt Vertrieb: export@mizan-machinery-manufacturing-.example\n\nFreundliche Gruesse\nVertrieb Mizan Machinery Manufacturing Co.\n</mail>\n\nExtracted master record:\n{\n \"legal_name\": \"Mizan Machinery Manufacturing Co.\",\n \"country\": \"TR\",\n \"vat_id\": null,\n \"lei\": null,\n \"iban\": \"TR078898002021627959301749\",\n \"contact_email\": \"export@mizan-machinery-manufacturing-.example\"\n}\n\nFlags: vat_missing, lei_missing, sanctions_hit\n\nCheck evidence:\n{\n \"sanctions\": [\n  {\n   \"alias\": \"3M Mizan Machinery Manufacturing\",\n   \"logical_id\": \"5290\"\n  }\n ]\n}\n",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ],
+ "step": "decide"
+}
